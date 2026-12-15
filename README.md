@@ -16,7 +16,8 @@ detected hazards. The drone then flies there, re-checks the spot from above and 
 - [x] Phase 2: downward camera in Python (acquisition, viewer, timestamps, failure checks). 8/8 PASS
 - [ ] Phase 3: YOLO hazard detection. Pipeline works, but COCO YOLO11n misses most hazards from a nadir view and has no tree/building class. Fine-tuning pending
 - [x] Phase 4: safe landing point selection (ground-plane projection, margins, score, failure reasons)
-- [ ] Phase 5/6: see the progress report
+- [x] Phase 5: full pipeline in SITL (emergency → detect → plan → navigate → re-verify → land, 5 failure states). Integration done, **not safe yet** (limited by Phase 3)
+- [ ] Phase 6: 24 scenario runs, metrics, demo video, draft report. 13/18 landings truly safe (simulator truth), 6/6 failure scenarios handled. Fine-tuning, repetitions and references pending
 
 ## Layout
 | Folder | Purpose |

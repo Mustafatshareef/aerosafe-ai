@@ -1,0 +1,101 @@
+{
+ "run_id": "S07_multi_region_20261215_170415",
+ "world": "as_s07_multi_region",
+ "inject": "none",
+ "ok": true,
+ "final_state": "LANDED",
+ "reason": "landed",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 28.15,
+  "emergency_to_selection_s": 2.22,
+  "planning_ms": 2.39,
+  "navigation_s": 4.85,
+  "landing_s": 15.49,
+  "landing_error_m": 0.05,
+  "touchdown_ned": [
+   -5.94,
+   11.53
+  ],
+  "emergency_to_landed_s": 24.75,
+  "total_s": 50.73
+ },
+ "target": {
+  "north_m": -5.95,
+  "east_m": 11.58,
+  "score": 1.305,
+  "clearance_m": 8.14,
+  "distance_m": 6.0
+ },
+ "replans": 0,
+ "states": [
+  "IDLE",
+  "NORMAL_FLIGHT",
+  "EMERGENCY_DETECTED",
+  "IMAGE_ACQUISITION",
+  "HAZARD_DETECTION",
+  "LANDING_SITE_PLANNING",
+  "TARGET_VALIDATION",
+  "NAVIGATION_TO_TARGET",
+  "IMAGE_ACQUISITION",
+  "HAZARD_DETECTION",
+  "LANDING_SITE_PLANNING",
+  "LANDING",
+  "LANDED"
+ ],
+ "resources": {
+  "cpu_pct_system": {
+   "mean": 7.8,
+   "max": 10.0
+  },
+  "ram_used_gb": {
+   "mean": 7.0,
+   "max": 7.04
+  },
+  "proc_rss_mb": {
+   "mean": 1492.3,
+   "max": 1510.8
+  },
+  "gpu_mem_alloc_mb": {
+   "mean": 10.7,
+   "max": 10.8
+  },
+  "gpu_mem_reserved_mb": {
+   "mean": 113.8,
+   "max": 167.8
+  }
+ },
+ "truth_at_end": {
+  "available": true,
+  "true_ned": [
+   -5.96,
+   11.57
+  ],
+  "true_alt": -0.01,
+  "nearest_object": "person_visitor_2",
+  "gap_to_nearest_object_m": 2.59
+ },
+ "camera_stats": {
+  "frames": 1528,
+  "decode_errors": 0,
+  "last_error": "",
+  "max_gap_s": 0.116,
+  "status": "OK",
+  "fps": 29.98,
+  "last_seq": 1798,
+  "last_sim_time": 69.668,
+  "resolution": "1280x960"
+ },
+ "scenario": "S07_multi_region",
+ "description": "Multiple possible landing regions (hazards along a line, free areas on both sides)",
+ "started": "2026-12-15T17:04:15.332859",
+ "ended": "2026-12-15T17:05:33.906569",
+ "trigger": "battery",
+ "model": "yolo11n.pt",
+ "versions": {
+  "px4": "v1.18.0-beta1 (SITL)",
+  "gazebo": "Harmonic 8.16",
+  "mavsdk": "3.17.4",
+  "ultralytics": "8.4.239"
+ }
+}

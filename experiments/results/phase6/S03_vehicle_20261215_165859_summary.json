@@ -1,0 +1,101 @@
+{
+ "run_id": "S03_vehicle_20261215_165859",
+ "world": "as_s03_vehicle",
+ "inject": "none",
+ "ok": true,
+ "final_state": "LANDED",
+ "reason": "landed",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 28.01,
+  "emergency_to_selection_s": 2.21,
+  "planning_ms": 2.97,
+  "navigation_s": 6.85,
+  "landing_s": 15.68,
+  "landing_error_m": 0.14,
+  "touchdown_ned": [
+   -9.79,
+   5.53
+  ],
+  "emergency_to_landed_s": 26.94,
+  "total_s": 52.78
+ },
+ "target": {
+  "north_m": -9.93,
+  "east_m": 5.51,
+  "score": 0.939,
+  "clearance_m": 6.61,
+  "distance_m": 11.67
+ },
+ "replans": 0,
+ "states": [
+  "IDLE",
+  "NORMAL_FLIGHT",
+  "EMERGENCY_DETECTED",
+  "IMAGE_ACQUISITION",
+  "HAZARD_DETECTION",
+  "LANDING_SITE_PLANNING",
+  "TARGET_VALIDATION",
+  "NAVIGATION_TO_TARGET",
+  "IMAGE_ACQUISITION",
+  "HAZARD_DETECTION",
+  "LANDING_SITE_PLANNING",
+  "LANDING",
+  "LANDED"
+ ],
+ "resources": {
+  "cpu_pct_system": {
+   "mean": 10.6,
+   "max": 13.3
+  },
+  "ram_used_gb": {
+   "mean": 6.9,
+   "max": 6.93
+  },
+  "proc_rss_mb": {
+   "mean": 1489.1,
+   "max": 1506.4
+  },
+  "gpu_mem_alloc_mb": {
+   "mean": 10.7,
+   "max": 10.8
+  },
+  "gpu_mem_reserved_mb": {
+   "mean": 117.7,
+   "max": 167.8
+  }
+ },
+ "truth_at_end": {
+  "available": true,
+  "true_ned": [
+   -9.83,
+   5.58
+  ],
+  "true_alt": -0.01,
+  "nearest_object": "car_suv_0",
+  "gap_to_nearest_object_m": 9.82
+ },
+ "camera_stats": {
+  "frames": 1590,
+  "decode_errors": 0,
+  "last_error": "",
+  "max_gap_s": 0.116,
+  "status": "OK",
+  "fps": 30.0,
+  "last_seq": 1870,
+  "last_sim_time": 72.168,
+  "resolution": "1280x960"
+ },
+ "scenario": "S03_vehicle",
+ "description": "Landing area containing vehicles",
+ "started": "2026-12-15T16:58:59.724566",
+ "ended": "2026-12-15T17:00:20.352277",
+ "trigger": "battery",
+ "model": "yolo11n.pt",
+ "versions": {
+  "px4": "v1.18.0-beta1 (SITL)",
+  "gazebo": "Harmonic 8.16",
+  "mavsdk": "3.17.4",
+  "ultralytics": "8.4.239"
+ }
+}

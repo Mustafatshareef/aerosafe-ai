@@ -1,0 +1,787 @@
+===== S01_empty =====
+  from mavsdk.offboard import PositionNedYaw
+PX4 booted (gz_x500_mono_cam_down, world=as_s01_empty) after 14s
+[   0.01] IDLE                   enter {}
+[  15.63] IDLE                   exit {"to": "NORMAL_FLIGHT"}
+[  15.63] NORMAL_FLIGHT          enter {"trigger": "battery"}
+[  25.72] NORMAL_FLIGHT          exit {"to": "EMERGENCY_DETECTED"}
+[  25.72] EMERGENCY_DETECTED     enter {"reason": "simulated battery 39.8% < 40.0%", "sim_battery": 39.8}
+[  27.74] EMERGENCY_DETECTED     stopped {"tilt": 0.53, "settle_s": 2.02}
+[  27.74] EMERGENCY_DETECTED     exit {"to": "IMAGE_ACQUISITION"}
+[  27.74] IMAGE_ACQUISITION      enter {"tag": "initial"}
+[  27.89] IMAGE_ACQUISITION      frame {"seq": 1126, "sim_time": 47.3, "age_s": 0.032, "quality": {"brightness": 73.04, "contrast": 10.99, "sharpness": 495.77, "ok": true, "reasons": []}, "alt": 12.0
+[  27.89] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  27.89] HAZARD_DETECTION       enter {}
+[  27.92] HAZARD_DETECTION       detections {"ok": true, "n": 0, "inference_ms": 31.14, "error": null, "classes": []}
+[  27.92] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  27.92] LANDING_SITE_PLANNING  enter {}
+[  27.93] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 640.0, "v": 480.0, "fwd_m": 0.0, "right_m": 0.0, "north_m": -0.02, "east_m": 11.7, "score": 1.425, "clearan
+[  27.93] LANDING_SITE_PLANNING  exit {"to": "TARGET_VALIDATION"}
+[  27.93] TARGET_VALIDATION      enter {}
+[  27.93] TARGET_VALIDATION      target_valid {"north_m": -0.02, "east_m": 11.7, "score": 1.425, "clearance_m": null, "distance_m": 0.0}
+[  27.93] TARGET_VALIDATION      exit {"to": "NAVIGATION_TO_TARGET"}
+[  27.93] NAVIGATION_TO_TARGET   enter {}
+[  32.86] NAVIGATION_TO_TARGET   exit {"to": "IMAGE_ACQUISITION"}
+[  32.86] IMAGE_ACQUISITION      enter {"tag": "verify0"}
+[  33.01] IMAGE_ACQUISITION      frame {"seq": 1280, "sim_time": 52.436, "age_s": 0.023, "quality": {"brightness": 72.15, "contrast": 10.87, "sharpness": 177.27, "ok": true, "reasons": []}, "alt": 8.
+[  33.01] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  33.01] HAZARD_DETECTION       enter {}
+[  33.02] HAZARD_DETECTION       detections {"ok": true, "n": 0, "inference_ms": 10.6, "error": null, "classes": []}
+[  33.02] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  33.02] LANDING_SITE_PLANNING  enter {}
+[  33.03] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 640.0, "v": 480.0, "fwd_m": 0.0, "right_m": 0.0, "north_m": -0.01, "east_m": 11.66, "score": 1.425, "cleara
+[  33.03] LANDING_SITE_PLANNING  verify {"valid_below": 9, "hazards": 0}
+[  33.03] LANDING_SITE_PLANNING  exit {"to": "LANDING"}
+[  33.03] LANDING                enter {}
+[  48.73] LANDING                exit {"to": "LANDED"}
+[  48.73] LANDED                 enter {"landing_error_m": 0.09}
+[  48.73] LANDED                 result {"ok": true, "reason": "landed"}
+{
+ "run_id": "S01_empty_20261215_165615",
+ "ok": true,
+ "final_state": "LANDED",
+ "reason": "landed",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 27.89,
+  "emergency_to_selection_s": 2.21,
+  "planning_ms": 2.07,
+  "navigation_s": 2.93,
+  "landing_s": 15.69,
+  "landing_error_m": 0.09,
+  "touchdown_ned": [
+   0.07,
+   11.68
+  ],
+  "emergency_to_landed_s": 23.01,
+  "total_s": 48.74
+ },
+ "replans": 0
+}
+-> /home/mustafa/aerosafe-ai/experiments/results/phase6/S01_empty_20261215_165615_summary.json
+===== S02_person =====
+  from mavsdk.offboard import PositionNedYaw
+PX4 booted (gz_x500_mono_cam_down, world=as_s02_person) after 12s
+[   0.01] IDLE                   enter {}
+[  15.76] IDLE                   exit {"to": "NORMAL_FLIGHT"}
+[  15.76] NORMAL_FLIGHT          enter {"trigger": "battery"}
+[  25.84] NORMAL_FLIGHT          exit {"to": "EMERGENCY_DETECTED"}
+[  25.84] EMERGENCY_DETECTED     enter {"reason": "simulated battery 39.8% < 40.0%", "sim_battery": 39.8}
+[  27.86] EMERGENCY_DETECTED     stopped {"tilt": 0.55, "settle_s": 2.02}
+[  27.86] EMERGENCY_DETECTED     exit {"to": "IMAGE_ACQUISITION"}
+[  27.86] IMAGE_ACQUISITION      enter {"tag": "initial"}
+[  28.02] IMAGE_ACQUISITION      frame {"seq": 1093, "sim_time": 44.968, "age_s": 0.03, "quality": {"brightness": 73.01, "contrast": 11.14, "sharpness": 510.38, "ok": true, "reasons": []}, "alt": 12.
+[  28.02] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  28.02] HAZARD_DETECTION       enter {}
+[  28.05] HAZARD_DETECTION       detections {"ok": true, "n": 2, "inference_ms": 37.12, "error": null, "classes": ["other:kite", "other:kite"]}
+[  28.06] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  28.06] LANDING_SITE_PLANNING  enter {}
+[  28.07] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 1044.8, "v": 749.9, "fwd_m": -6.0, "right_m": 9.0, "north_m": -8.87, "east_m": 5.53, "score": 1.208, "clear
+[  28.07] LANDING_SITE_PLANNING  exit {"to": "TARGET_VALIDATION"}
+[  28.07] TARGET_VALIDATION      enter {}
+[  28.07] TARGET_VALIDATION      target_valid {"north_m": -8.87, "east_m": 5.53, "score": 1.208, "clearance_m": 8.37, "distance_m": 10.82}
+[  28.07] TARGET_VALIDATION      exit {"to": "NAVIGATION_TO_TARGET"}
+[  28.07] NAVIGATION_TO_TARGET   enter {}
+[  36.62] NAVIGATION_TO_TARGET   exit {"to": "IMAGE_ACQUISITION"}
+[  36.62] IMAGE_ACQUISITION      enter {"tag": "verify0"}
+[  36.77] IMAGE_ACQUISITION      frame {"seq": 1356, "sim_time": 53.736, "age_s": 0.023, "quality": {"brightness": 73.34, "contrast": 10.87, "sharpness": 184.43, "ok": true, "reasons": []}, "alt": 8.
+[  36.77] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  36.77] HAZARD_DETECTION       enter {}
+[  36.78] HAZARD_DETECTION       detections {"ok": true, "n": 1, "inference_ms": 11.04, "error": null, "classes": ["person"]}
+[  36.78] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  36.78] LANDING_SITE_PLANNING  enter {}
+[  36.79] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 707.3, "v": 547.3, "fwd_m": -1.0, "right_m": 1.0, "north_m": -9.72, "east_m": 4.6, "score": 1.387, "clearan
+[  36.79] LANDING_SITE_PLANNING  verify {"valid_below": 9, "hazards": 1}
+[  36.79] LANDING_SITE_PLANNING  exit {"to": "LANDING"}
+[  36.79] LANDING                enter {}
+[  52.69] LANDING                exit {"to": "LANDED"}
+[  52.69] LANDED                 enter {"landing_error_m": 0.09}
+[  52.69] LANDED                 result {"ok": true, "reason": "landed"}
+{
+ "run_id": "S02_person_20261215_165736",
+ "ok": true,
+ "final_state": "LANDED",
+ "reason": "landed",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 28.02,
+  "emergency_to_selection_s": 2.22,
+  "planning_ms": 2.65,
+  "navigation_s": 6.55,
+  "landing_s": 15.88,
+  "landing_error_m": 0.09,
+  "touchdown_ned": [
+   -8.8,
+   5.59
+  ],
+  "emergency_to_landed_s": 26.84,
+  "total_s": 52.69
+ },
+ "replans": 0
+}
+-> /home/mustafa/aerosafe-ai/experiments/results/phase6/S02_person_20261215_165736_summary.json
+===== S03_vehicle =====
+  from mavsdk.offboard import PositionNedYaw
+PX4 booted (gz_x500_mono_cam_down, world=as_s03_vehicle) after 14s
+[   0.01] IDLE                   enter {}
+[  15.77] IDLE                   exit {"to": "NORMAL_FLIGHT"}
+[  15.77] NORMAL_FLIGHT          enter {"trigger": "battery"}
+[  25.84] NORMAL_FLIGHT          exit {"to": "EMERGENCY_DETECTED"}
+[  25.84] EMERGENCY_DETECTED     enter {"reason": "simulated battery 39.8% < 40.0%", "sim_battery": 39.8}
+[  27.86] EMERGENCY_DETECTED     stopped {"tilt": 0.6, "settle_s": 2.01}
+[  27.86] EMERGENCY_DETECTED     exit {"to": "IMAGE_ACQUISITION"}
+[  27.86] IMAGE_ACQUISITION      enter {"tag": "initial"}
+[  28.01] IMAGE_ACQUISITION      frame {"seq": 1127, "sim_time": 47.4, "age_s": 0.006, "quality": {"brightness": 73.66, "contrast": 21.04, "sharpness": 889.46, "ok": true, "reasons": []}, "alt": 11.9
+[  28.01] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  28.01] HAZARD_DETECTION       enter {}
+[  28.04] HAZARD_DETECTION       detections {"ok": true, "n": 3, "inference_ms": 31.05, "error": null, "classes": ["other:cell phone", "other:cell phone", "other:cell phone"]}
+[  28.05] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  28.05] LANDING_SITE_PLANNING  enter {}
+[  28.06] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 1090.4, "v": 750.2, "fwd_m": -6.0, "right_m": 10.0, "north_m": -9.93, "east_m": 5.51, "score": 0.939, "clea
+[  28.06] LANDING_SITE_PLANNING  exit {"to": "TARGET_VALIDATION"}
+[  28.06] TARGET_VALIDATION      enter {}
+[  28.06] TARGET_VALIDATION      target_valid {"north_m": -9.93, "east_m": 5.51, "score": 0.939, "clearance_m": 6.61, "distance_m": 11.67}
+[  28.06] TARGET_VALIDATION      exit {"to": "NAVIGATION_TO_TARGET"}
+[  28.06] NAVIGATION_TO_TARGET   enter {}
+[  36.91] NAVIGATION_TO_TARGET   exit {"to": "IMAGE_ACQUISITION"}
+[  36.91] IMAGE_ACQUISITION      enter {"tag": "verify0"}
+[  37.06] IMAGE_ACQUISITION      frame {"seq": 1398, "sim_time": 56.436, "age_s": 0.024, "quality": {"brightness": 73.26, "contrast": 11.12, "sharpness": 191.63, "ok": true, "reasons": []}, "alt": 8.
+[  37.06] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  37.06] HAZARD_DETECTION       enter {}
+[  37.07] HAZARD_DETECTION       detections {"ok": true, "n": 1, "inference_ms": 11.54, "error": null, "classes": ["other:frisbee"]}
+[  37.08] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  37.08] LANDING_SITE_PLANNING  enter {}
+[  37.08] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 640.0, "v": 547.4, "fwd_m": -1.0, "right_m": 0.0, "north_m": -9.79, "east_m": 4.56, "score": 1.398, "cleara
+[  37.08] LANDING_SITE_PLANNING  verify {"valid_below": 9, "hazards": 1}
+[  37.08] LANDING_SITE_PLANNING  exit {"to": "LANDING"}
+[  37.08] LANDING                enter {}
+[  52.78] LANDING                exit {"to": "LANDED"}
+[  52.78] LANDED                 enter {"landing_error_m": 0.14}
+[  52.78] LANDED                 result {"ok": true, "reason": "landed"}
+{
+ "run_id": "S03_vehicle_20261215_165859",
+ "ok": true,
+ "final_state": "LANDED",
+ "reason": "landed",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 28.01,
+  "emergency_to_selection_s": 2.21,
+  "planning_ms": 2.97,
+  "navigation_s": 6.85,
+  "landing_s": 15.68,
+  "landing_error_m": 0.14,
+  "touchdown_ned": [
+   -9.79,
+   5.53
+  ],
+  "emergency_to_landed_s": 26.94,
+  "total_s": 52.78
+ },
+ "replans": 0
+}
+-> /home/mustafa/aerosafe-ai/experiments/results/phase6/S03_vehicle_20261215_165859_summary.json
+===== S04_trees =====
+  from mavsdk.offboard import PositionNedYaw
+PX4 booted (gz_x500_mono_cam_down, world=as_s04_trees) after 12s
+[   0.01] IDLE                   enter {}
+[  15.43] IDLE                   exit {"to": "NORMAL_FLIGHT"}
+[  15.43] NORMAL_FLIGHT          enter {"trigger": "battery"}
+[  25.51] NORMAL_FLIGHT          exit {"to": "EMERGENCY_DETECTED"}
+[  25.51] EMERGENCY_DETECTED     enter {"reason": "simulated battery 39.8% < 40.0%", "sim_battery": 39.8}
+[  27.53] EMERGENCY_DETECTED     stopped {"tilt": 0.73, "settle_s": 2.02}
+[  27.53] EMERGENCY_DETECTED     exit {"to": "IMAGE_ACQUISITION"}
+[  27.53] IMAGE_ACQUISITION      enter {"tag": "initial"}
+[  27.68] IMAGE_ACQUISITION      frame {"seq": 1093, "sim_time": 45.1, "age_s": 0.002, "quality": {"brightness": 65.55, "contrast": 19.32, "sharpness": 741.66, "ok": true, "reasons": []}, "alt": 12.0
+[  27.68] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  27.68] HAZARD_DETECTION       enter {}
+[  27.71] HAZARD_DETECTION       detections {"ok": true, "n": 0, "inference_ms": 30.18, "error": null, "classes": []}
+[  27.72] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  27.72] LANDING_SITE_PLANNING  enter {}
+[  27.72] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 640.0, "v": 480.0, "fwd_m": 0.0, "right_m": 0.0, "north_m": -0.01, "east_m": 11.69, "score": 1.425, "cleara
+[  27.73] LANDING_SITE_PLANNING  exit {"to": "TARGET_VALIDATION"}
+[  27.73] TARGET_VALIDATION      enter {}
+[  27.73] TARGET_VALIDATION      target_valid {"north_m": -0.01, "east_m": 11.69, "score": 1.425, "clearance_m": null, "distance_m": 0.01}
+[  27.73] TARGET_VALIDATION      exit {"to": "NAVIGATION_TO_TARGET"}
+[  27.73] NAVIGATION_TO_TARGET   enter {}
+[  32.65] NAVIGATION_TO_TARGET   exit {"to": "IMAGE_ACQUISITION"}
+[  32.65] IMAGE_ACQUISITION      enter {"tag": "verify0"}
+[  32.80] IMAGE_ACQUISITION      frame {"seq": 1246, "sim_time": 50.2, "age_s": 0.029, "quality": {"brightness": 47.27, "contrast": 22.91, "sharpness": 761.33, "ok": true, "reasons": []}, "alt": 8.05
+[  32.80] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  32.80] HAZARD_DETECTION       enter {}
+[  32.82] HAZARD_DETECTION       detections {"ok": true, "n": 0, "inference_ms": 13.64, "error": null, "classes": []}
+[  32.82] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  32.82] LANDING_SITE_PLANNING  enter {}
+[  32.83] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 640.0, "v": 480.0, "fwd_m": 0.0, "right_m": 0.0, "north_m": -0.0, "east_m": 11.67, "score": 1.425, "clearan
+[  32.83] LANDING_SITE_PLANNING  verify {"valid_below": 9, "hazards": 0}
+[  32.83] LANDING_SITE_PLANNING  exit {"to": "LANDING"}
+[  32.83] LANDING                enter {}
+[  42.71] LANDING                exit {"to": "LANDED"}
+[  42.71] LANDED                 enter {"landing_error_m": 2.68}
+[  42.71] LANDED                 result {"ok": true, "reason": "landed"}
+{
+ "run_id": "S04_trees_20261215_170024",
+ "ok": true,
+ "final_state": "LANDED",
+ "reason": "landed",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 27.68,
+  "emergency_to_selection_s": 2.21,
+  "planning_ms": 2.08,
+  "navigation_s": 2.93,
+  "landing_s": 9.87,
+  "landing_error_m": 2.68,
+  "touchdown_ned": [
+   -1.85,
+   13.64
+  ],
+  "emergency_to_landed_s": 17.2,
+  "total_s": 42.71
+ },
+ "replans": 0
+}
+-> /home/mustafa/aerosafe-ai/experiments/results/phase6/S04_trees_20261215_170024_summary.json
+===== S05_buildings =====
+  from mavsdk.offboard import PositionNedYaw
+PX4 booted (gz_x500_mono_cam_down, world=as_s05_buildings) after 14s
+[   0.01] IDLE                   enter {}
+[  15.83] IDLE                   exit {"to": "NORMAL_FLIGHT"}
+[  15.83] NORMAL_FLIGHT          enter {"trigger": "battery"}
+[  25.91] NORMAL_FLIGHT          exit {"to": "EMERGENCY_DETECTED"}
+[  25.91] EMERGENCY_DETECTED     enter {"reason": "simulated battery 39.8% < 40.0%", "sim_battery": 39.8}
+[  27.93] EMERGENCY_DETECTED     stopped {"tilt": 0.67, "settle_s": 2.02}
+[  27.93] EMERGENCY_DETECTED     exit {"to": "IMAGE_ACQUISITION"}
+[  27.93] IMAGE_ACQUISITION      enter {"tag": "initial"}
+[  28.08] IMAGE_ACQUISITION      frame {"seq": 1132, "sim_time": 47.536, "age_s": 0.028, "quality": {"brightness": 110.67, "contrast": 49.51, "sharpness": 432.04, "ok": true, "reasons": []}, "alt": 1
+[  28.08] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  28.08] HAZARD_DETECTION       enter {}
+[  28.11] HAZARD_DETECTION       detections {"ok": true, "n": 0, "inference_ms": 31.39, "error": null, "classes": []}
+[  28.12] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  28.12] LANDING_SITE_PLANNING  enter {}
+[  28.12] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 640.0, "v": 480.0, "fwd_m": 0.0, "right_m": 0.0, "north_m": -0.05, "east_m": 11.67, "score": 1.425, "cleara
+[  28.12] LANDING_SITE_PLANNING  exit {"to": "TARGET_VALIDATION"}
+[  28.12] TARGET_VALIDATION      enter {}
+[  28.12] TARGET_VALIDATION      target_valid {"north_m": -0.05, "east_m": 11.67, "score": 1.425, "clearance_m": null, "distance_m": 0.0}
+[  28.12] TARGET_VALIDATION      exit {"to": "NAVIGATION_TO_TARGET"}
+[  28.12] NAVIGATION_TO_TARGET   enter {}
+[  33.05] NAVIGATION_TO_TARGET   exit {"to": "IMAGE_ACQUISITION"}
+[  33.05] IMAGE_ACQUISITION      enter {"tag": "verify0"}
+[  33.20] IMAGE_ACQUISITION      frame {"seq": 1286, "sim_time": 52.668, "age_s": 0.023, "quality": {"brightness": 170.65, "contrast": 4.29, "sharpness": 16.54, "ok": true, "reasons": []}, "alt": 8.0
+[  33.20] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  33.20] HAZARD_DETECTION       enter {}
+[  33.22] HAZARD_DETECTION       detections {"ok": true, "n": 1, "inference_ms": 18.56, "error": null, "classes": ["other:airplane"]}
+[  33.23] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  33.23] LANDING_SITE_PLANNING  enter {}
+[  33.23] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 975.6, "v": 480.0, "fwd_m": 0.0, "right_m": 5.0, "north_m": -5.04, "east_m": 11.59, "score": 1.269, "cleara
+[  33.23] LANDING_SITE_PLANNING  verify {"valid_below": 9, "hazards": 1}
+[  33.23] LANDING_SITE_PLANNING  exit {"to": "LANDING"}
+[  33.23] LANDING                enter {}
+[  40.68] LANDING                exit {"to": "LANDED"}
+[  40.69] LANDED                 enter {"landing_error_m": 0.05}
+[  40.69] LANDED                 result {"ok": true, "reason": "landed"}
+{
+ "run_id": "S05_buildings_20261215_170138",
+ "ok": true,
+ "final_state": "LANDED",
+ "reason": "landed",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 28.08,
+  "emergency_to_selection_s": 2.21,
+  "planning_ms": 2.09,
+  "navigation_s": 2.93,
+  "landing_s": 7.45,
+  "landing_error_m": 0.05,
+  "touchdown_ned": [
+   -0.02,
+   11.63
+  ],
+  "emergency_to_landed_s": 14.77,
+  "total_s": 40.68
+ },
+ "replans": 0
+}
+-> /home/mustafa/aerosafe-ai/experiments/results/phase6/S05_buildings_20261215_170138_summary.json
+===== S06_multi_hazard =====
+  from mavsdk.offboard import PositionNedYaw
+PX4 booted (gz_x500_mono_cam_down, world=as_s06_multi) after 13s
+[   0.00] IDLE                   enter {}
+[  15.92] IDLE                   exit {"to": "NORMAL_FLIGHT"}
+[  15.92] NORMAL_FLIGHT          enter {"trigger": "battery"}
+[  26.01] NORMAL_FLIGHT          exit {"to": "EMERGENCY_DETECTED"}
+[  26.01] EMERGENCY_DETECTED     enter {"reason": "simulated battery 39.8% < 40.0%", "sim_battery": 39.8}
+[  28.03] EMERGENCY_DETECTED     stopped {"tilt": 0.41, "settle_s": 2.01}
+[  28.03] EMERGENCY_DETECTED     exit {"to": "IMAGE_ACQUISITION"}
+[  28.03] IMAGE_ACQUISITION      enter {"tag": "initial"}
+[  28.18] IMAGE_ACQUISITION      frame {"seq": 1125, "sim_time": 46.068, "age_s": 0.021, "quality": {"brightness": 69.46, "contrast": 20.86, "sharpness": 925.3, "ok": true, "reasons": []}, "alt": 12.
+[  28.18] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  28.18] HAZARD_DETECTION       enter {}
+[  28.22] HAZARD_DETECTION       detections {"ok": true, "n": 4, "inference_ms": 45.83, "error": null, "classes": ["other:cell phone", "other:bird", "other:cell phone", "other:bird"]}
+[  28.23] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  28.23] LANDING_SITE_PLANNING  enter {}
+[  28.24] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 1089.8, "v": 615.0, "fwd_m": -3.0, "right_m": 10.0, "north_m": -9.96, "east_m": 8.55, "score": 0.682, "clea
+[  28.24] LANDING_SITE_PLANNING  exit {"to": "TARGET_VALIDATION"}
+[  28.24] TARGET_VALIDATION      enter {}
+[  28.24] TARGET_VALIDATION      target_valid {"north_m": -9.96, "east_m": 8.55, "score": 0.682, "clearance_m": 4.16, "distance_m": 10.44}
+[  28.24] TARGET_VALIDATION      exit {"to": "NAVIGATION_TO_TARGET"}
+[  28.24] NAVIGATION_TO_TARGET   enter {}
+[  36.80] NAVIGATION_TO_TARGET   exit {"to": "IMAGE_ACQUISITION"}
+[  36.80] IMAGE_ACQUISITION      enter {"tag": "verify0"}
+[  36.95] IMAGE_ACQUISITION      frame {"seq": 1389, "sim_time": 54.868, "age_s": 0.011, "quality": {"brightness": 72.66, "contrast": 12.06, "sharpness": 205.09, "ok": true, "reasons": []}, "alt": 8.
+[  36.95] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  36.95] HAZARD_DETECTION       enter {}
+[  36.96] HAZARD_DETECTION       detections {"ok": true, "n": 0, "inference_ms": 9.85, "error": null, "classes": []}
+[  36.96] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  36.96] LANDING_SITE_PLANNING  enter {}
+[  36.97] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 640.0, "v": 480.0, "fwd_m": 0.0, "right_m": 0.0, "north_m": -9.83, "east_m": 8.56, "score": 1.425, "clearan
+[  36.97] LANDING_SITE_PLANNING  verify {"valid_below": 9, "hazards": 0}
+[  36.97] LANDING_SITE_PLANNING  exit {"to": "LANDING"}
+[  36.97] LANDING                enter {}
+[  52.67] LANDING                exit {"to": "LANDED"}
+[  52.67] LANDED                 enter {"landing_error_m": 0.13}
+[  52.67] LANDED                 result {"ok": true, "reason": "landed"}
+{
+ "run_id": "S06_multi_hazard_20261215_170251",
+ "ok": true,
+ "final_state": "LANDED",
+ "reason": "landed",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 28.18,
+  "emergency_to_selection_s": 2.23,
+  "planning_ms": 3.05,
+  "navigation_s": 6.56,
+  "landing_s": 15.69,
+  "landing_error_m": 0.13,
+  "touchdown_ned": [
+   -9.83,
+   8.55
+  ],
+  "emergency_to_landed_s": 26.66,
+  "total_s": 52.67
+ },
+ "replans": 0
+}
+-> /home/mustafa/aerosafe-ai/experiments/results/phase6/S06_multi_hazard_20261215_170251_summary.json
+===== S07_multi_region =====
+  from mavsdk.offboard import PositionNedYaw
+PX4 booted (gz_x500_mono_cam_down, world=as_s07_multi_region) after 14s
+[   0.00] IDLE                   enter {}
+[  15.89] IDLE                   exit {"to": "NORMAL_FLIGHT"}
+[  15.89] NORMAL_FLIGHT          enter {"trigger": "battery"}
+[  25.98] NORMAL_FLIGHT          exit {"to": "EMERGENCY_DETECTED"}
+[  25.98] EMERGENCY_DETECTED     enter {"reason": "simulated battery 39.8% < 40.0%", "sim_battery": 39.8}
+[  28.00] EMERGENCY_DETECTED     stopped {"tilt": 0.86, "settle_s": 2.02}
+[  28.00] EMERGENCY_DETECTED     exit {"to": "IMAGE_ACQUISITION"}
+[  28.00] IMAGE_ACQUISITION      enter {"tag": "initial"}
+[  28.15] IMAGE_ACQUISITION      frame {"seq": 1121, "sim_time": 47.1, "age_s": 0.008, "quality": {"brightness": 73.74, "contrast": 15.36, "sharpness": 626.3, "ok": true, "reasons": []}, "alt": 12.0,
+[  28.15] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  28.15] HAZARD_DETECTION       enter {}
+[  28.19] HAZARD_DETECTION       detections {"ok": true, "n": 1, "inference_ms": 36.09, "error": null, "classes": ["other:cell phone"]}
+[  28.19] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  28.19] LANDING_SITE_PLANNING  enter {}
+[  28.20] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 910.0, "v": 480.0, "fwd_m": 0.0, "right_m": 6.0, "north_m": -5.95, "east_m": 11.58, "score": 1.305, "cleara
+[  28.20] LANDING_SITE_PLANNING  exit {"to": "TARGET_VALIDATION"}
+[  28.20] TARGET_VALIDATION      enter {}
+[  28.20] TARGET_VALIDATION      target_valid {"north_m": -5.95, "east_m": 11.58, "score": 1.305, "clearance_m": 8.14, "distance_m": 6.0}
+[  28.20] TARGET_VALIDATION      exit {"to": "NAVIGATION_TO_TARGET"}
+[  28.20] NAVIGATION_TO_TARGET   enter {}
+[  35.05] NAVIGATION_TO_TARGET   exit {"to": "IMAGE_ACQUISITION"}
+[  35.05] IMAGE_ACQUISITION      enter {"tag": "verify0"}
+[  35.20] IMAGE_ACQUISITION      frame {"seq": 1332, "sim_time": 54.136, "age_s": 0.025, "quality": {"brightness": 73.97, "contrast": 11.49, "sharpness": 217.02, "ok": true, "reasons": []}, "alt": 8.
+[  35.20] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  35.20] HAZARD_DETECTION       enter {}
+[  35.21] HAZARD_DETECTION       detections {"ok": true, "n": 3, "inference_ms": 12.6, "error": null, "classes": ["other:kite", "person", "other:kite"]}
+[  35.21] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  35.21] LANDING_SITE_PLANNING  enter {}
+[  35.22] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 975.7, "v": 681.4, "fwd_m": -3.0, "right_m": 5.0, "north_m": -10.84, "east_m": 8.48, "score": 1.069, "clear
+[  35.22] LANDING_SITE_PLANNING  verify {"valid_below": 9, "hazards": 3}
+[  35.22] LANDING_SITE_PLANNING  exit {"to": "LANDING"}
+[  35.22] LANDING                enter {}
+[  50.73] LANDING                exit {"to": "LANDED"}
+[  50.73] LANDED                 enter {"landing_error_m": 0.05}
+[  50.73] LANDED                 result {"ok": true, "reason": "landed"}
+{
+ "run_id": "S07_multi_region_20261215_170415",
+ "ok": true,
+ "final_state": "LANDED",
+ "reason": "landed",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 28.15,
+  "emergency_to_selection_s": 2.22,
+  "planning_ms": 2.39,
+  "navigation_s": 4.85,
+  "landing_s": 15.49,
+  "landing_error_m": 0.05,
+  "touchdown_ned": [
+   -5.94,
+   11.53
+  ],
+  "emergency_to_landed_s": 24.75,
+  "total_s": 50.73
+ },
+ "replans": 0
+}
+-> /home/mustafa/aerosafe-ai/experiments/results/phase6/S07_multi_region_20261215_170415_summary.json
+===== S08_no_valid =====
+  from mavsdk.offboard import PositionNedYaw
+PX4 booted (gz_x500_mono_cam_down, world=as_s08_no_valid) after 13s
+[   0.01] IDLE                   enter {}
+[  16.33] IDLE                   exit {"to": "NORMAL_FLIGHT"}
+[  16.33] NORMAL_FLIGHT          enter {"trigger": "battery"}
+[  26.41] NORMAL_FLIGHT          exit {"to": "EMERGENCY_DETECTED"}
+[  26.41] EMERGENCY_DETECTED     enter {"reason": "simulated battery 39.8% < 40.0%", "sim_battery": 39.8}
+[  28.43] EMERGENCY_DETECTED     stopped {"tilt": 0.63, "settle_s": 2.01}
+[  28.43] EMERGENCY_DETECTED     exit {"to": "IMAGE_ACQUISITION"}
+[  28.43] IMAGE_ACQUISITION      enter {"tag": "initial"}
+[  28.58] IMAGE_ACQUISITION      frame {"seq": 1128, "sim_time": 45.136, "age_s": 0.033, "quality": {"brightness": 72.45, "contrast": 13.66, "sharpness": 778.36, "ok": true, "reasons": []}, "alt": 11
+[  28.58] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  28.58] HAZARD_DETECTION       enter {}
+[  29.89] HAZARD_DETECTION       detections {"ok": true, "n": 48, "inference_ms": 1307.84, "error": null, "classes": ["other:kite", "other:kite", "other:kite", "other:kite", "other:bird", "other:kite", "o
+[  29.89] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  29.89] LANDING_SITE_PLANNING  enter {}
+[  29.91] LANDING_SITE_PLANNING  plan {"ok": false, "reason": "best_score_below_minimum", "selected": null, "counts": {"generated": 609, "valid": 23, "rejected": 586, "hazards": 48, "rejection_reaso
+[  29.91] LANDING_SITE_PLANNING  exit {"to": "PLANNING_FAILURE"}
+[  29.91] PLANNING_FAILURE       enter {"reason": "best_score_below_minimum", "counts": {"generated": 609, "valid": 23, "rejected": 586, "hazards": 48, "rejection_reasons": {"not_observable": 184, "t
+[  29.96] PLANNING_FAILURE       safe_hold {"seconds": 8}
+[  37.96] PLANNING_FAILURE       result {"ok": false, "reason": "best_score_below_minimum"}
+{
+ "run_id": "S08_no_valid_20261215_170538",
+ "ok": false,
+ "final_state": "PLANNING_FAILURE",
+ "reason": "best_score_below_minimum",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 28.58,
+  "total_s": 37.96
+ },
+ "replans": 0
+}
+-> /home/mustafa/aerosafe-ai/experiments/results/phase6/S08_no_valid_20261215_170538_summary.json
+===== S09_camera_failure =====
+  from mavsdk.offboard import PositionNedYaw
+PX4 booted (gz_x500_mono_cam_down, world=as_s06_multi) after 14s
+[   0.01] IDLE                   enter {}
+[  16.00] IDLE                   exit {"to": "NORMAL_FLIGHT"}
+[  16.00] NORMAL_FLIGHT          enter {"trigger": "battery"}
+[  26.09] NORMAL_FLIGHT          exit {"to": "EMERGENCY_DETECTED"}
+[  26.09] EMERGENCY_DETECTED     enter {"reason": "simulated battery 39.8% < 40.0%", "sim_battery": 39.8}
+[  28.10] EMERGENCY_DETECTED     stopped {"tilt": 0.43, "settle_s": 2.02}
+[  28.10] EMERGENCY_DETECTED     exit {"to": "IMAGE_ACQUISITION"}
+[  28.10] IMAGE_ACQUISITION      enter {"tag": "initial"}
+[  28.11] IMAGE_ACQUISITION      injected {"what": "camera subscription stopped"}
+[  31.27] IMAGE_ACQUISITION      exit {"to": "PERCEPTION_FAILURE"}
+[  31.27] PERCEPTION_FAILURE     enter {"reason": "stale_image"}
+[  31.31] PERCEPTION_FAILURE     safe_hold {"seconds": 8}
+[  39.31] PERCEPTION_FAILURE     result {"ok": false, "reason": "stale_image"}
+{
+ "run_id": "S09_camera_failure_20261215_170718",
+ "ok": false,
+ "final_state": "PERCEPTION_FAILURE",
+ "reason": "stale_image",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "total_s": 39.31
+ },
+ "replans": 0
+}
+-> /home/mustafa/aerosafe-ai/experiments/results/phase6/S09_camera_failure_20261215_170718_summary.json
+===== S10_yolo_failure =====
+  from mavsdk.offboard import PositionNedYaw
+PX4 booted (gz_x500_mono_cam_down, world=as_s06_multi) after 12s
+[   0.01] IDLE                   enter {}
+[  15.72] IDLE                   exit {"to": "NORMAL_FLIGHT"}
+[  15.72] NORMAL_FLIGHT          enter {"trigger": "battery"}
+[  25.80] NORMAL_FLIGHT          exit {"to": "EMERGENCY_DETECTED"}
+[  25.80] EMERGENCY_DETECTED     enter {"reason": "simulated battery 39.8% < 40.0%", "sim_battery": 39.8}
+[  27.82] EMERGENCY_DETECTED     stopped {"tilt": 0.57, "settle_s": 2.02}
+[  27.82] EMERGENCY_DETECTED     exit {"to": "IMAGE_ACQUISITION"}
+[  27.82] IMAGE_ACQUISITION      enter {"tag": "initial"}
+[  27.97] IMAGE_ACQUISITION      frame {"seq": 1090, "sim_time": 44.868, "age_s": 0.031, "quality": {"brightness": 69.54, "contrast": 20.79, "sharpness": 919.28, "ok": true, "reasons": []}, "alt": 12
+[  27.97] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  27.97] HAZARD_DETECTION       enter {}
+[  27.97] HAZARD_DETECTION       detections {"ok": false, "n": 0, "inference_ms": 0.0, "error": "injected YOLO inference failure", "classes": []}
+[  27.97] HAZARD_DETECTION       exit {"to": "PERCEPTION_FAILURE"}
+[  27.97] PERCEPTION_FAILURE     enter {"reason": "yolo_inference_failed", "error": "injected YOLO inference failure"}
+[  28.00] PERCEPTION_FAILURE     safe_hold {"seconds": 8}
+[  36.00] PERCEPTION_FAILURE     result {"ok": false, "reason": "yolo_inference_failed"}
+{
+ "run_id": "S10_yolo_failure_20261215_170830",
+ "ok": false,
+ "final_state": "PERCEPTION_FAILURE",
+ "reason": "yolo_inference_failed",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 27.97,
+  "total_s": 36.0
+ },
+ "replans": 0
+}
+-> /home/mustafa/aerosafe-ai/experiments/results/phase6/S10_yolo_failure_20261215_170830_summary.json
+===== S11_planner_failure =====
+  from mavsdk.offboard import PositionNedYaw
+PX4 booted (gz_x500_mono_cam_down, world=as_s06_multi) after 14s
+[   0.01] IDLE                   enter {}
+[  15.89] IDLE                   exit {"to": "NORMAL_FLIGHT"}
+[  15.89] NORMAL_FLIGHT          enter {"trigger": "battery"}
+[  25.98] NORMAL_FLIGHT          exit {"to": "EMERGENCY_DETECTED"}
+[  25.98] EMERGENCY_DETECTED     enter {"reason": "simulated battery 39.8% < 40.0%", "sim_battery": 39.8}
+[  28.00] EMERGENCY_DETECTED     stopped {"tilt": 0.4, "settle_s": 2.02}
+[  28.00] EMERGENCY_DETECTED     exit {"to": "IMAGE_ACQUISITION"}
+[  28.00] IMAGE_ACQUISITION      enter {"tag": "initial"}
+[  28.15] IMAGE_ACQUISITION      frame {"seq": 1122, "sim_time": 47.1, "age_s": 0.011, "quality": {"brightness": 69.51, "contrast": 20.82, "sharpness": 929.59, "ok": true, "reasons": []}, "alt": 12.0
+[  28.15] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  28.15] HAZARD_DETECTION       enter {}
+[  28.18] HAZARD_DETECTION       detections {"ok": true, "n": 2, "inference_ms": 34.76, "error": null, "classes": ["other:bird", "person"]}
+[  28.19] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  28.19] LANDING_SITE_PLANNING  enter {}
+[  28.20] LANDING_SITE_PLANNING  plan {"ok": false, "reason": "planner_timeout", "selected": null, "counts": null, "time_ms": 2.61}
+[  28.20] LANDING_SITE_PLANNING  exit {"to": "PLANNING_FAILURE"}
+[  28.20] PLANNING_FAILURE       enter {"reason": "planner_timeout", "counts": null}
+[  28.24] PLANNING_FAILURE       safe_hold {"seconds": 8}
+[  36.24] PLANNING_FAILURE       result {"ok": false, "reason": "planner_timeout"}
+{
+ "run_id": "S11_planner_failure_20261215_170937",
+ "ok": false,
+ "final_state": "PLANNING_FAILURE",
+ "reason": "planner_timeout",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 28.15,
+  "total_s": 36.24
+ },
+ "replans": 0
+}
+-> /home/mustafa/aerosafe-ai/experiments/results/phase6/S11_planner_failure_20261215_170937_summary.json
+===== S12_comm_interruption =====
+  from mavsdk.offboard import PositionNedYaw
+PX4 booted (gz_x500_mono_cam_down, world=as_s01_empty) after 12s
+[   0.01] IDLE                   enter {}
+[  15.72] IDLE                   exit {"to": "NORMAL_FLIGHT"}
+[  15.72] NORMAL_FLIGHT          enter {"trigger": "battery"}
+[  25.80] NORMAL_FLIGHT          exit {"to": "EMERGENCY_DETECTED"}
+[  25.80] EMERGENCY_DETECTED     enter {"reason": "simulated battery 39.8% < 40.0%", "sim_battery": 39.8}
+[  27.82] EMERGENCY_DETECTED     stopped {"tilt": 0.54, "settle_s": 2.02}
+[  27.82] EMERGENCY_DETECTED     exit {"to": "IMAGE_ACQUISITION"}
+[  27.82] IMAGE_ACQUISITION      enter {"tag": "initial"}
+[  27.97] IMAGE_ACQUISITION      frame {"seq": 1102, "sim_time": 45.4, "age_s": 0.005, "quality": {"brightness": 73.04, "contrast": 10.99, "sharpness": 494.53, "ok": true, "reasons": []}, "alt": 12.0
+[  27.97] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  27.97] HAZARD_DETECTION       enter {}
+[  28.00] HAZARD_DETECTION       detections {"ok": true, "n": 0, "inference_ms": 29.71, "error": null, "classes": []}
+[  28.00] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  28.00] LANDING_SITE_PLANNING  enter {}
+[  28.01] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 640.0, "v": 480.0, "fwd_m": 0.0, "right_m": 0.0, "north_m": -0.0, "east_m": 11.7, "score": 1.425, "clearanc
+[  28.01] LANDING_SITE_PLANNING  exit {"to": "TARGET_VALIDATION"}
+[  28.01] TARGET_VALIDATION      enter {}
+[  28.01] TARGET_VALIDATION      target_valid {"north_m": -0.0, "east_m": 11.7, "score": 1.425, "clearance_m": null, "distance_m": 0.0}
+[  28.01] TARGET_VALIDATION      exit {"to": "NAVIGATION_TO_TARGET"}
+[  28.01] NAVIGATION_TO_TARGET   enter {}
+[  28.01] NAVIGATION_TO_TARGET   injected {"what": "telemetry updates frozen"}
+[  30.03] NAVIGATION_TO_TARGET   exit {"to": "COMMUNICATION_FAILURE"}
+[  30.03] COMMUNICATION_FAILURE  enter {"reason": "navigation: telemetry lost (2.1s old)"}
+[  30.07] COMMUNICATION_FAILURE  safe_hold {"seconds": 8}
+[  38.07] COMMUNICATION_FAILURE  result {"ok": false, "reason": "navigation: telemetry lost (2.1s old)"}
+{
+ "run_id": "S12_comm_interruption_20261215_171045",
+ "ok": false,
+ "final_state": "COMMUNICATION_FAILURE",
+ "reason": "navigation: telemetry lost (2.1s old)",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 27.97,
+  "emergency_to_selection_s": 2.21,
+  "planning_ms": 2.04,
+  "total_s": 38.07
+ },
+ "replans": 0
+}
+-> /home/mustafa/aerosafe-ai/experiments/results/phase6/S12_comm_interruption_20261215_171045_summary.json
+===== S13_emergency_in_flight =====
+  from mavsdk.offboard import PositionNedYaw
+PX4 booted (gz_x500_mono_cam_down, world=as_s06_multi) after 14s
+[   0.01] IDLE                   enter {}
+[  15.74] IDLE                   exit {"to": "NORMAL_FLIGHT"}
+[  15.75] NORMAL_FLIGHT          enter {"trigger": "battery"}
+[  25.82] NORMAL_FLIGHT          exit {"to": "EMERGENCY_DETECTED"}
+[  25.82] EMERGENCY_DETECTED     enter {"reason": "simulated battery 39.8% < 40.0%", "sim_battery": 39.8}
+[  27.84] EMERGENCY_DETECTED     stopped {"tilt": 0.46, "settle_s": 2.02}
+[  27.84] EMERGENCY_DETECTED     exit {"to": "IMAGE_ACQUISITION"}
+[  27.84] IMAGE_ACQUISITION      enter {"tag": "initial"}
+[  27.99] IMAGE_ACQUISITION      frame {"seq": 1116, "sim_time": 46.936, "age_s": 0.029, "quality": {"brightness": 69.52, "contrast": 20.84, "sharpness": 918.76, "ok": true, "reasons": []}, "alt": 11
+[  27.99] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  27.99] HAZARD_DETECTION       enter {}
+[  28.03] HAZARD_DETECTION       detections {"ok": true, "n": 4, "inference_ms": 37.51, "error": null, "classes": ["other:cell phone", "other:bird", "other:bird", "other:cell phone"]}
+[  28.04] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  28.04] LANDING_SITE_PLANNING  enter {}
+[  28.04] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 1090.3, "v": 615.1, "fwd_m": -3.0, "right_m": 10.0, "north_m": -9.98, "east_m": 8.54, "score": 0.686, "clea
+[  28.04] LANDING_SITE_PLANNING  exit {"to": "TARGET_VALIDATION"}
+[  28.04] TARGET_VALIDATION      enter {}
+[  28.04] TARGET_VALIDATION      target_valid {"north_m": -9.98, "east_m": 8.54, "score": 0.686, "clearance_m": 4.21, "distance_m": 10.44}
+[  28.04] TARGET_VALIDATION      exit {"to": "NAVIGATION_TO_TARGET"}
+[  28.04] NAVIGATION_TO_TARGET   enter {}
+[  36.40] NAVIGATION_TO_TARGET   exit {"to": "IMAGE_ACQUISITION"}
+[  36.40] IMAGE_ACQUISITION      enter {"tag": "verify0"}
+[  36.55] IMAGE_ACQUISITION      frame {"seq": 1373, "sim_time": 55.5, "age_s": 0.029, "quality": {"brightness": 72.69, "contrast": 11.98, "sharpness": 196.56, "ok": true, "reasons": []}, "alt": 8.02
+[  36.55] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  36.55] HAZARD_DETECTION       enter {}
+[  36.56] HAZARD_DETECTION       detections {"ok": true, "n": 0, "inference_ms": 11.99, "error": null, "classes": []}
+[  36.56] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  36.56] LANDING_SITE_PLANNING  enter {}
+[  36.57] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 640.0, "v": 480.0, "fwd_m": 0.0, "right_m": 0.0, "north_m": -9.82, "east_m": 8.58, "score": 1.425, "clearan
+[  36.57] LANDING_SITE_PLANNING  verify {"valid_below": 9, "hazards": 0}
+[  36.57] LANDING_SITE_PLANNING  exit {"to": "LANDING"}
+[  36.57] LANDING                enter {}
+[  52.67] LANDING                exit {"to": "LANDED"}
+[  52.67] LANDED                 enter {"landing_error_m": 0.2}
+[  52.67] LANDED                 result {"ok": true, "reason": "landed"}
+{
+ "run_id": "S13_emergency_in_flight_20261215_171154",
+ "ok": true,
+ "final_state": "LANDED",
+ "reason": "landed",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 27.99,
+  "emergency_to_selection_s": 2.22,
+  "planning_ms": 3.01,
+  "navigation_s": 6.35,
+  "landing_s": 16.08,
+  "landing_error_m": 0.2,
+  "touchdown_ned": [
+   -9.79,
+   8.6
+  ],
+  "emergency_to_landed_s": 26.84,
+  "total_s": 52.67
+ },
+ "replans": 0
+}
+-> /home/mustafa/aerosafe-ai/experiments/results/phase6/S13_emergency_in_flight_20261215_171154_summary.json
+===== S14_target_invalid =====
+  from mavsdk.offboard import PositionNedYaw
+PX4 booted (gz_x500_mono_cam_down, world=as_s07_multi_region) after 13s
+[   0.00] IDLE                   enter {}
+[  15.71] IDLE                   exit {"to": "NORMAL_FLIGHT"}
+[  15.71] NORMAL_FLIGHT          enter {"trigger": "battery"}
+[  25.79] NORMAL_FLIGHT          exit {"to": "EMERGENCY_DETECTED"}
+[  25.79] EMERGENCY_DETECTED     enter {"reason": "simulated battery 39.8% < 40.0%", "sim_battery": 39.8}
+[  27.81] EMERGENCY_DETECTED     stopped {"tilt": 0.5, "settle_s": 2.02}
+[  27.81] EMERGENCY_DETECTED     exit {"to": "IMAGE_ACQUISITION"}
+[  27.81] IMAGE_ACQUISITION      enter {"tag": "initial"}
+[  27.96] IMAGE_ACQUISITION      frame {"seq": 1120, "sim_time": 45.868, "age_s": 0.02, "quality": {"brightness": 73.73, "contrast": 15.4, "sharpness": 647.55, "ok": true, "reasons": []}, "alt": 12.0
+[  27.96] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  27.96] HAZARD_DETECTION       enter {}
+[  28.01] HAZARD_DETECTION       detections {"ok": true, "n": 1, "inference_ms": 47.6, "error": null, "classes": ["other:cell phone"]}
+[  28.02] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  28.02] LANDING_SITE_PLANNING  enter {}
+[  28.02] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 910.0, "v": 480.0, "fwd_m": 0.0, "right_m": 6.0, "north_m": -5.99, "east_m": 11.63, "score": 1.305, "cleara
+[  28.02] LANDING_SITE_PLANNING  exit {"to": "TARGET_VALIDATION"}
+[  28.02] TARGET_VALIDATION      enter {}
+[  28.02] TARGET_VALIDATION      target_valid {"north_m": -5.99, "east_m": 11.63, "score": 1.305, "clearance_m": 8.16, "distance_m": 6.0}
+[  28.29] TARGET_VALIDATION      injected {"what": "person spawned at the selected target", "ok": true}
+[  28.29] TARGET_VALIDATION      exit {"to": "NAVIGATION_TO_TARGET"}
+[  28.29] NAVIGATION_TO_TARGET   enter {}
+[  35.23] NAVIGATION_TO_TARGET   exit {"to": "IMAGE_ACQUISITION"}
+[  35.23] IMAGE_ACQUISITION      enter {"tag": "verify0"}
+[  35.38] IMAGE_ACQUISITION      frame {"seq": 1338, "sim_time": 53.136, "age_s": 0.008, "quality": {"brightness": 73.93, "contrast": 11.74, "sharpness": 232.16, "ok": true, "reasons": []}, "alt": 8.
+[  35.38] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  35.38] HAZARD_DETECTION       enter {}
+[  35.39] HAZARD_DETECTION       detections {"ok": true, "n": 2, "inference_ms": 9.53, "error": null, "classes": ["other:kite", "other:kite"]}
+[  35.39] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  35.39] LANDING_SITE_PLANNING  enter {}
+[  35.40] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 974.7, "v": 680.8, "fwd_m": -3.0, "right_m": 5.0, "north_m": -10.89, "east_m": 8.53, "score": 1.072, "clear
+[  35.40] LANDING_SITE_PLANNING  verify {"valid_below": 9, "hazards": 2}
+[  35.40] LANDING_SITE_PLANNING  exit {"to": "LANDING"}
+[  35.40] LANDING                enter {}
+[  51.90] LANDING                exit {"to": "LANDED"}
+[  51.90] LANDED                 enter {"landing_error_m": 1.05}
+[  51.90] LANDED                 result {"ok": true, "reason": "landed"}
+{
+ "run_id": "S14_target_invalid_20261215_171319",
+ "ok": true,
+ "final_state": "LANDED",
+ "reason": "landed",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 27.96,
+  "emergency_to_selection_s": 2.23,
+  "planning_ms": 2.4,
+  "navigation_s": 4.94,
+  "landing_s": 16.49,
+  "landing_error_m": 1.05,
+  "touchdown_ned": [
+   -4.94,
+   11.68
+  ],
+  "emergency_to_landed_s": 26.11,
+  "total_s": 51.9
+ },
+ "replans": 0
+}
+-> /home/mustafa/aerosafe-ai/experiments/results/phase6/S14_target_invalid_20261215_171319_summary.json
+# AeroSafe AI — measured results (simulation only)
+
+Generated by `scripts/phase6_evaluate.py` from the files named below. No number here is estimated or typed by hand.
+
+## Perception (YOLO11n COCO, source `phase3_summary_20261215_164716.json`)
+
+Frames: 60, device cuda:0, imgsz 1280, conf 0.25. Inference mean 12.06 ms, p95 32.96 ms (model-only 83.0 FPS). Matching: point-in-box: GT ground point (projected with the Gazebo truth pose) inside the box enlarged by max(25%, 0.5 m); mAP not computed (no annotated boxes).
+
+| GT class | GT instances | detected as correct class | recall | other detection on it |
+|---|---|---|---|---|
+| person | 80 | 3 | 0.037 | 20 |
+| car | 60 | 0 | 0.0 | 38 |
+| tree | 40 | 0 | 0.0 | 0 |
+| building | 20 | 0 | 0.0 | 0 |
+
+| Detector class | detections | TP | FP (no object) | precision |
+|---|---|---|---|---|
+| person | 4 | 3 | 1 | 0.75 |
+| other:bird | 22 | 0 | 4 | 0.0 |
+| other:kite | 2 | 0 | 0 | 0.0 |
+| other:cell phone | 38 | 0 | 0 | 0.0 |
+
+Per altitude (recall person / car):
+
+- 12.0 m: person 0.05, car 0.0
+- 18.0 m: person 0.025, car 0.0
+
+## Planning on real frames (source `phase4_summary_20261215_165603.json`)
+
+| strategy | frames | target selected | truly safe (GT) | safe rate | mean plan time ms |
+|---|---|---|---|---|---|
+| scored | 12 | 12 | 6 | 0.5 | 3.44 |
+| nearest_valid | 12 | 12 | 1 | 0.083 | 5.85 |
+| random_any | 12 | 12 | 12 | 1.0 | 3.35 |
+
+Controlled cases: full_coverage → no_valid_landing_site (PASS), perception_failure → perception_failed (PASS)
+
+## Scenario runs (PX4 SITL + Gazebo)
+
+| scenario | final state | expected | ok | reason | emerg→select s | nav s | landing err m | emerg→landed s |
+|---|---|---|---|---|---|---|---|---|
+| S13_emergency_in_flight | PERCEPTION_FAILURE | LANDED | NO | low_quality:low_contrast | 2.22 | 6.66 | None | None |
+| S13_emergency_in_flight | LANDED | LANDED | yes | landed | 2.22 | 6.56 | 0.16 | 26.65 |
+| S01_empty | LANDED | LANDED | yes | landed | 2.21 | 2.93 | 0.09 | 23.01 |
+| S02_person | LANDED | LANDED | yes | landed | 2.22 | 6.55 | 0.09 | 26.84 |
+| S03_vehicle | LANDED | LANDED | yes | landed | 2.21 | 6.85 | 0.14 | 26.94 |
+| S04_trees | LANDED | LANDED | yes | landed | 2.21 | 2.93 | 2.68 | 17.2 |
+| S05_buildings | LANDED | LANDED | yes | landed | 2.21 | 2.93 | 0.05 | 14.77 |
+| S06_multi_hazard | LANDED | LANDED | yes | landed | 2.23 | 6.56 | 0.13 | 26.66 |
+| S07_multi_region | LANDED | LANDED | yes | landed | 2.22 | 4.85 | 0.05 | 24.75 |
+| S08_no_valid | PLANNING_FAILURE | PLANNING_FAILURE | yes | best_score_below_minimum | None | None | None | None |
+| S09_camera_failure | PERCEPTION_FAILURE | PERCEPTION_FAILURE | yes | stale_image | None | None | None | None |
+| S10_yolo_failure | PERCEPTION_FAILURE | PERCEPTION_FAILURE | yes | yolo_inference_failed | None | None | None | None |
+| S11_planner_failure | PLANNING_FAILURE | PLANNING_FAILURE | yes | planner_timeout | None | None | None | None |
+| S12_comm_interruption | COMMUNICATION_FAILURE | COMMUNICATION_FAILURE | yes | navigation: telemetry lost (2.1s old) | 2.21 | None | None | None |
+| S13_emergency_in_flight | LANDED | LANDED | yes | landed | 2.22 | 6.35 | 0.2 | 26.84 |
+| S14_target_invalid | LANDED | LANDED | yes | landed | 2.23 | 4.94 | 1.05 | 26.11 |
+
+- Landing success rate (scenarios expected to land): 10/11
+- Failure handling success rate (expected failure state reached): 5/5
+- Landing position error (target vs touchdown, PX4 local position): mean 0.46 m, max 2.68 m over 10 landings
+- System CPU (mean over runs): 8.1 %; GPU memory reserved by the pipeline process (max): 167.8 MB
+
+exit=0

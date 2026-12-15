@@ -1,0 +1,101 @@
+{
+ "run_id": "S06_multi_hazard_20261215_170251",
+ "world": "as_s06_multi",
+ "inject": "none",
+ "ok": true,
+ "final_state": "LANDED",
+ "reason": "landed",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 28.18,
+  "emergency_to_selection_s": 2.23,
+  "planning_ms": 3.05,
+  "navigation_s": 6.56,
+  "landing_s": 15.69,
+  "landing_error_m": 0.13,
+  "touchdown_ned": [
+   -9.83,
+   8.55
+  ],
+  "emergency_to_landed_s": 26.66,
+  "total_s": 52.67
+ },
+ "target": {
+  "north_m": -9.96,
+  "east_m": 8.55,
+  "score": 0.682,
+  "clearance_m": 4.16,
+  "distance_m": 10.44
+ },
+ "replans": 0,
+ "states": [
+  "IDLE",
+  "NORMAL_FLIGHT",
+  "EMERGENCY_DETECTED",
+  "IMAGE_ACQUISITION",
+  "HAZARD_DETECTION",
+  "LANDING_SITE_PLANNING",
+  "TARGET_VALIDATION",
+  "NAVIGATION_TO_TARGET",
+  "IMAGE_ACQUISITION",
+  "HAZARD_DETECTION",
+  "LANDING_SITE_PLANNING",
+  "LANDING",
+  "LANDED"
+ ],
+ "resources": {
+  "cpu_pct_system": {
+   "mean": 6.7,
+   "max": 8.9
+  },
+  "ram_used_gb": {
+   "mean": 6.6,
+   "max": 6.68
+  },
+  "proc_rss_mb": {
+   "mean": 1494.4,
+   "max": 1512.7
+  },
+  "gpu_mem_alloc_mb": {
+   "mean": 10.7,
+   "max": 10.8
+  },
+  "gpu_mem_reserved_mb": {
+   "mean": 115.8,
+   "max": 167.8
+  }
+ },
+ "truth_at_end": {
+  "available": true,
+  "true_ned": [
+   -9.84,
+   8.58
+  ],
+  "true_alt": -0.01,
+  "nearest_object": "person_visitor_2",
+  "gap_to_nearest_object_m": 7.45
+ },
+ "camera_stats": {
+  "frames": 1586,
+  "decode_errors": 0,
+  "last_error": "",
+  "max_gap_s": 0.117,
+  "status": "OK",
+  "fps": 29.98,
+  "last_seq": 1860,
+  "last_sim_time": 70.568,
+  "resolution": "1280x960"
+ },
+ "scenario": "S06_multi_hazard",
+ "description": "Multiple hazards in one image (people, vehicles, tree)",
+ "started": "2026-12-15T17:02:51.227785",
+ "ended": "2026-12-15T17:04:10.740956",
+ "trigger": "battery",
+ "model": "yolo11n.pt",
+ "versions": {
+  "px4": "v1.18.0-beta1 (SITL)",
+  "gazebo": "Harmonic 8.16",
+  "mavsdk": "3.17.4",
+  "ultralytics": "8.4.239"
+ }
+}

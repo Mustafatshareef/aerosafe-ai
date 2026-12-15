@@ -202,3 +202,45 @@ All 7 steps (connect, health_check, arm, takeoff, hover, landing, disarm) passed
 **Known issues:** see Phase 6. In addition, the communication-loss test is injected at the client level (the link is not actually cut), and the PX4 EKF differs from the simulator truth by about 1 m.
 
 **Next phase:** Phase 6.
+
+---
+
+## Phase 6 — Evaluation, results, video and write-up
+**Status:** IN PROGRESS. Scenarios, raw logs, evaluation script, metrics tables, demo video and a draft report exist. Not finished: related work and references, fine-tuned perception, more repetitions per scenario, and a fair baseline comparison.
+
+**Implemented:**
+- `experiments/scenarios/scenarios.yaml`: all 14 plan scenarios (S01-S08 worlds, S09-S14 runtime injections).
+- `scripts/run_phase6_scenarios.sh`: runs scenarios end to end (fresh simulator per run).
+- `scripts/phase6_evaluate.py` → `experiments/metrics/scenario_runs.csv` + `metrics.md`. Every number is read from run files. It adds **simulator-truth safety**: vehicle on the ground, no overlap with any object (incl. the S14 injected person), class margin kept, touchdown not more than 2 m from the target.
+- `scripts/record_pipeline_video.py`: records the real simulated downward-camera stream during a run, with the state-machine state drawn on top → `experiments/results/phase6/demo_S13_emergency_in_flight_20261215_171549.mp4` (58 s, 640×480). It records the camera, not the Gazebo GUI. The position shown is from the last logged event.
+- `docs/technical_report.md` (draft, 18 sections; related work and references not written).
+
+**Tests executed (real PX4 SITL + Gazebo, 2026-12-15 16:56-17:31):** all 14 scenarios once (16:56-17:14), the S13 video run, then S02, S03, S06, S07, S13, S14, S08 a second time (17:17-17:27). After the touchdown check was added (see below), S04 and S05 were run again (17:28-17:31). **24 runs in total, each with a fresh simulator.**
+
+**Test results** (`experiments/metrics/metrics.md`):
+- First 22 runs: expected final state reached **22/22**. Landing scenarios 16/16 `LANDED`; failure scenarios 6/6 reached the right failure state: S08 → PLANNING_FAILURE ×2, S09 → PERCEPTION_FAILURE (`stale_image`), S10 → PERCEPTION_FAILURE (`yolo_inference_failed`), S11 → PLANNING_FAILURE (`planner_timeout`), S12 → COMMUNICATION_FAILURE (`telemetry lost`). Each ended in PX4 Hold.
+- **Truly safe landings (simulator truth): 13/16 in the first 22 runs (13/18 including the S04/S05 re-runs). Class margin also kept: 10/16 (10/18).**
+  - S04 trees: **landed on top of the undetected oak tree** (true altitude 4.68 m after "LANDED").
+  - S05 buildings: **landed on the roof of the undetected building** (true altitude 5.99 m).
+  - **Touchdown check added (17:30, `control/landing_controller.py`):** if the EKF relative altitude at touchdown is > 1 m, or the touchdown is > 2 m from the target, the result is LANDING_FAILURE instead of LANDED. On re-run, S04 and S05 now end in **LANDING_FAILURE `touchdown_above_ground_level`** (rel alt 4.34 m, 6.01 m). The vehicle still lands on the tree and the roof (it cannot see them), but it no longer reports success. The far-from-target rule would have flagged S14 run 2; S14 was not re-run.
+  - S14 target invalid: the person spawned at the target was **not detected** in either run. Run 1 touched down 0.05 m from the person (no contact by our geometry, margin violated). Run 2 **descended onto the person** and was pushed 8.66 m away (yaw changed 25°). **Re-verification never caught the new hazard (0/2).**
+  - S07 ×2: landed about 2.0 m from an undetected person (no contact, 3 m margin violated).
+- Timing (landing runs): emergency → target selection ≈ 2.2 s; planning 1-3 ms; navigation 2.9-6.9 s; emergency → landed 14.8-35.0 s. Emergency detection delay 0.0 s (the trigger is checked in the same loop).
+- Landing error (target vs touchdown, PX4 local position): mean 0.88 m, max 8.66 m over 18 touchdowns (excluding the S04 and S14-2 anomalies, the errors are 0.05-1.05 m).
+- Resources: system CPU mean 8.6 %, RAM ~6.6 GB used, pipeline process GPU memory reserved max 168 MB (RTX 4050), YOLO inference mean 12 ms (Phase 3).
+
+**Evidence:** `experiments/results/phase6/` (per run: `*_summary.json`, `*_events.jsonl`, `*_det.jpg`, `*_plan.jpg`; `batch_run*.out`; the demo MP4), `experiments/metrics/`.
+
+**Known issues / what NOT to trust:**
+- `LANDED` is not the same as safe. Use the truth columns.
+- 1-3 runs per scenario. The rates are indicative only.
+- The Phase 4 strategy comparison is confounded (see Phase 4). A proper comparison is not done.
+- S08 failed through `best_score_below_minimum`, not through all hazards being detected.
+
+**Remaining tasks (in order):**
+1. Fine-tune the detector on auto-labelled simulator frames (see Phase 3) and re-run Phases 3-6.
+2. Add tree/building handling (detector classes or a height/segmentation cue).
+3. ≥ 5 repetitions per scenario with randomised layouts.
+4. Fair baseline comparison.
+5. Related work + references.
+6. Gazebo GUI screen recording for the video.

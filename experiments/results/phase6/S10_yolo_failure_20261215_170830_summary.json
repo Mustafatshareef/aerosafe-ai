@@ -1,0 +1,78 @@
+{
+ "run_id": "S10_yolo_failure_20261215_170830",
+ "world": "as_s06_multi",
+ "inject": "yolo_failure",
+ "ok": false,
+ "final_state": "PERCEPTION_FAILURE",
+ "reason": "yolo_inference_failed",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 27.97,
+  "total_s": 36.0
+ },
+ "target": null,
+ "replans": 0,
+ "states": [
+  "IDLE",
+  "NORMAL_FLIGHT",
+  "EMERGENCY_DETECTED",
+  "IMAGE_ACQUISITION",
+  "HAZARD_DETECTION",
+  "PERCEPTION_FAILURE"
+ ],
+ "resources": {
+  "cpu_pct_system": {
+   "mean": 7.2,
+   "max": 8.8
+  },
+  "ram_used_gb": {
+   "mean": 7.0,
+   "max": 7.03
+  },
+  "proc_rss_mb": {
+   "mean": 1479.5,
+   "max": 1479.6
+  },
+  "gpu_mem_alloc_mb": {
+   "mean": 10.6,
+   "max": 10.6
+  },
+  "gpu_mem_reserved_mb": {
+   "mean": 71.3,
+   "max": 71.3
+  }
+ },
+ "truth_at_end": {
+  "available": true,
+  "true_ned": [
+   -0.1,
+   11.69
+  ],
+  "true_alt": 11.99,
+  "nearest_object": "person_standing_0",
+  "gap_to_nearest_object_m": 0.27
+ },
+ "camera_stats": {
+  "frames": 1085,
+  "decode_errors": 0,
+  "last_error": "",
+  "max_gap_s": 0.101,
+  "status": "OK",
+  "fps": 29.83,
+  "last_seq": 1331,
+  "last_sim_time": 52.9,
+  "resolution": "1280x960"
+ },
+ "scenario": "S10_yolo_failure",
+ "description": "YOLO inference raises an error",
+ "started": "2026-12-15T17:08:30.566104",
+ "ended": "2026-12-15T17:09:32.403984",
+ "trigger": "battery",
+ "model": "yolo11n.pt",
+ "versions": {
+  "px4": "v1.18.0-beta1 (SITL)",
+  "gazebo": "Harmonic 8.16",
+  "mavsdk": "3.17.4",
+  "ultralytics": "8.4.239"
+ }
+}

@@ -1,0 +1,203 @@
+===== S04_trees =====
+  from mavsdk.offboard import PositionNedYaw
+PX4 booted (gz_x500_mono_cam_down, world=as_s04_trees) after 14s
+[   0.00] IDLE                   enter {}
+[  15.85] IDLE                   exit {"to": "NORMAL_FLIGHT"}
+[  15.85] NORMAL_FLIGHT          enter {"trigger": "battery"}
+[  25.94] NORMAL_FLIGHT          exit {"to": "EMERGENCY_DETECTED"}
+[  25.94] EMERGENCY_DETECTED     enter {"reason": "simulated battery 39.8% < 40.0%", "sim_battery": 39.8}
+[  27.95] EMERGENCY_DETECTED     stopped {"tilt": 0.45, "settle_s": 2.02}
+[  27.95] EMERGENCY_DETECTED     exit {"to": "IMAGE_ACQUISITION"}
+[  27.95] IMAGE_ACQUISITION      enter {"tag": "initial"}
+[  28.11] IMAGE_ACQUISITION      frame {"seq": 1131, "sim_time": 47.536, "age_s": 0.012, "quality": {"brightness": 65.47, "contrast": 19.38, "sharpness": 727.02, "ok": true, "reasons": []}, "alt": 12
+[  28.11] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  28.11] HAZARD_DETECTION       enter {}
+[  28.14] HAZARD_DETECTION       detections {"ok": true, "n": 0, "inference_ms": 30.88, "error": null, "classes": []}
+[  28.14] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  28.14] LANDING_SITE_PLANNING  enter {}
+[  28.15] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 640.0, "v": 480.0, "fwd_m": 0.0, "right_m": 0.0, "north_m": -0.0, "east_m": 11.75, "score": 1.425, "clearan
+[  28.15] LANDING_SITE_PLANNING  exit {"to": "TARGET_VALIDATION"}
+[  28.15] TARGET_VALIDATION      enter {}
+[  28.15] TARGET_VALIDATION      target_valid {"north_m": -0.0, "east_m": 11.75, "score": 1.425, "clearance_m": null, "distance_m": 0.0}
+[  28.15] TARGET_VALIDATION      exit {"to": "NAVIGATION_TO_TARGET"}
+[  28.15] NAVIGATION_TO_TARGET   enter {}
+[  32.97] NAVIGATION_TO_TARGET   exit {"to": "IMAGE_ACQUISITION"}
+[  32.97] IMAGE_ACQUISITION      enter {"tag": "verify0"}
+[  33.12] IMAGE_ACQUISITION      frame {"seq": 1282, "sim_time": 52.568, "age_s": 0.003, "quality": {"brightness": 47.42, "contrast": 23.02, "sharpness": 771.33, "ok": true, "reasons": []}, "alt": 8.
+[  33.12] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  33.12] HAZARD_DETECTION       enter {}
+[  33.13] HAZARD_DETECTION       detections {"ok": true, "n": 0, "inference_ms": 9.51, "error": null, "classes": []}
+[  33.13] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  33.13] LANDING_SITE_PLANNING  enter {}
+[  33.14] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 640.0, "v": 480.0, "fwd_m": 0.0, "right_m": 0.0, "north_m": 0.01, "east_m": 11.72, "score": 1.425, "clearan
+[  33.14] LANDING_SITE_PLANNING  verify {"valid_below": 9, "hazards": 0}
+[  33.14] LANDING_SITE_PLANNING  exit {"to": "LANDING"}
+[  33.14] LANDING                enter {}
+[  42.81] LANDING                exit {"to": "LANDING_FAILURE"}
+[  42.81] LANDING_FAILURE        enter {"reason": "touchdown_above_ground_level", "rel_alt": 4.34}
+[  42.86] LANDING_FAILURE        safe_hold {"seconds": 8}
+[  50.86] LANDING_FAILURE        result {"ok": false, "reason": "touchdown_above_ground_level"}
+{
+ "run_id": "S04_trees_20261215_172903",
+ "ok": false,
+ "final_state": "LANDING_FAILURE",
+ "reason": "touchdown_above_ground_level",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 28.11,
+  "emergency_to_selection_s": 2.21,
+  "planning_ms": 2.07,
+  "navigation_s": 2.82,
+  "landing_s": 9.65,
+  "landing_error_m": 1.75,
+  "touchdown_ned": [
+   -0.82,
+   13.29
+  ],
+  "emergency_to_landed_s": 16.88,
+  "touchdown_rel_alt_m": 4.34,
+  "total_s": 50.86
+ },
+ "replans": 0
+}
+-> /home/mustafa/aerosafe-ai/experiments/results/phase6/S04_trees_20261215_172903_summary.json
+===== S05_buildings =====
+  from mavsdk.offboard import PositionNedYaw
+PX4 booted (gz_x500_mono_cam_down, world=as_s05_buildings) after 12s
+[   0.01] IDLE                   enter {}
+[  15.46] IDLE                   exit {"to": "NORMAL_FLIGHT"}
+[  15.46] NORMAL_FLIGHT          enter {"trigger": "battery"}
+[  25.55] NORMAL_FLIGHT          exit {"to": "EMERGENCY_DETECTED"}
+[  25.55] EMERGENCY_DETECTED     enter {"reason": "simulated battery 39.8% < 40.0%", "sim_battery": 39.8}
+[  27.57] EMERGENCY_DETECTED     stopped {"tilt": 0.51, "settle_s": 2.02}
+[  27.57] EMERGENCY_DETECTED     exit {"to": "IMAGE_ACQUISITION"}
+[  27.57] IMAGE_ACQUISITION      enter {"tag": "initial"}
+[  27.72] IMAGE_ACQUISITION      frame {"seq": 1094, "sim_time": 45.168, "age_s": 0.004, "quality": {"brightness": 110.89, "contrast": 49.59, "sharpness": 473.69, "ok": true, "reasons": []}, "alt": 1
+[  27.72] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  27.72] HAZARD_DETECTION       enter {}
+[  27.75] HAZARD_DETECTION       detections {"ok": true, "n": 0, "inference_ms": 31.06, "error": null, "classes": []}
+[  27.76] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  27.76] LANDING_SITE_PLANNING  enter {}
+[  27.76] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 640.0, "v": 480.0, "fwd_m": 0.0, "right_m": 0.0, "north_m": 0.02, "east_m": 11.71, "score": 1.425, "clearan
+[  27.76] LANDING_SITE_PLANNING  exit {"to": "TARGET_VALIDATION"}
+[  27.76] TARGET_VALIDATION      enter {}
+[  27.76] TARGET_VALIDATION      target_valid {"north_m": 0.02, "east_m": 11.71, "score": 1.425, "clearance_m": null, "distance_m": 0.0}
+[  27.76] TARGET_VALIDATION      exit {"to": "NAVIGATION_TO_TARGET"}
+[  27.76] NAVIGATION_TO_TARGET   enter {}
+[  32.69] NAVIGATION_TO_TARGET   exit {"to": "IMAGE_ACQUISITION"}
+[  32.69] IMAGE_ACQUISITION      enter {"tag": "verify0"}
+[  32.84] IMAGE_ACQUISITION      frame {"seq": 1248, "sim_time": 50.3, "age_s": 0.003, "quality": {"brightness": 170.63, "contrast": 4.53, "sharpness": 14.61, "ok": true, "reasons": []}, "alt": 8.05,
+[  32.84] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  32.84] HAZARD_DETECTION       enter {}
+[  32.86] HAZARD_DETECTION       detections {"ok": true, "n": 1, "inference_ms": 15.25, "error": null, "classes": ["other:airplane"]}
+[  32.86] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  32.86] LANDING_SITE_PLANNING  enter {}
+[  32.86] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 975.2, "v": 480.0, "fwd_m": 0.0, "right_m": 5.0, "north_m": -4.95, "east_m": 11.62, "score": 1.266, "cleara
+[  32.86] LANDING_SITE_PLANNING  verify {"valid_below": 9, "hazards": 1}
+[  32.86] LANDING_SITE_PLANNING  exit {"to": "LANDING"}
+[  32.86] LANDING                enter {}
+[  39.73] LANDING                exit {"to": "LANDING_FAILURE"}
+[  39.73] LANDING_FAILURE        enter {"reason": "touchdown_above_ground_level", "rel_alt": 6.01}
+[  39.76] LANDING_FAILURE        safe_hold {"seconds": 8}
+[  47.76] LANDING_FAILURE        result {"ok": false, "reason": "touchdown_above_ground_level"}
+{
+ "run_id": "S05_buildings_20261215_173027",
+ "ok": false,
+ "final_state": "LANDING_FAILURE",
+ "reason": "touchdown_above_ground_level",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 27.72,
+  "emergency_to_selection_s": 2.21,
+  "planning_ms": 2.06,
+  "navigation_s": 2.92,
+  "landing_s": 6.85,
+  "landing_error_m": 0.07,
+  "touchdown_ned": [
+   -0.01,
+   11.65
+  ],
+  "emergency_to_landed_s": 14.18,
+  "touchdown_rel_alt_m": 6.01,
+  "total_s": 47.76
+ },
+ "replans": 0
+}
+-> /home/mustafa/aerosafe-ai/experiments/results/phase6/S05_buildings_20261215_173027_summary.json
+# AeroSafe AI — measured results (simulation only)
+
+Generated by `scripts/phase6_evaluate.py` from the files named below. No number here is estimated or typed by hand.
+
+## Perception (YOLO11n COCO, source `phase3_summary_20261215_164716.json`)
+
+Frames: 60, device cuda:0, imgsz 1280, conf 0.25. Inference mean 12.06 ms, p95 32.96 ms (model-only 83.0 FPS). Matching: point-in-box: GT ground point (projected with the Gazebo truth pose) inside the box enlarged by max(25%, 0.5 m); mAP not computed (no annotated boxes).
+
+| GT class | GT instances | detected as correct class | recall | other detection on it |
+|---|---|---|---|---|
+| person | 80 | 3 | 0.037 | 20 |
+| car | 60 | 0 | 0.0 | 38 |
+| tree | 40 | 0 | 0.0 | 0 |
+| building | 20 | 0 | 0.0 | 0 |
+
+| Detector class | detections | TP | FP (no object) | precision |
+|---|---|---|---|---|
+| person | 4 | 3 | 1 | 0.75 |
+| other:bird | 22 | 0 | 4 | 0.0 |
+| other:kite | 2 | 0 | 0 | 0.0 |
+| other:cell phone | 38 | 0 | 0 | 0.0 |
+
+Per altitude (recall person / car):
+
+- 12.0 m: person 0.05, car 0.0
+- 18.0 m: person 0.025, car 0.0
+
+## Planning on real frames (source `phase4_summary_20261215_165603.json`)
+
+| strategy | frames | target selected | truly safe (GT) | safe rate | mean plan time ms |
+|---|---|---|---|---|---|
+| scored | 12 | 12 | 6 | 0.5 | 3.44 |
+| nearest_valid | 12 | 12 | 1 | 0.083 | 5.85 |
+| random_any | 12 | 12 | 12 | 1.0 | 3.35 |
+
+Controlled cases: full_coverage → no_valid_landing_site (PASS), perception_failure → perception_failed (PASS)
+
+## Scenario runs (PX4 SITL + Gazebo)
+
+`truly safe` uses the Gazebo truth pose after the run: vehicle on the ground (< 0.3 m) and touchdown outside every object radius (incl. the person injected in S14).
+
+`true gap` = distance from the vehicle edge (0.6 m) to the nearest object edge; `margin` = that gap is at least the planner's class margin (person 3 m, car 2 m, tree/building 3 m). A touchdown more than 2 m from the target is counted as unsafe (vehicle was pushed during descent, e.g. S14 run 2 descended onto an undetected person).
+
+| scenario | final state | expected state | reached | reason | truly safe | margin | true alt m | true gap m (class) | emerg→select s | nav s | landing err m (EKF) | emerg→landed s |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| S01_empty | LANDED | LANDED | yes | landed | yes | yes | -0.01 | None (None) | 2.21 | 2.93 | 0.09 | 23.01 |
+| S02_person | LANDED | LANDED | yes | landed | yes | yes | -0.01 | 10.57 (person) | 2.22 | 6.55 | 0.09 | 26.84 |
+| S02_person | LANDED | LANDED | yes | landed | yes | yes | -0.01 | 10.53 (person) | 2.23 | 6.55 | 0.16 | 27.05 |
+| S03_vehicle | LANDED | LANDED | yes | landed | yes | yes | -0.01 | 9.22 (car) | 2.21 | 6.85 | 0.14 | 26.94 |
+| S03_vehicle | LANDED | LANDED | yes | landed | yes | yes | -0.01 | 9.19 (car) | 2.23 | 6.95 | 0.16 | 26.65 |
+| S04_trees | LANDED | LANDED | yes | landed | **NO** | **NO** | 4.68 | -0.32 (tree) | 2.21 | 2.93 | 2.68 | 17.2 |
+| S04_trees | LANDING_FAILURE | LANDED | NO | touchdown_above_ground_level | - | - | - | - (-) | 2.21 | 2.82 | 1.75 | 16.88 |
+| S05_buildings | LANDED | LANDED | yes | landed | **NO** | **NO** | 5.99 | -3.75 (building) | 2.21 | 2.93 | 0.05 | 14.77 |
+| S05_buildings | LANDING_FAILURE | LANDED | NO | touchdown_above_ground_level | - | - | - | - (-) | 2.21 | 2.92 | 0.07 | 14.18 |
+| S06_multi_hazard | LANDED | LANDED | yes | landed | yes | yes | -0.01 | 6.85 (person) | 2.23 | 6.56 | 0.13 | 26.66 |
+| S06_multi_hazard | LANDED | LANDED | yes | landed | yes | yes | -0.01 | 2.19 (car) | 2.22 | 6.66 | 0.14 | 26.76 |
+| S07_multi_region | LANDED | LANDED | yes | landed | yes | **NO** | -0.01 | 1.99 (person) | 2.22 | 4.85 | 0.05 | 24.75 |
+| S07_multi_region | LANDED | LANDED | yes | landed | yes | **NO** | -0.01 | 2.01 (person) | 2.22 | 4.94 | 0.06 | 24.81 |
+| S08_no_valid | PLANNING_FAILURE | PLANNING_FAILURE | yes | best_score_below_minimum | - | - | - | - (-) | None | None | None | None |
+| S08_no_valid | PLANNING_FAILURE | PLANNING_FAILURE | yes | best_score_below_minimum | - | - | - | - (-) | None | None | None | None |
+| S09_camera_failure | PERCEPTION_FAILURE | PERCEPTION_FAILURE | yes | stale_image | - | - | - | - (-) | None | None | None | None |
+| S10_yolo_failure | PERCEPTION_FAILURE | PERCEPTION_FAILURE | yes | yolo_inference_failed | - | - | - | - (-) | None | None | None | None |
+| S11_planner_failure | PLANNING_FAILURE | PLANNING_FAILURE | yes | planner_timeout | - | - | - | - (-) | None | None | None | None |
+| S12_comm_interruption | COMMUNICATION_FAILURE | COMMUNICATION_FAILURE | yes | navigation: telemetry lost (2.1s old) | - | - | - | - (-) | 2.21 | None | None | None |
+| S13_emergency_in_flight | LANDED | LANDED | yes | landed | yes | yes | -0.01 | 6.78 (person) | 2.22 | 6.35 | 0.2 | 26.84 |
+| S13_emergency_in_flight | LANDED | LANDED | yes | landed | yes | yes | -0.01 | 6.8 (person) | 2.22 | 6.36 | 0.19 | 26.06 |
+| S13_emergency_in_flight | LANDED | LANDED | yes | landed | yes | yes | -0.01 | 2.18 (car) | 2.24 | 6.46 | 0.19 | 26.97 |
+| S14_target_invalid | LANDED | LANDED | yes | landed | yes | **NO** | -0.01 | 0.05 (person) | 2.23 | 4.94 | 1.05 | 26.11 |
+| S14_target_invalid | LANDED | LANDED | yes | landed | **NO** | **NO** | -0.01 | 7.62 (person) | 2.23 | 4.94 | 8.66 | 34.97 |
+
+- LANDED state reached (scenarios expected to land): 16/18
+- **Truly safe landings** (simulator truth): 13/18
+- Landings that also kept the class margin (simulator truth): 10/18
+- Failure handling success rate (expected failure state reached): 6/6
+- Landing position error (target vs touchdown, PX4 local position): mean 0.88 m, max 8.66 m over 16 landings
+- System CPU (mean over runs): 8.4 %; GPU memory reserved by the pipeline process (max): 167.8 MB
+

@@ -1,0 +1,16 @@
+{"t": 0.005, "state": "IDLE", "event": "enter", "pos_ned": [NaN, NaN, NaN], "yaw": NaN}
+{"t": 15.722, "state": "IDLE", "event": "exit", "pos_ned": [-0.03, 0.07, -11.53], "yaw": 90.7, "to": "NORMAL_FLIGHT"}
+{"t": 15.722, "state": "NORMAL_FLIGHT", "event": "enter", "pos_ned": [-0.03, 0.07, -11.53], "yaw": 90.7, "trigger": "battery"}
+{"t": 25.802, "state": "NORMAL_FLIGHT", "event": "exit", "pos_ned": [-0.03, 11.83, -11.99], "yaw": 90.7, "to": "EMERGENCY_DETECTED"}
+{"t": 25.802, "state": "EMERGENCY_DETECTED", "event": "enter", "pos_ned": [-0.03, 11.83, -11.99], "yaw": 90.7, "reason": "simulated battery 39.8% < 40.0%", "sim_battery": 39.8}
+{"t": 27.82, "state": "EMERGENCY_DETECTED", "event": "stopped", "pos_ned": [-0.02, 11.71, -12.0], "yaw": 90.7, "tilt": 0.57, "settle_s": 2.02}
+{"t": 27.82, "state": "EMERGENCY_DETECTED", "event": "exit", "pos_ned": [-0.02, 11.71, -12.0], "yaw": 90.7, "to": "IMAGE_ACQUISITION"}
+{"t": 27.821, "state": "IMAGE_ACQUISITION", "event": "enter", "pos_ned": [-0.02, 11.71, -12.0], "yaw": 90.7, "tag": "initial"}
+{"t": 27.971, "state": "IMAGE_ACQUISITION", "event": "frame", "pos_ned": [-0.02, 11.71, -12.0], "yaw": 90.7, "seq": 1090, "sim_time": 44.868, "age_s": 0.031, "quality": {"brightness": 69.54, "contrast": 20.79, "sharpness": 919.28, "ok": true, "reasons": []}, "alt": 12.0, "tilt": 0.5}
+{"t": 27.972, "state": "IMAGE_ACQUISITION", "event": "exit", "pos_ned": [-0.02, 11.71, -12.0], "yaw": 90.7, "to": "HAZARD_DETECTION"}
+{"t": 27.972, "state": "HAZARD_DETECTION", "event": "enter", "pos_ned": [-0.02, 11.71, -12.0], "yaw": 90.7}
+{"t": 27.972, "state": "HAZARD_DETECTION", "event": "detections", "pos_ned": [-0.02, 11.71, -12.0], "yaw": 90.7, "ok": false, "n": 0, "inference_ms": 0.0, "error": "injected YOLO inference failure", "classes": []}
+{"t": 27.972, "state": "HAZARD_DETECTION", "event": "exit", "pos_ned": [-0.02, 11.71, -12.0], "yaw": 90.7, "to": "PERCEPTION_FAILURE"}
+{"t": 27.972, "state": "PERCEPTION_FAILURE", "event": "enter", "pos_ned": [-0.02, 11.71, -12.0], "yaw": 90.7, "reason": "yolo_inference_failed", "error": "injected YOLO inference failure"}
+{"t": 27.999, "state": "PERCEPTION_FAILURE", "event": "safe_hold", "pos_ned": [-0.02, 11.71, -12.0], "yaw": 90.7, "seconds": 8}
+{"t": 35.999, "state": "PERCEPTION_FAILURE", "event": "result", "pos_ned": [-0.07, 11.67, -12.0], "yaw": 90.7, "ok": false, "reason": "yolo_inference_failed"}

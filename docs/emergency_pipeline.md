@@ -25,7 +25,7 @@ Runner: `scripts/run_full_pipeline.py --scenario <id>`. Configs: `configs/emerge
 | TARGET_VALIDATION | target | finite, ≤ 25 m away, candidate valid | PLANNING_FAILURE `target_invalid` |
 | NAVIGATION_TO_TARGET | validated target | above the target at cruise altitude, then down to 8 m | 60 s → NAVIGATION_FAILURE; telemetry older than 2 s → COMMUNICATION_FAILURE |
 | (verify) | at 8 m above the target | fresh frame → plan → a valid candidate within 1.5 m below the vehicle | not valid → replan from the new frame (max 2), then PLANNING_FAILURE |
-| LANDING | verified | PX4 land, `in_air == False`, `armed == False` | 90 s → LANDING_FAILURE |
+| LANDING | verified | PX4 land, `in_air == False`, `armed == False`, touchdown rel. altitude ≤ 1 m and ≤ 2 m from the target | 90 s → LANDING_FAILURE; touchdown above ground level (tree, roof) or far from the target → LANDING_FAILURE |
 | LANDED | touchdown + disarm | — | landing error recorded |
 
 **Failure states** (PERCEPTION_, PLANNING_, NAVIGATION_, COMMUNICATION_, LANDING_FAILURE):

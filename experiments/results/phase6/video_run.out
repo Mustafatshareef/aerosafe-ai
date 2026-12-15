@@ -1,0 +1,66 @@
+/home/mustafa/aerosafe-ai/control/landing_controller.py:24: FutureWarning: The 'mavsdk' package has been renamed to 'mavsdk-grpc'. This is the last release of the gRPC wrapper under the 'mavsdk' name: that name now refers to the native MAVSDK binding, which has a different API.
+  To carry on with this API, install 'mavsdk-grpc' and use 'import mavsdk_grpc as mavsdk'. The code is identical, development continues there (including releases for MAVSDK v4), and it installs under a separate import name so it cannot collide with the native binding.
+  To freeze instead, pin 'mavsdk<4' (no further updates).
+  To migrate, see https://mavsdk.mavlink.io/main/en/python/migration.html
+  from mavsdk.offboard import PositionNedYaw
+PX4 booted (gz_x500_mono_cam_down, world=as_s06_multi) after 14s
+[   0.01] IDLE                   enter {}
+[  15.70] IDLE                   exit {"to": "NORMAL_FLIGHT"}
+[  15.70] NORMAL_FLIGHT          enter {"trigger": "battery"}
+[  25.79] NORMAL_FLIGHT          exit {"to": "EMERGENCY_DETECTED"}
+[  25.79] EMERGENCY_DETECTED     enter {"reason": "simulated battery 39.8% < 40.0%", "sim_battery": 39.8}
+[  27.80] EMERGENCY_DETECTED     stopped {"tilt": 0.53, "settle_s": 2.02}
+[  27.80] EMERGENCY_DETECTED     exit {"to": "IMAGE_ACQUISITION"}
+[  27.80] IMAGE_ACQUISITION      enter {"tag": "initial"}
+[  27.96] IMAGE_ACQUISITION      frame {"seq": 1116, "sim_time": 46.868, "age_s": 0.024, "quality": {"brightness": 69.53, "contrast": 20.84, "sharpness": 917.52, "ok": true, "reasons": []}, "alt": 12
+[  27.96] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  27.96] HAZARD_DETECTION       enter {}
+[  27.99] HAZARD_DETECTION       detections {"ok": true, "n": 4, "inference_ms": 35.73, "error": null, "classes": ["other:cell phone", "other:bird", "other:cell phone", "other:bird"]}
+[  28.00] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  28.00] LANDING_SITE_PLANNING  enter {}
+[  28.01] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 1089.8, "v": 614.9, "fwd_m": -3.0, "right_m": 10.0, "north_m": -9.98, "east_m": 8.55, "score": 0.697, "clea
+[  28.01] LANDING_SITE_PLANNING  exit {"to": "TARGET_VALIDATION"}
+[  28.01] TARGET_VALIDATION      enter {}
+[  28.01] TARGET_VALIDATION      target_valid {"north_m": -9.98, "east_m": 8.55, "score": 0.697, "clearance_m": 4.27, "distance_m": 10.44}
+[  28.01] TARGET_VALIDATION      exit {"to": "NAVIGATION_TO_TARGET"}
+[  28.01] NAVIGATION_TO_TARGET   enter {}
+[  36.37] NAVIGATION_TO_TARGET   exit {"to": "IMAGE_ACQUISITION"}
+[  36.37] IMAGE_ACQUISITION      enter {"tag": "verify0"}
+[  36.52] IMAGE_ACQUISITION      frame {"seq": 1373, "sim_time": 55.436, "age_s": 0.025, "quality": {"brightness": 72.7, "contrast": 11.91, "sharpness": 193.83, "ok": true, "reasons": []}, "alt": 8.0
+[  36.52] IMAGE_ACQUISITION      exit {"to": "HAZARD_DETECTION"}
+[  36.52] HAZARD_DETECTION       enter {}
+[  36.53] HAZARD_DETECTION       detections {"ok": true, "n": 0, "inference_ms": 12.41, "error": null, "classes": []}
+[  36.53] HAZARD_DETECTION       exit {"to": "LANDING_SITE_PLANNING"}
+[  36.53] LANDING_SITE_PLANNING  enter {}
+[  36.54] LANDING_SITE_PLANNING  plan {"ok": true, "reason": "selected", "selected": {"u": 640.0, "v": 480.0, "fwd_m": 0.0, "right_m": 0.0, "north_m": -9.84, "east_m": 8.55, "score": 1.425, "clearan
+[  36.54] LANDING_SITE_PLANNING  verify {"valid_below": 9, "hazards": 0}
+[  36.54] LANDING_SITE_PLANNING  exit {"to": "LANDING"}
+[  36.54] LANDING                enter {}
+[  51.84] LANDING                exit {"to": "LANDED"}
+[  51.84] LANDED                 enter {"landing_error_m": 0.19}
+[  51.84] LANDED                 result {"ok": true, "reason": "landed"}
+{
+ "run_id": "S13_emergency_in_flight_20261215_171549",
+ "ok": true,
+ "final_state": "LANDED",
+ "reason": "landed",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 27.96,
+  "emergency_to_selection_s": 2.22,
+  "planning_ms": 3.34,
+  "navigation_s": 6.36,
+  "landing_s": 15.28,
+  "landing_error_m": 0.19,
+  "touchdown_ned": [
+   -9.79,
+   8.53
+  ],
+  "emergency_to_landed_s": 26.06,
+  "total_s": 51.84
+ },
+ "replans": 0
+}
+-> /home/mustafa/aerosafe-ai/experiments/results/phase6/S13_emergency_in_flight_20261215_171549_summary.json
+recorded 579 frames (58 s) -> /home/mustafa/aerosafe-ai/experiments/results/phase6/demo_S13_emergency_in_flight_20261215_171549.mp4; pipeline exit 0
+exit=0

@@ -17,6 +17,8 @@ mission:
   max_target_distance_m: 25.0 # TARGET_VALIDATION rejects targets farther than this
   verify_altitude_m: 8.0      # descend to this above the target and re-check it
   final_check_radius_m: 1.5   # target must still be valid within this before landing
+  max_touchdown_rel_alt_m: 1.0  # touchdown higher than this above take-off level -> LANDING_FAILURE
+  max_touchdown_error_m: 2.0    # touchdown farther than this from the target -> LANDING_FAILURE
 
 timeouts_s:
   normal_flight: 60

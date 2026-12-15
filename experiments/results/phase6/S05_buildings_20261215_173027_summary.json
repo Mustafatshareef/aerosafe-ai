@@ -1,0 +1,102 @@
+{
+ "run_id": "S05_buildings_20261215_173027",
+ "world": "as_s05_buildings",
+ "inject": "none",
+ "ok": false,
+ "final_state": "LANDING_FAILURE",
+ "reason": "touchdown_above_ground_level",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 27.72,
+  "emergency_to_selection_s": 2.21,
+  "planning_ms": 2.06,
+  "navigation_s": 2.92,
+  "landing_s": 6.85,
+  "landing_error_m": 0.07,
+  "touchdown_ned": [
+   -0.01,
+   11.65
+  ],
+  "emergency_to_landed_s": 14.18,
+  "touchdown_rel_alt_m": 6.01,
+  "total_s": 47.76
+ },
+ "target": {
+  "north_m": 0.02,
+  "east_m": 11.71,
+  "score": 1.425,
+  "clearance_m": null,
+  "distance_m": 0.0
+ },
+ "replans": 0,
+ "states": [
+  "IDLE",
+  "NORMAL_FLIGHT",
+  "EMERGENCY_DETECTED",
+  "IMAGE_ACQUISITION",
+  "HAZARD_DETECTION",
+  "LANDING_SITE_PLANNING",
+  "TARGET_VALIDATION",
+  "NAVIGATION_TO_TARGET",
+  "IMAGE_ACQUISITION",
+  "HAZARD_DETECTION",
+  "LANDING_SITE_PLANNING",
+  "LANDING",
+  "LANDING_FAILURE"
+ ],
+ "resources": {
+  "cpu_pct_system": {
+   "mean": 6.0,
+   "max": 8.7
+  },
+  "ram_used_gb": {
+   "mean": 6.9,
+   "max": 6.97
+  },
+  "proc_rss_mb": {
+   "mean": 1492.7,
+   "max": 1512.8
+  },
+  "gpu_mem_alloc_mb": {
+   "mean": 10.7,
+   "max": 10.8
+  },
+  "gpu_mem_reserved_mb": {
+   "mean": 112.4,
+   "max": 167.8
+  }
+ },
+ "truth_at_end": {
+  "available": true,
+  "true_ned": [
+   -0.04,
+   11.69
+  ],
+  "true_alt": 5.99,
+  "nearest_object": "building_0",
+  "gap_to_nearest_object_m": -3.18
+ },
+ "camera_stats": {
+  "frames": 1439,
+  "decode_errors": 0,
+  "last_error": "",
+  "max_gap_s": 0.112,
+  "status": "OK",
+  "fps": 30.03,
+  "last_seq": 1695,
+  "last_sim_time": 65.2,
+  "resolution": "1280x960"
+ },
+ "scenario": "S05_buildings",
+ "description": "Landing area containing buildings",
+ "started": "2026-12-15T17:30:27.133228",
+ "ended": "2026-12-15T17:31:40.723694",
+ "trigger": "battery",
+ "model": "yolo11n.pt",
+ "versions": {
+  "px4": "v1.18.0-beta1 (SITL)",
+  "gazebo": "Harmonic 8.16",
+  "mavsdk": "3.17.4",
+  "ultralytics": "8.4.239"
+ }
+}

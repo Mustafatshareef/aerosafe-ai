@@ -1,0 +1,79 @@
+{
+ "run_id": "S08_no_valid_20261215_172601",
+ "world": "as_s08_no_valid",
+ "inject": "none",
+ "ok": false,
+ "final_state": "PLANNING_FAILURE",
+ "reason": "best_score_below_minimum",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 28.23,
+  "total_s": 37.09
+ },
+ "target": null,
+ "replans": 0,
+ "states": [
+  "IDLE",
+  "NORMAL_FLIGHT",
+  "EMERGENCY_DETECTED",
+  "IMAGE_ACQUISITION",
+  "HAZARD_DETECTION",
+  "LANDING_SITE_PLANNING",
+  "PLANNING_FAILURE"
+ ],
+ "resources": {
+  "cpu_pct_system": {
+   "mean": 9.5,
+   "max": 13.3
+  },
+  "ram_used_gb": {
+   "mean": 7.3,
+   "max": 7.43
+  },
+  "proc_rss_mb": {
+   "mean": 1530.2,
+   "max": 1710.1
+  },
+  "gpu_mem_alloc_mb": {
+   "mean": 10.6,
+   "max": 10.8
+  },
+  "gpu_mem_reserved_mb": {
+   "mean": 94.8,
+   "max": 167.8
+  }
+ },
+ "truth_at_end": {
+  "available": true,
+  "true_ned": [
+   -0.07,
+   11.77
+  ],
+  "true_alt": 11.96,
+  "nearest_object": "person_standing_24",
+  "gap_to_nearest_object_m": 0.92
+ },
+ "camera_stats": {
+  "frames": 1119,
+  "decode_errors": 0,
+  "last_error": "",
+  "max_gap_s": 0.108,
+  "status": "OK",
+  "fps": 30.05,
+  "last_seq": 1382,
+  "last_sim_time": 54.3,
+  "resolution": "1280x960"
+ },
+ "scenario": "S08_no_valid",
+ "description": "No valid landing region (crowd and cars spread over the whole view)",
+ "started": "2026-12-15T17:26:01.538682",
+ "ended": "2026-12-15T17:27:05.432334",
+ "trigger": "battery",
+ "model": "yolo11n.pt",
+ "versions": {
+  "px4": "v1.18.0-beta1 (SITL)",
+  "gazebo": "Harmonic 8.16",
+  "mavsdk": "3.17.4",
+  "ultralytics": "8.4.239"
+ }
+}

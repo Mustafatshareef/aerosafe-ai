@@ -1,0 +1,101 @@
+{
+ "run_id": "S04_trees_20261215_170024",
+ "world": "as_s04_trees",
+ "inject": "none",
+ "ok": true,
+ "final_state": "LANDED",
+ "reason": "landed",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 27.68,
+  "emergency_to_selection_s": 2.21,
+  "planning_ms": 2.08,
+  "navigation_s": 2.93,
+  "landing_s": 9.87,
+  "landing_error_m": 2.68,
+  "touchdown_ned": [
+   -1.85,
+   13.64
+  ],
+  "emergency_to_landed_s": 17.2,
+  "total_s": 42.71
+ },
+ "target": {
+  "north_m": -0.01,
+  "east_m": 11.69,
+  "score": 1.425,
+  "clearance_m": null,
+  "distance_m": 0.01
+ },
+ "replans": 0,
+ "states": [
+  "IDLE",
+  "NORMAL_FLIGHT",
+  "EMERGENCY_DETECTED",
+  "IMAGE_ACQUISITION",
+  "HAZARD_DETECTION",
+  "LANDING_SITE_PLANNING",
+  "TARGET_VALIDATION",
+  "NAVIGATION_TO_TARGET",
+  "IMAGE_ACQUISITION",
+  "HAZARD_DETECTION",
+  "LANDING_SITE_PLANNING",
+  "LANDING",
+  "LANDED"
+ ],
+ "resources": {
+  "cpu_pct_system": {
+   "mean": 6.8,
+   "max": 8.3
+  },
+  "ram_used_gb": {
+   "mean": 6.9,
+   "max": 6.91
+  },
+  "proc_rss_mb": {
+   "mean": 1482.1,
+   "max": 1490.2
+  },
+  "gpu_mem_alloc_mb": {
+   "mean": 10.7,
+   "max": 10.8
+  },
+  "gpu_mem_reserved_mb": {
+   "mean": 105.8,
+   "max": 167.8
+  }
+ },
+ "truth_at_end": {
+  "available": true,
+  "true_ned": [
+   -1.8,
+   13.71
+  ],
+  "true_alt": 4.68,
+  "nearest_object": "tree_oak_0",
+  "gap_to_nearest_object_m": 0.28
+ },
+ "camera_stats": {
+  "frames": 1288,
+  "decode_errors": 0,
+  "last_error": "",
+  "max_gap_s": 0.128,
+  "status": "OK",
+  "fps": 29.98,
+  "last_seq": 1544,
+  "last_sim_time": 60.136,
+  "resolution": "1280x960"
+ },
+ "scenario": "S04_trees",
+ "description": "Landing area containing trees",
+ "started": "2026-12-15T17:00:24.988699",
+ "ended": "2026-12-15T17:01:33.492732",
+ "trigger": "battery",
+ "model": "yolo11n.pt",
+ "versions": {
+  "px4": "v1.18.0-beta1 (SITL)",
+  "gazebo": "Harmonic 8.16",
+  "mavsdk": "3.17.4",
+  "ultralytics": "8.4.239"
+ }
+}

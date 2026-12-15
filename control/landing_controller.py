@@ -313,6 +313,16 @@ class EmergencyLandingPipeline:
         self.metrics.update(landing_s=round(time.time() - t_land, 2),
                             landing_error_m=round(err, 2),
                             touchdown_ned=[round(s.north, 2), round(s.east, 2)],
-                            emergency_to_landed_s=round(time.time() - t_em, 2))
+                            emergency_to_landed_s=round(time.time() - t_em, 2),
+                            touchdown_rel_alt_m=round(s.rel_alt, 2))
+        # Landing confirmation: PX4 also reports "landed" on top of a tree or a roof.
+        # Touchdown well above the take-off ground level, or far from the target
+        # (pushed during descent), is NOT accepted as a successful landing.
+        if s.rel_alt > self.mcfg.get("max_touchdown_rel_alt_m", 1.0):
+            return await self.fail(S.LANDING_FAILURE, "touchdown_above_ground_level",
+                                   rel_alt=round(s.rel_alt, 2))
+        if err > self.mcfg.get("max_touchdown_error_m", 2.0):
+            return await self.fail(S.LANDING_FAILURE, "touchdown_far_from_target",
+                                   error_m=round(err, 2))
         self.go(S.LANDED, landing_error_m=round(err, 2))
         return self.result(True, "landed")

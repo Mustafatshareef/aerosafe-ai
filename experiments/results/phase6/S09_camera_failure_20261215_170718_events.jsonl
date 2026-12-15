@@ -1,0 +1,13 @@
+{"t": 0.006, "state": "IDLE", "event": "enter", "pos_ned": [NaN, NaN, NaN], "yaw": NaN}
+{"t": 15.997, "state": "IDLE", "event": "exit", "pos_ned": [0.12, -0.02, -11.51], "yaw": 91.1, "to": "NORMAL_FLIGHT"}
+{"t": 15.997, "state": "NORMAL_FLIGHT", "event": "enter", "pos_ned": [0.12, -0.02, -11.51], "yaw": 91.1, "trigger": "battery"}
+{"t": 26.085, "state": "NORMAL_FLIGHT", "event": "exit", "pos_ned": [0.01, 11.8, -12.0], "yaw": 91.1, "to": "EMERGENCY_DETECTED"}
+{"t": 26.085, "state": "EMERGENCY_DETECTED", "event": "enter", "pos_ned": [0.01, 11.8, -12.0], "yaw": 91.1, "reason": "simulated battery 39.8% < 40.0%", "sim_battery": 39.8}
+{"t": 28.104, "state": "EMERGENCY_DETECTED", "event": "stopped", "pos_ned": [0.02, 11.71, -12.0], "yaw": 91.1, "tilt": 0.43, "settle_s": 2.02}
+{"t": 28.104, "state": "EMERGENCY_DETECTED", "event": "exit", "pos_ned": [0.02, 11.71, -12.0], "yaw": 91.1, "to": "IMAGE_ACQUISITION"}
+{"t": 28.104, "state": "IMAGE_ACQUISITION", "event": "enter", "pos_ned": [0.02, 11.71, -12.0], "yaw": 91.1, "tag": "initial"}
+{"t": 28.105, "state": "IMAGE_ACQUISITION", "event": "injected", "pos_ned": [0.02, 11.71, -12.0], "yaw": 91.1, "what": "camera subscription stopped"}
+{"t": 31.268, "state": "IMAGE_ACQUISITION", "event": "exit", "pos_ned": [-0.0, 11.72, -11.99], "yaw": 91.1, "to": "PERCEPTION_FAILURE"}
+{"t": 31.268, "state": "PERCEPTION_FAILURE", "event": "enter", "pos_ned": [-0.0, 11.72, -11.99], "yaw": 91.1, "reason": "stale_image"}
+{"t": 31.309, "state": "PERCEPTION_FAILURE", "event": "safe_hold", "pos_ned": [-0.0, 11.73, -11.99], "yaw": 91.1, "seconds": 8}
+{"t": 39.31, "state": "PERCEPTION_FAILURE", "event": "result", "pos_ned": [-0.0, 11.73, -11.99], "yaw": 91.1, "ok": false, "reason": "stale_image"}

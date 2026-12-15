@@ -1,0 +1,36 @@
+{"t": 0.004, "state": "IDLE", "event": "enter", "pos_ned": [NaN, NaN, NaN], "yaw": NaN}
+{"t": 15.847, "state": "IDLE", "event": "exit", "pos_ned": [0.01, 0.04, -11.52], "yaw": 91.0, "to": "NORMAL_FLIGHT"}
+{"t": 15.847, "state": "NORMAL_FLIGHT", "event": "enter", "pos_ned": [0.01, 0.04, -11.52], "yaw": 91.0, "trigger": "battery"}
+{"t": 25.937, "state": "NORMAL_FLIGHT", "event": "exit", "pos_ned": [-0.02, 11.86, -12.0], "yaw": 91.0, "to": "EMERGENCY_DETECTED"}
+{"t": 25.937, "state": "EMERGENCY_DETECTED", "event": "enter", "pos_ned": [-0.02, 11.86, -12.0], "yaw": 91.0, "reason": "simulated battery 39.8% < 40.0%", "sim_battery": 39.8}
+{"t": 27.955, "state": "EMERGENCY_DETECTED", "event": "stopped", "pos_ned": [-0.01, 11.75, -12.0], "yaw": 91.0, "tilt": 0.45, "settle_s": 2.02}
+{"t": 27.955, "state": "EMERGENCY_DETECTED", "event": "exit", "pos_ned": [-0.01, 11.75, -12.0], "yaw": 91.0, "to": "IMAGE_ACQUISITION"}
+{"t": 27.955, "state": "IMAGE_ACQUISITION", "event": "enter", "pos_ned": [-0.01, 11.75, -12.0], "yaw": 91.0, "tag": "initial"}
+{"t": 28.105, "state": "IMAGE_ACQUISITION", "event": "frame", "pos_ned": [-0.0, 11.75, -12.0], "yaw": 91.0, "seq": 1131, "sim_time": 47.536, "age_s": 0.012, "quality": {"brightness": 65.47, "contrast": 19.38, "sharpness": 727.02, "ok": true, "reasons": []}, "alt": 12.0, "tilt": 0.42}
+{"t": 28.105, "state": "IMAGE_ACQUISITION", "event": "exit", "pos_ned": [-0.0, 11.75, -12.0], "yaw": 91.0, "to": "HAZARD_DETECTION"}
+{"t": 28.105, "state": "HAZARD_DETECTION", "event": "enter", "pos_ned": [-0.0, 11.75, -12.0], "yaw": 91.0}
+{"t": 28.136, "state": "HAZARD_DETECTION", "event": "detections", "pos_ned": [-0.0, 11.75, -12.0], "yaw": 91.0, "ok": true, "n": 0, "inference_ms": 30.88, "error": null, "classes": []}
+{"t": 28.14, "state": "HAZARD_DETECTION", "event": "exit", "pos_ned": [-0.0, 11.75, -12.0], "yaw": 91.0, "to": "LANDING_SITE_PLANNING"}
+{"t": 28.14, "state": "LANDING_SITE_PLANNING", "event": "enter", "pos_ned": [-0.0, 11.75, -12.0], "yaw": 91.0}
+{"t": 28.148, "state": "LANDING_SITE_PLANNING", "event": "plan", "pos_ned": [-0.0, 11.75, -12.0], "yaw": 91.0, "ok": true, "reason": "selected", "selected": {"u": 640.0, "v": 480.0, "fwd_m": 0.0, "right_m": 0.0, "north_m": -0.0, "east_m": 11.75, "score": 1.425, "clearance_m": null, "nearest_hazard": "", "region_radius_m": 1.1, "valid": true, "reasons": [], "terms": {"clearance": 1.0, "visibility": 1.0, "validity": 1.0, "uncertainty": 0.25, "boundary": 0.0, "distance": 0.0}}, "counts": {"generated": 609, "valid": 425, "rejected": 184, "hazards": 0, "rejection_reasons": {"not_observable": 184}}, "time_ms": 2.07}
+{"t": 28.148, "state": "LANDING_SITE_PLANNING", "event": "exit", "pos_ned": [-0.0, 11.75, -12.0], "yaw": 91.0, "to": "TARGET_VALIDATION"}
+{"t": 28.148, "state": "TARGET_VALIDATION", "event": "enter", "pos_ned": [-0.0, 11.75, -12.0], "yaw": 91.0}
+{"t": 28.148, "state": "TARGET_VALIDATION", "event": "target_valid", "pos_ned": [-0.0, 11.75, -12.0], "yaw": 91.0, "north_m": -0.0, "east_m": 11.75, "score": 1.425, "clearance_m": null, "distance_m": 0.0}
+{"t": 28.148, "state": "TARGET_VALIDATION", "event": "exit", "pos_ned": [-0.0, 11.75, -12.0], "yaw": 91.0, "to": "NAVIGATION_TO_TARGET"}
+{"t": 28.148, "state": "NAVIGATION_TO_TARGET", "event": "enter", "pos_ned": [-0.0, 11.75, -12.0], "yaw": 91.0}
+{"t": 32.971, "state": "NAVIGATION_TO_TARGET", "event": "exit", "pos_ned": [0.0, 11.71, -8.06], "yaw": 91.0, "to": "IMAGE_ACQUISITION"}
+{"t": 32.971, "state": "IMAGE_ACQUISITION", "event": "enter", "pos_ned": [0.0, 11.71, -8.06], "yaw": 91.0, "tag": "verify0"}
+{"t": 33.122, "state": "IMAGE_ACQUISITION", "event": "frame", "pos_ned": [0.01, 11.72, -8.06], "yaw": 91.0, "seq": 1282, "sim_time": 52.568, "age_s": 0.003, "quality": {"brightness": 47.42, "contrast": 23.02, "sharpness": 771.33, "ok": true, "reasons": []}, "alt": 8.06, "tilt": 0.17}
+{"t": 33.122, "state": "IMAGE_ACQUISITION", "event": "exit", "pos_ned": [0.01, 11.72, -8.06], "yaw": 91.0, "to": "HAZARD_DETECTION"}
+{"t": 33.122, "state": "HAZARD_DETECTION", "event": "enter", "pos_ned": [0.01, 11.72, -8.06], "yaw": 91.0}
+{"t": 33.132, "state": "HAZARD_DETECTION", "event": "detections", "pos_ned": [0.01, 11.72, -8.06], "yaw": 91.0, "ok": true, "n": 0, "inference_ms": 9.51, "error": null, "classes": []}
+{"t": 33.135, "state": "HAZARD_DETECTION", "event": "exit", "pos_ned": [0.01, 11.72, -8.06], "yaw": 91.0, "to": "LANDING_SITE_PLANNING"}
+{"t": 33.135, "state": "LANDING_SITE_PLANNING", "event": "enter", "pos_ned": [0.01, 11.72, -8.06], "yaw": 91.0}
+{"t": 33.14, "state": "LANDING_SITE_PLANNING", "event": "plan", "pos_ned": [0.01, 11.72, -8.06], "yaw": 91.0, "ok": true, "reason": "selected", "selected": {"u": 640.0, "v": 480.0, "fwd_m": 0.0, "right_m": 0.0, "north_m": 0.01, "east_m": 11.72, "score": 1.425, "clearance_m": null, "nearest_hazard": "", "region_radius_m": 1.1, "valid": true, "reasons": [], "terms": {"clearance": 1.0, "visibility": 1.0, "validity": 1.0, "uncertainty": 0.25, "boundary": 0.0, "distance": 0.0}}, "counts": {"generated": 285, "valid": 165, "rejected": 120, "hazards": 0, "rejection_reasons": {"not_observable": 120}}, "time_ms": 1.03}
+{"t": 33.14, "state": "LANDING_SITE_PLANNING", "event": "verify", "pos_ned": [0.01, 11.72, -8.06], "yaw": 91.0, "valid_below": 9, "hazards": 0}
+{"t": 33.14, "state": "LANDING_SITE_PLANNING", "event": "exit", "pos_ned": [0.01, 11.72, -8.06], "yaw": 91.0, "to": "LANDING"}
+{"t": 33.14, "state": "LANDING", "event": "enter", "pos_ned": [0.01, 11.72, -8.06], "yaw": 91.0}
+{"t": 42.815, "state": "LANDING", "event": "exit", "pos_ned": [-0.82, 13.29, -4.34], "yaw": 230.0, "to": "LANDING_FAILURE"}
+{"t": 42.815, "state": "LANDING_FAILURE", "event": "enter", "pos_ned": [-0.82, 13.29, -4.34], "yaw": 230.0, "reason": "touchdown_above_ground_level", "rel_alt": 4.34}
+{"t": 42.859, "state": "LANDING_FAILURE", "event": "safe_hold", "pos_ned": [-0.82, 13.29, -4.34], "yaw": 230.1, "seconds": 8}
+{"t": 50.861, "state": "LANDING_FAILURE", "event": "result", "pos_ned": [-0.82, 13.19, -4.33], "yaw": 245.9, "ok": false, "reason": "touchdown_above_ground_level"}

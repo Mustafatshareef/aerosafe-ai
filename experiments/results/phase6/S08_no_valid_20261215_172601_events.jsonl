@@ -1,0 +1,19 @@
+{"t": 0.004, "state": "IDLE", "event": "enter", "pos_ned": [NaN, NaN, NaN], "yaw": NaN}
+{"t": 15.973, "state": "IDLE", "event": "exit", "pos_ned": [0.06, -0.0, -11.53], "yaw": 90.8, "to": "NORMAL_FLIGHT"}
+{"t": 15.973, "state": "NORMAL_FLIGHT", "event": "enter", "pos_ned": [0.06, -0.0, -11.53], "yaw": 90.8, "trigger": "battery"}
+{"t": 26.06, "state": "NORMAL_FLIGHT", "event": "exit", "pos_ned": [-0.01, 11.83, -12.01], "yaw": 90.7, "to": "EMERGENCY_DETECTED"}
+{"t": 26.06, "state": "EMERGENCY_DETECTED", "event": "enter", "pos_ned": [-0.01, 11.83, -12.01], "yaw": 90.7, "reason": "simulated battery 39.8% < 40.0%", "sim_battery": 39.8}
+{"t": 28.075, "state": "EMERGENCY_DETECTED", "event": "stopped", "pos_ned": [0.02, 11.71, -11.99], "yaw": 90.7, "tilt": 0.54, "settle_s": 2.01}
+{"t": 28.075, "state": "EMERGENCY_DETECTED", "event": "exit", "pos_ned": [0.02, 11.71, -11.99], "yaw": 90.7, "to": "IMAGE_ACQUISITION"}
+{"t": 28.076, "state": "IMAGE_ACQUISITION", "event": "enter", "pos_ned": [0.02, 11.71, -11.99], "yaw": 90.7, "tag": "initial"}
+{"t": 28.227, "state": "IMAGE_ACQUISITION", "event": "frame", "pos_ned": [0.01, 11.7, -11.99], "yaw": 90.8, "seq": 1116, "sim_time": 45.436, "age_s": 0.002, "quality": {"brightness": 72.42, "contrast": 13.68, "sharpness": 753.55, "ok": true, "reasons": []}, "alt": 11.99, "tilt": 0.55}
+{"t": 28.227, "state": "IMAGE_ACQUISITION", "event": "exit", "pos_ned": [0.01, 11.7, -11.99], "yaw": 90.8, "to": "HAZARD_DETECTION"}
+{"t": 28.227, "state": "HAZARD_DETECTION", "event": "enter", "pos_ned": [0.01, 11.7, -11.99], "yaw": 90.8}
+{"t": 29.015, "state": "HAZARD_DETECTION", "event": "detections", "pos_ned": [0.01, 11.7, -11.99], "yaw": 90.8, "ok": true, "n": 47, "inference_ms": 787.5, "error": null, "classes": ["other:bird", "other:bird", "other:bird", "other:kite", "other:bird", "other:bird", "other:bird", "other:bird", "other:kite", "other:kite", "other:bird", "other:kite", "other:kite", "other:kite", "other:kite", "other:kite", "other:bird", "other:bird", "other:kite", "other:kite", "other:kite", "other:kite", "other:kite", "other:kite", "other:kite", "other:kite", "other:kite", "other:kite", "other:kite", "other:kite", "other:kite", "other:bird", "other:bird", "other:kite", "other:bird", "other:bird", "other:kite", "other:kite", "other:bird", "other:kite", "other:kite", "other:kite", "other:kite", "other:kite", "other:kite", "other:bird", "other:kite"]}
+{"t": 29.022, "state": "HAZARD_DETECTION", "event": "exit", "pos_ned": [0.01, 11.7, -11.99], "yaw": 90.8, "to": "LANDING_SITE_PLANNING"}
+{"t": 29.022, "state": "LANDING_SITE_PLANNING", "event": "enter", "pos_ned": [0.01, 11.7, -11.99], "yaw": 90.8}
+{"t": 29.038, "state": "LANDING_SITE_PLANNING", "event": "plan", "pos_ned": [0.01, 11.7, -11.99], "yaw": 90.8, "ok": false, "reason": "best_score_below_minimum", "selected": null, "counts": {"generated": 609, "valid": 21, "rejected": 588, "hazards": 47, "rejection_reasons": {"not_observable": 184, "too_close_other:bird": 295, "too_close_other:kite": 416, "overlaps_other:kite": 327, "overlaps_other:bird": 195}}, "time_ms": 10.8}
+{"t": 29.038, "state": "LANDING_SITE_PLANNING", "event": "exit", "pos_ned": [0.01, 11.7, -11.99], "yaw": 90.8, "to": "PLANNING_FAILURE"}
+{"t": 29.038, "state": "PLANNING_FAILURE", "event": "enter", "pos_ned": [0.01, 11.7, -11.99], "yaw": 90.8, "reason": "best_score_below_minimum", "counts": {"generated": 609, "valid": 21, "rejected": 588, "hazards": 47, "rejection_reasons": {"not_observable": 184, "too_close_other:bird": 295, "too_close_other:kite": 416, "overlaps_other:kite": 327, "overlaps_other:bird": 195}}}
+{"t": 29.089, "state": "PLANNING_FAILURE", "event": "safe_hold", "pos_ned": [-0.01, 11.71, -11.99], "yaw": 90.8, "seconds": 8}
+{"t": 37.09, "state": "PLANNING_FAILURE", "event": "result", "pos_ned": [-0.01, 11.72, -11.98], "yaw": 90.8, "ok": false, "reason": "best_score_below_minimum"}

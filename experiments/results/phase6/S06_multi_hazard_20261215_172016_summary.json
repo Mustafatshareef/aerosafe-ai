@@ -1,0 +1,101 @@
+{
+ "run_id": "S06_multi_hazard_20261215_172016",
+ "world": "as_s06_multi",
+ "inject": "none",
+ "ok": true,
+ "final_state": "LANDED",
+ "reason": "landed",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 28.1,
+  "emergency_to_selection_s": 2.22,
+  "planning_ms": 2.81,
+  "navigation_s": 6.66,
+  "landing_s": 15.69,
+  "landing_error_m": 0.14,
+  "touchdown_ned": [
+   8.99,
+   5.97
+  ],
+  "emergency_to_landed_s": 26.76,
+  "total_s": 52.68
+ },
+ "target": {
+  "north_m": 9.09,
+  "east_m": 5.87,
+  "score": 1.115,
+  "clearance_m": 7.25,
+  "distance_m": 10.82
+ },
+ "replans": 0,
+ "states": [
+  "IDLE",
+  "NORMAL_FLIGHT",
+  "EMERGENCY_DETECTED",
+  "IMAGE_ACQUISITION",
+  "HAZARD_DETECTION",
+  "LANDING_SITE_PLANNING",
+  "TARGET_VALIDATION",
+  "NAVIGATION_TO_TARGET",
+  "IMAGE_ACQUISITION",
+  "HAZARD_DETECTION",
+  "LANDING_SITE_PLANNING",
+  "LANDING",
+  "LANDED"
+ ],
+ "resources": {
+  "cpu_pct_system": {
+   "mean": 8.6,
+   "max": 11.4
+  },
+  "ram_used_gb": {
+   "mean": 7.0,
+   "max": 7.01
+  },
+  "proc_rss_mb": {
+   "mean": 1491.7,
+   "max": 1509.5
+  },
+  "gpu_mem_alloc_mb": {
+   "mean": 10.7,
+   "max": 10.8
+  },
+  "gpu_mem_reserved_mb": {
+   "mean": 115.8,
+   "max": 167.8
+  }
+ },
+ "truth_at_end": {
+  "available": true,
+  "true_ned": [
+   8.99,
+   6.02
+  ],
+  "true_alt": -0.01,
+  "nearest_object": "car_hatchback_4",
+  "gap_to_nearest_object_m": 2.79
+ },
+ "camera_stats": {
+  "frames": 1586,
+  "decode_errors": 0,
+  "last_error": "",
+  "max_gap_s": 0.115,
+  "status": "OK",
+  "fps": 29.99,
+  "last_seq": 1860,
+  "last_sim_time": 70.536,
+  "resolution": "1280x960"
+ },
+ "scenario": "S06_multi_hazard",
+ "description": "Multiple hazards in one image (people, vehicles, tree)",
+ "started": "2026-12-15T17:20:16.120799",
+ "ended": "2026-12-15T17:21:35.603211",
+ "trigger": "battery",
+ "model": "yolo11n.pt",
+ "versions": {
+  "px4": "v1.18.0-beta1 (SITL)",
+  "gazebo": "Harmonic 8.16",
+  "mavsdk": "3.17.4",
+  "ultralytics": "8.4.239"
+ }
+}

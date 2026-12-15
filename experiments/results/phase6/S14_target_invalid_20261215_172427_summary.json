@@ -1,0 +1,101 @@
+{
+ "run_id": "S14_target_invalid_20261215_172427",
+ "world": "as_s07_multi_region",
+ "inject": "target_becomes_invalid",
+ "ok": true,
+ "final_state": "LANDED",
+ "reason": "landed",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 28.27,
+  "emergency_to_selection_s": 2.23,
+  "planning_ms": 2.46,
+  "navigation_s": 4.94,
+  "landing_s": 25.33,
+  "landing_error_m": 8.66,
+  "touchdown_ned": [
+   -10.84,
+   4.43
+  ],
+  "emergency_to_landed_s": 34.97,
+  "total_s": 61.07
+ },
+ "target": {
+  "north_m": -6.01,
+  "east_m": 11.62,
+  "score": 1.305,
+  "clearance_m": 8.14,
+  "distance_m": 6.0
+ },
+ "replans": 0,
+ "states": [
+  "IDLE",
+  "NORMAL_FLIGHT",
+  "EMERGENCY_DETECTED",
+  "IMAGE_ACQUISITION",
+  "HAZARD_DETECTION",
+  "LANDING_SITE_PLANNING",
+  "TARGET_VALIDATION",
+  "NAVIGATION_TO_TARGET",
+  "IMAGE_ACQUISITION",
+  "HAZARD_DETECTION",
+  "LANDING_SITE_PLANNING",
+  "LANDING",
+  "LANDED"
+ ],
+ "resources": {
+  "cpu_pct_system": {
+   "mean": 8.1,
+   "max": 11.6
+  },
+  "ram_used_gb": {
+   "mean": 7.0,
+   "max": 7.07
+  },
+  "proc_rss_mb": {
+   "mean": 1489.8,
+   "max": 1507.5
+  },
+  "gpu_mem_alloc_mb": {
+   "mean": 10.7,
+   "max": 10.8
+  },
+  "gpu_mem_reserved_mb": {
+   "mean": 122.8,
+   "max": 167.8
+  }
+ },
+ "truth_at_end": {
+  "available": true,
+  "true_ned": [
+   -10.82,
+   4.47
+  ],
+  "true_alt": -0.01,
+  "nearest_object": "person_visitor_2",
+  "gap_to_nearest_object_m": 10.45
+ },
+ "camera_stats": {
+  "frames": 1833,
+  "decode_errors": 0,
+  "last_error": "",
+  "max_gap_s": 0.212,
+  "status": "OK",
+  "fps": 30.04,
+  "last_seq": 2102,
+  "last_sim_time": 79.8,
+  "resolution": "1280x960"
+ },
+ "scenario": "S14_target_invalid",
+ "description": "A person appears at the selected target before descent",
+ "started": "2026-12-15T17:24:27.914673",
+ "ended": "2026-12-15T17:25:56.802403",
+ "trigger": "battery",
+ "model": "yolo11n.pt",
+ "versions": {
+  "px4": "v1.18.0-beta1 (SITL)",
+  "gazebo": "Harmonic 8.16",
+  "mavsdk": "3.17.4",
+  "ultralytics": "8.4.239"
+ }
+}

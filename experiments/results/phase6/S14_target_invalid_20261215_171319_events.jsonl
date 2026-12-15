@@ -1,0 +1,36 @@
+{"t": 0.004, "state": "IDLE", "event": "enter", "pos_ned": [NaN, NaN, NaN], "yaw": NaN}
+{"t": 15.71, "state": "IDLE", "event": "exit", "pos_ned": [0.03, 0.06, -11.52], "yaw": 90.7, "to": "NORMAL_FLIGHT"}
+{"t": 15.71, "state": "NORMAL_FLIGHT", "event": "enter", "pos_ned": [0.03, 0.06, -11.52], "yaw": 90.7, "trigger": "battery"}
+{"t": 25.794, "state": "NORMAL_FLIGHT", "event": "exit", "pos_ned": [0.0, 11.82, -11.99], "yaw": 90.7, "to": "EMERGENCY_DETECTED"}
+{"t": 25.794, "state": "EMERGENCY_DETECTED", "event": "enter", "pos_ned": [0.0, 11.82, -11.99], "yaw": 90.7, "reason": "simulated battery 39.8% < 40.0%", "sim_battery": 39.8}
+{"t": 27.81, "state": "EMERGENCY_DETECTED", "event": "stopped", "pos_ned": [0.02, 11.71, -12.0], "yaw": 90.7, "tilt": 0.5, "settle_s": 2.02}
+{"t": 27.81, "state": "EMERGENCY_DETECTED", "event": "exit", "pos_ned": [0.02, 11.71, -12.0], "yaw": 90.7, "to": "IMAGE_ACQUISITION"}
+{"t": 27.81, "state": "IMAGE_ACQUISITION", "event": "enter", "pos_ned": [0.02, 11.71, -12.0], "yaw": 90.7, "tag": "initial"}
+{"t": 27.961, "state": "IMAGE_ACQUISITION", "event": "frame", "pos_ned": [0.01, 11.71, -12.0], "yaw": 90.7, "seq": 1120, "sim_time": 45.868, "age_s": 0.02, "quality": {"brightness": 73.73, "contrast": 15.4, "sharpness": 647.55, "ok": true, "reasons": []}, "alt": 12.0, "tilt": 0.46}
+{"t": 27.961, "state": "IMAGE_ACQUISITION", "event": "exit", "pos_ned": [0.01, 11.71, -12.0], "yaw": 90.7, "to": "HAZARD_DETECTION"}
+{"t": 27.961, "state": "HAZARD_DETECTION", "event": "enter", "pos_ned": [0.01, 11.71, -12.0], "yaw": 90.7}
+{"t": 28.009, "state": "HAZARD_DETECTION", "event": "detections", "pos_ned": [0.01, 11.71, -12.0], "yaw": 90.7, "ok": true, "n": 1, "inference_ms": 47.6, "error": null, "classes": ["other:cell phone"]}
+{"t": 28.015, "state": "HAZARD_DETECTION", "event": "exit", "pos_ned": [0.01, 11.71, -12.0], "yaw": 90.7, "to": "LANDING_SITE_PLANNING"}
+{"t": 28.015, "state": "LANDING_SITE_PLANNING", "event": "enter", "pos_ned": [0.01, 11.71, -12.0], "yaw": 90.7}
+{"t": 28.022, "state": "LANDING_SITE_PLANNING", "event": "plan", "pos_ned": [0.01, 11.71, -12.0], "yaw": 90.7, "ok": true, "reason": "selected", "selected": {"u": 910.0, "v": 480.0, "fwd_m": 0.0, "right_m": 6.0, "north_m": -5.99, "east_m": 11.63, "score": 1.305, "clearance_m": 8.16, "nearest_hazard": "other:cell phone", "region_radius_m": 1.34, "valid": true, "reasons": [], "terms": {"clearance": 1.0, "visibility": 1.0, "validity": 1.0, "uncertainty": 0.37, "boundary": 0.0, "distance": 0.422}}, "counts": {"generated": 609, "valid": 349, "rejected": 260, "hazards": 1, "rejection_reasons": {"not_observable": 184, "too_close_other:cell phone": 38, "overlaps_other:cell phone": 38}}, "time_ms": 2.4}
+{"t": 28.022, "state": "LANDING_SITE_PLANNING", "event": "exit", "pos_ned": [0.01, 11.71, -12.0], "yaw": 90.7, "to": "TARGET_VALIDATION"}
+{"t": 28.022, "state": "TARGET_VALIDATION", "event": "enter", "pos_ned": [0.01, 11.71, -12.0], "yaw": 90.7}
+{"t": 28.022, "state": "TARGET_VALIDATION", "event": "target_valid", "pos_ned": [0.01, 11.71, -12.0], "yaw": 90.7, "north_m": -5.99, "east_m": 11.63, "score": 1.305, "clearance_m": 8.16, "distance_m": 6.0}
+{"t": 28.286, "state": "TARGET_VALIDATION", "event": "injected", "pos_ned": [0.01, 11.71, -12.0], "yaw": 90.7, "what": "person spawned at the selected target", "ok": true}
+{"t": 28.286, "state": "TARGET_VALIDATION", "event": "exit", "pos_ned": [0.01, 11.71, -12.0], "yaw": 90.7, "to": "NAVIGATION_TO_TARGET"}
+{"t": 28.286, "state": "NAVIGATION_TO_TARGET", "event": "enter", "pos_ned": [0.01, 11.71, -12.0], "yaw": 90.7}
+{"t": 35.229, "state": "NAVIGATION_TO_TARGET", "event": "exit", "pos_ned": [-5.92, 11.59, -8.07], "yaw": 90.7, "to": "IMAGE_ACQUISITION"}
+{"t": 35.229, "state": "IMAGE_ACQUISITION", "event": "enter", "pos_ned": [-5.92, 11.59, -8.07], "yaw": 90.7, "tag": "verify0"}
+{"t": 35.379, "state": "IMAGE_ACQUISITION", "event": "frame", "pos_ned": [-5.93, 11.59, -8.07], "yaw": 90.7, "seq": 1338, "sim_time": 53.136, "age_s": 0.008, "quality": {"brightness": 73.93, "contrast": 11.74, "sharpness": 232.16, "ok": true, "reasons": []}, "alt": 8.07, "tilt": 0.73}
+{"t": 35.379, "state": "IMAGE_ACQUISITION", "event": "exit", "pos_ned": [-5.93, 11.59, -8.07], "yaw": 90.7, "to": "HAZARD_DETECTION"}
+{"t": 35.379, "state": "HAZARD_DETECTION", "event": "enter", "pos_ned": [-5.93, 11.59, -8.07], "yaw": 90.7}
+{"t": 35.389, "state": "HAZARD_DETECTION", "event": "detections", "pos_ned": [-5.93, 11.59, -8.07], "yaw": 90.7, "ok": true, "n": 2, "inference_ms": 9.53, "error": null, "classes": ["other:kite", "other:kite"]}
+{"t": 35.392, "state": "HAZARD_DETECTION", "event": "exit", "pos_ned": [-5.93, 11.59, -8.07], "yaw": 90.7, "to": "LANDING_SITE_PLANNING"}
+{"t": 35.392, "state": "LANDING_SITE_PLANNING", "event": "enter", "pos_ned": [-5.93, 11.59, -8.07], "yaw": 90.7}
+{"t": 35.397, "state": "LANDING_SITE_PLANNING", "event": "plan", "pos_ned": [-5.93, 11.59, -8.07], "yaw": 90.7, "ok": true, "reason": "selected", "selected": {"u": 974.7, "v": 680.8, "fwd_m": -3.0, "right_m": 5.0, "north_m": -10.89, "east_m": 8.53, "score": 1.072, "clearance_m": 6.43, "nearest_hazard": "other:kite", "region_radius_m": 1.33, "valid": true, "reasons": [], "terms": {"clearance": 0.804, "visibility": 1.0, "validity": 1.0, "uncertainty": 0.367, "boundary": 0.0, "distance": 0.61}}, "counts": {"generated": 285, "valid": 130, "rejected": 155, "hazards": 2, "rejection_reasons": {"not_observable": 120, "too_close_other:kite": 35, "overlaps_other:kite": 23}}, "time_ms": 1.34}
+{"t": 35.397, "state": "LANDING_SITE_PLANNING", "event": "verify", "pos_ned": [-5.93, 11.59, -8.07], "yaw": 90.7, "valid_below": 9, "hazards": 2}
+{"t": 35.397, "state": "LANDING_SITE_PLANNING", "event": "exit", "pos_ned": [-5.93, 11.59, -8.07], "yaw": 90.7, "to": "LANDING"}
+{"t": 35.397, "state": "LANDING", "event": "enter", "pos_ned": [-5.93, 11.59, -8.07], "yaw": 90.7}
+{"t": 51.902, "state": "LANDING", "event": "exit", "pos_ned": [-4.94, 11.68, -0.02], "yaw": 96.1, "to": "LANDED"}
+{"t": 51.902, "state": "LANDED", "event": "enter", "pos_ned": [-4.94, 11.68, -0.02], "yaw": 96.1, "landing_error_m": 1.05}
+{"t": 51.902, "state": "LANDED", "event": "result", "pos_ned": [-4.94, 11.68, -0.02], "yaw": 96.1, "ok": true, "reason": "landed"}

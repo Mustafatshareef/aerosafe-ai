@@ -1,0 +1,19 @@
+{"t": 0.008, "state": "IDLE", "event": "enter", "pos_ned": [NaN, NaN, NaN], "yaw": NaN}
+{"t": 15.895, "state": "IDLE", "event": "exit", "pos_ned": [0.03, -0.05, -11.51], "yaw": 90.9, "to": "NORMAL_FLIGHT"}
+{"t": 15.895, "state": "NORMAL_FLIGHT", "event": "enter", "pos_ned": [0.03, -0.05, -11.51], "yaw": 90.9, "trigger": "battery"}
+{"t": 25.983, "state": "NORMAL_FLIGHT", "event": "exit", "pos_ned": [0.02, 11.79, -11.99], "yaw": 90.9, "to": "EMERGENCY_DETECTED"}
+{"t": 25.983, "state": "EMERGENCY_DETECTED", "event": "enter", "pos_ned": [0.02, 11.79, -11.99], "yaw": 90.9, "reason": "simulated battery 39.8% < 40.0%", "sim_battery": 39.8}
+{"t": 27.999, "state": "EMERGENCY_DETECTED", "event": "stopped", "pos_ned": [0.03, 11.7, -12.0], "yaw": 90.9, "tilt": 0.4, "settle_s": 2.02}
+{"t": 27.999, "state": "EMERGENCY_DETECTED", "event": "exit", "pos_ned": [0.03, 11.7, -12.0], "yaw": 90.9, "to": "IMAGE_ACQUISITION"}
+{"t": 27.999, "state": "IMAGE_ACQUISITION", "event": "enter", "pos_ned": [0.03, 11.7, -12.0], "yaw": 90.9, "tag": "initial"}
+{"t": 28.15, "state": "IMAGE_ACQUISITION", "event": "frame", "pos_ned": [0.03, 11.7, -12.0], "yaw": 90.9, "seq": 1122, "sim_time": 47.1, "age_s": 0.011, "quality": {"brightness": 69.51, "contrast": 20.82, "sharpness": 929.59, "ok": true, "reasons": []}, "alt": 12.0, "tilt": 0.43}
+{"t": 28.15, "state": "IMAGE_ACQUISITION", "event": "exit", "pos_ned": [0.03, 11.7, -12.0], "yaw": 90.9, "to": "HAZARD_DETECTION"}
+{"t": 28.15, "state": "HAZARD_DETECTION", "event": "enter", "pos_ned": [0.03, 11.7, -12.0], "yaw": 90.9}
+{"t": 28.185, "state": "HAZARD_DETECTION", "event": "detections", "pos_ned": [0.03, 11.7, -12.0], "yaw": 90.9, "ok": true, "n": 2, "inference_ms": 34.76, "error": null, "classes": ["other:bird", "person"]}
+{"t": 28.191, "state": "HAZARD_DETECTION", "event": "exit", "pos_ned": [0.03, 11.7, -12.0], "yaw": 90.9, "to": "LANDING_SITE_PLANNING"}
+{"t": 28.191, "state": "LANDING_SITE_PLANNING", "event": "enter", "pos_ned": [0.03, 11.7, -12.0], "yaw": 90.9}
+{"t": 28.197, "state": "LANDING_SITE_PLANNING", "event": "plan", "pos_ned": [0.03, 11.7, -12.0], "yaw": 90.9, "ok": false, "reason": "planner_timeout", "selected": null, "counts": null, "time_ms": 2.61}
+{"t": 28.197, "state": "LANDING_SITE_PLANNING", "event": "exit", "pos_ned": [0.03, 11.7, -12.0], "yaw": 90.9, "to": "PLANNING_FAILURE"}
+{"t": 28.197, "state": "PLANNING_FAILURE", "event": "enter", "pos_ned": [0.03, 11.7, -12.0], "yaw": 90.9, "reason": "planner_timeout", "counts": null}
+{"t": 28.239, "state": "PLANNING_FAILURE", "event": "safe_hold", "pos_ned": [0.03, 11.69, -12.0], "yaw": 90.9, "seconds": 8}
+{"t": 36.24, "state": "PLANNING_FAILURE", "event": "result", "pos_ned": [0.03, 11.67, -12.0], "yaw": 90.9, "ok": false, "reason": "planner_timeout"}

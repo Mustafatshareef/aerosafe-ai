@@ -1,0 +1,79 @@
+{
+ "run_id": "S11_planner_failure_20261215_170937",
+ "world": "as_s06_multi",
+ "inject": "planner_timeout",
+ "ok": false,
+ "final_state": "PLANNING_FAILURE",
+ "reason": "planner_timeout",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 28.15,
+  "total_s": 36.24
+ },
+ "target": null,
+ "replans": 0,
+ "states": [
+  "IDLE",
+  "NORMAL_FLIGHT",
+  "EMERGENCY_DETECTED",
+  "IMAGE_ACQUISITION",
+  "HAZARD_DETECTION",
+  "LANDING_SITE_PLANNING",
+  "PLANNING_FAILURE"
+ ],
+ "resources": {
+  "cpu_pct_system": {
+   "mean": 6.9,
+   "max": 9.1
+  },
+  "ram_used_gb": {
+   "mean": 7.0,
+   "max": 7.03
+  },
+  "proc_rss_mb": {
+   "mean": 1485.5,
+   "max": 1509.5
+  },
+  "gpu_mem_alloc_mb": {
+   "mean": 10.6,
+   "max": 10.8
+  },
+  "gpu_mem_reserved_mb": {
+   "mean": 92.7,
+   "max": 167.8
+  }
+ },
+ "truth_at_end": {
+  "available": true,
+  "true_ned": [
+   -0.01,
+   11.72
+  ],
+  "true_alt": 11.96,
+  "nearest_object": "person_standing_0",
+  "gap_to_nearest_object_m": 0.18
+ },
+ "camera_stats": {
+  "frames": 1094,
+  "decode_errors": 0,
+  "last_error": "",
+  "max_gap_s": 0.107,
+  "status": "OK",
+  "fps": 30.04,
+  "last_seq": 1365,
+  "last_sim_time": 55.2,
+  "resolution": "1280x960"
+ },
+ "scenario": "S11_planner_failure",
+ "description": "Planner exceeds its time budget",
+ "started": "2026-12-15T17:09:37.069810",
+ "ended": "2026-12-15T17:10:41.156971",
+ "trigger": "battery",
+ "model": "yolo11n.pt",
+ "versions": {
+  "px4": "v1.18.0-beta1 (SITL)",
+  "gazebo": "Harmonic 8.16",
+  "mavsdk": "3.17.4",
+  "ultralytics": "8.4.239"
+ }
+}
