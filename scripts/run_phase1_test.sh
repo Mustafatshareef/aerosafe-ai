@@ -12,10 +12,11 @@ STAMP=$(date +%Y%m%d_%H%M%S)
 PX4_LOG="$OUT/px4_sitl_$STAMP.log"
 
 stop_sim () {
-  pkill -f "sleep infinity" 2>/dev/null
+  pkill -f '^sleep infinity$' 2>/dev/null
   pkill -x px4 2>/dev/null
-  pkill -f "gz sim" 2>/dev/null
-  pkill -f mavsdk_server 2>/dev/null
+  pkill -f '^gz sim' 2>/dev/null
+  pkill -f '^ruby .*gz sim' 2>/dev/null
+  pkill -f '^[^ ]*mavsdk_server' 2>/dev/null
 }
 
 echo "== Phase 1 test: $RUNS run(s) =="
