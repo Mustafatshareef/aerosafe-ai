@@ -1,0 +1,54 @@
+# Extract of px4_sitl_20261215_162502.log (full log git-ignored, 4184 bytes)
+INFO  [px4] startup script: /bin/sh etc/init.d-posix/rcS 0
+INFO  [init] found model autostart file as SYS_AUTOSTART=4014
+INFO  [param] selected parameter default file fs/parameters.bson
+INFO  [param] importing from 'fs/parameters.bson'
+INFO  [parameters] BSON document size 150 bytes, decoded 150 bytes (INT32:5, FLOAT:2)
+INFO  [param] selected parameter backup file fs/parameters_backup.bson
+INFO  [dataman] data manager file './fs/dataman' size is 1208528 bytes
+INFO  [init] Gazebo simulator 8.16.0
+INFO  [init] gazebo already running world: aerosafe_field
+INFO  [init] Gazebo world is ready
+INFO  [init] Spawning Gazebo model
+INFO  [lockstep_scheduler] setting initial absolute time to 6912000 us
+INFO  [gz_bridge] world: aerosafe_field, model: x500_mono_cam_down_0
+INFO  [gz_bridge] Subscribed to IMU[0]: /world/aerosafe_field/model/x500_mono_cam_down_0/link/base_link/sensor/imu_sensor/imu
+INFO  [gz_bridge] Subscribed to IMU[1]: /world/aerosafe_field/model/x500_mono_cam_down_0/link/base_link/sensor/imu_sensor_1/im
+INFO  [gz_bridge] Subscribed to IMU[2]: /world/aerosafe_field/model/x500_mono_cam_down_0/link/base_link/sensor/imu_sensor_2/im
+INFO  [gz_bridge] Subscribed to Magnetometer[0]: /world/aerosafe_field/model/x500_mono_cam_down_0/link/base_link/sensor/magnet
+INFO  [gz_bridge] Subscribed to Magnetometer[1]: /world/aerosafe_field/model/x500_mono_cam_down_0/link/base_link/sensor/magnet
+INFO  [gz_bridge] Subscribed to GPS[0]: /world/aerosafe_field/model/x500_mono_cam_down_0/link/base_link/sensor/navsat_sensor/n
+INFO  [gz_bridge] Subscribed to GPS[1]: /world/aerosafe_field/model/x500_mono_cam_down_0/link/base_link/sensor/navsat_sensor_1
+INFO  [gz_bridge] Subscribed to Barometer[0]: /world/aerosafe_field/model/x500_mono_cam_down_0/link/base_link/sensor/air_press
+INFO  [gz_bridge] Subscribed to Barometer[1]: /world/aerosafe_field/model/x500_mono_cam_down_0/link/base_link/sensor/air_press
+INFO  [init] Setting camera to follow x500_mono_cam_down_0
+INFO  [init] Camera follow offset set to -2.0, -2.0, 2.0
+INFO  [commander] LED: open /dev/led0 failed (22)
+WARN  [health_and_arming_checks] Preflight Fail: No connection to the GCS
+INFO  [uxrce_dds_client] init UDP agent IP:127.0.0.1, port:8888
+INFO  [mavlink] mode: Normal, data rate: 4000000 B/s on udp port 18570 remote port 14550
+INFO  [mavlink] mode: Onboard, data rate: 4000000 B/s on udp port 14580 remote port 14540
+INFO  [mavlink] mode: Onboard, data rate: 4000 B/s on udp port 14280 remote port 14030
+INFO  [mavlink] mode: Gimbal, data rate: 400000 B/s on udp port 13030 remote port 13280
+INFO  [tone_alarm] home set
+INFO  [logger] logger started (mode=all)
+INFO  [logger] Max log file size: 1024 MiB
+INFO  [logger] Start file log (type: full)
+INFO  [logger] [logger] ./fs/log/2026-12-15/13_26_20.ulg	
+INFO  [logger] Opened full log file: ./fs/log/2026-12-15/13_26_20.ulg
+INFO  [mavlink] MAVLink only on localhost (set param MAV_{i}_BROADCAST = 1 to enable network)
+INFO  [mavlink] MAVLink only on localhost (set param MAV_{i}_BROADCAST = 1 to enable network)
+INFO  [px4] Startup script returned successfully
+WARN  [health_and_arming_checks] Preflight Fail: No connection to the GCS
+WARN  [health_and_arming_checks] Preflight Fail: No connection to the GCS
+INFO  [mavlink] partner IP: 127.0.0.1
+INFO  [commander] Ready for takeoff!
+INFO  [commander] Armed by external command	
+INFO  [tone_alarm] arming warning
+INFO  [navigator] Using default takeoff altitude: 10.0 m	
+INFO  [commander] Takeoff detected	
+INFO  [commander] Landing at current position	
+INFO  [commander] Landing detected	
+INFO  [commander] Disarmed by landing	
+INFO  [tone_alarm] notify neutral
+INFO  [logger] closed logfile, bytes written: 12934163

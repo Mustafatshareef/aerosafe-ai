@@ -1,0 +1,129 @@
+{
+  "result": "PASS",
+  "phase": 2,
+  "world": "aerosafe_field",
+  "altitude_m": 10.0,
+  "started": "2026-12-15T16:26:26.590934",
+  "duration_s": 59.1,
+  "checks": [
+    {
+      "check": "A_first_frame",
+      "ok": true,
+      "topic": "/world/aerosafe_field/model/x500_mono_cam_down_0/link/camera_link/sensor/camera/image",
+      "wait_s": 0.05
+    },
+    {
+      "check": "A_ground_acquisition",
+      "ok": true,
+      "frames_5s": 151,
+      "fps": 30.03,
+      "resolution": "1280x960",
+      "intrinsics": {
+        "width": 1280,
+        "height": 960,
+        "fx": 539.9363327026367,
+        "fy": 539.9363708496094,
+        "cx": 640.0,
+        "cy": 480.0
+      }
+    },
+    {
+      "check": "B_bad_format_rejected",
+      "ok": true,
+      "decode_errors": 2,
+      "last_error": "unsupported pixel format 13",
+      "status": "OK"
+    },
+    {
+      "check": "C_flight_acquisition",
+      "ok": true,
+      "altitude_m": 10.03,
+      "frames_10s": 300,
+      "fps": 29.98,
+      "sim_timestamps_monotonic": true,
+      "saved": [
+        "air_10m_seq1006.png",
+        "air_10m_seq1037.png",
+        "air_10m_seq1068.png",
+        "air_10m_seq1099.png",
+        "air_10m_seq1130.png",
+        "air_10m_seq1161.png",
+        "air_10m_seq1192.png",
+        "air_10m_seq1223.png",
+        "air_10m_seq1254.png",
+        "air_10m_seq1285.png"
+      ],
+      "sim_span_s": 9.964
+    },
+    {
+      "check": "E_real_frames_quality_ok",
+      "ok": true,
+      "quality": [
+        {
+          "brightness": 133.95,
+          "contrast": 25.02,
+          "sharpness": 343.63,
+          "ok": true,
+          "reasons": []
+        },
+        {
+          "brightness": 134.0,
+          "contrast": 24.95,
+          "sharpness": 336.06,
+          "ok": true,
+          "reasons": []
+        },
+        {
+          "brightness": 133.6,
+          "contrast": 25.36,
+          "sharpness": 336.59,
+          "ok": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "check": "E_low_quality_flagged",
+      "ok": true,
+      "black": [
+        "too_dark",
+        "low_contrast",
+        "low_sharpness"
+      ],
+      "uniform": [
+        "low_contrast",
+        "low_sharpness"
+      ],
+      "white": [
+        "overexposed",
+        "low_contrast",
+        "low_sharpness"
+      ]
+    },
+    {
+      "check": "D_delay_detected_and_recovered",
+      "ok": true,
+      "pause_ok": true,
+      "status_while_paused": "STALE",
+      "resume_ok": true,
+      "recovered": true,
+      "max_gap_s": 3.392
+    },
+    {
+      "check": "F_disconnect_detected",
+      "ok": true,
+      "status": "STALE"
+    }
+  ],
+  "camera_stats": {
+    "frames": 1499,
+    "decode_errors": 2,
+    "last_error": "unsupported pixel format 13",
+    "max_gap_s": 3.392,
+    "status": "STALE",
+    "fps": 11.07,
+    "last_seq": 1808,
+    "last_sim_time": 67.168,
+    "resolution": "1280x960"
+  }
+}

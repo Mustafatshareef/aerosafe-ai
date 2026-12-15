@@ -1,0 +1,15 @@
+# AeroSafe AI - downward camera (Phase 2). Simulation only.
+# PX4 airframe gz_x500_mono_cam_down (4014): camera pitched +90 deg (looking down),
+# 1280x960, horizontal FOV 1.74 rad, 30 Hz (from PX4 model mono_cam/model.sdf).
+# Topic names checked with `gz topic -l` on 2026-12-15. {world} is replaced at runtime.
+world: default
+image_topic: /world/{world}/model/x500_mono_cam_down_0/link/camera_link/sensor/camera/image
+info_topic: /world/{world}/model/x500_mono_cam_down_0/link/camera_link/sensor/camera/camera_info
+stale_after_s: 1.0          # no new frame for longer than this -> STALE
+first_frame_timeout_s: 15   # wait this long for the first frame
+save_dir: experiments/results/phase2/frames
+quality:                    # heuristic thresholds, see perception/camera/frame.py
+  min_brightness: 15
+  max_brightness: 245
+  min_contrast: 4
+  min_sharpness: 5

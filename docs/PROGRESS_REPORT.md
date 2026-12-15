@@ -48,3 +48,51 @@ All 7 steps (connect, health_check, arm, takeoff, hover, landing, disarm) passed
 - `docs/installation.md` is not written yet; versions are listed in `docs/INITIAL_AUDIT.md` §3.
 
 **Next phase:** Phase 2, downward camera (`gz_x500_mono_cam_down`).
+
+---
+
+## Phase 2 — Downward camera integration
+**Status:** COMPLETED (2026-12-15, autonomous session, real PX4 SITL + Gazebo)
+
+**Implemented:**
+- `perception/camera/frame.py`: `Frame` (BGR image, sim time, host receive time, seq), `decode_image` (8-bit RGB/BGR/RGBA/BGRA/L with size, step and format checks → `FrameFormatError`), `frame_quality` (brightness, contrast, Laplacian sharpness → `ok` + reasons).
+- `perception/camera/gz_camera.py`: `GzCamera` gz-transport subscriber (image + camera_info), thread-safe latest frame, FPS, max gap, decode-error counter, status `NO_DATA / OK / STALE` (stale after 1 s), `latest(max_age_s)` never returns an old frame.
+- `perception/camera/viewer.py` + `scripts/run_camera_viewer.py`: real-time viewer (window or `--headless`) showing status, resolution, FPS, sim timestamp, frame age, decode errors.
+- `configs/camera.yaml`: topics, stale timeout, quality thresholds.
+- `sim/worlds/aerosafe_field.sdf`: test field (grass, paved pad at home, road, sand pad, 3 people, 2 trees, bench; Fuel models from the local cache). Physics and geo origin same as PX4 `default.sdf`.
+- `scripts/sim_start.sh` / `scripts/sim_stop.sh`: reusable simulator start/stop (no venv, `sleep infinity` stdin, 50 MB log watchdog, repo worlds via a pre-started `gz sim` with PX4's `gz_env.sh`, nothing changed in `~/PX4-Autopilot`).
+- `control/mavsdk_client.py`: shared async MAVSDK client (connect, health, arm+takeoff, land+disarm confirmation, hold, offboard goto with telemetry-loss check). All steps time out with `FlightError`.
+- `scripts/phase2_camera_test.py` + `scripts/run_phase2_test.sh`: acceptance test.
+
+**Camera facts (measured):** 1280×960, 30 Hz, fx = fy = 539.94 px, cx = 640, cy = 480, no distortion. Topic `/world/<world>/model/x500_mono_cam_down_0/link/camera_link/sensor/camera/image`. **Orientation verified:** image up = vehicle forward, image right = vehicle right. Scale check: road edge 4.5 m away → 245 px at 10 m = 4.54 m.
+
+**Tests executed:**
+- `scripts/run_phase2_test.sh` (real PX4 SITL + Gazebo, `gz_x500_mono_cam_down`, world `aerosafe_field`, headless), 16:25-16:27.
+- Viewer: window mode for 8 s on DISPLAY :1, then `--headless` for 5 s (16:28-16:29).
+- Offline: `pytest tests/test_camera.py` → **12 passed** (synthetic messages, not simulation evidence).
+
+**Test results: PASS 8 / 8 checks**
+| Check | Result | Measured |
+|---|---|---|
+| A first frame | PASS | 0.05 s after subscribing |
+| A ground acquisition | PASS | 151 frames / 5 s, 30.03 fps, 0 decode errors, intrinsics received |
+| B bad format injected into live subscriber | PASS | 2 errors counted (`wrong length`, `unsupported pixel format 13`), status stayed OK |
+| C acquisition in flight at 10 m | PASS | alt 10.03 m, 300 frames / 10 s, 29.98 fps, sim timestamps strictly increasing, 10 frames saved |
+| E real frame quality | PASS | brightness ≈134, contrast ≈25, sharpness ≈340 |
+| E low-quality frames flagged | PASS | black, uniform grey and white frames all rejected (synthetic frames through the same function) |
+| D delayed delivery (Gazebo paused 3 s) | PASS | STALE while paused, no fresh frame returned, recovered after resume (max gap 3.39 s) |
+| F camera disconnection (simulator stopped) | PASS | STALE, `wait_for_frame` returned None |
+| Viewer window | works | 415 views shown, 30.1 fps |
+
+**Evidence:**
+- `experiments/results/phase2/phase2_summary_20261215_162626.json`
+- `experiments/results/phase2/frames/` (`ground_view.png`, 10 in-flight PNGs at 10 m + overlays, `viewer/` snapshots incl. `viewer_window_last_162858.jpg`)
+- `experiments/results/phase2/px4_events_20261215_162502.txt` (PX4 log extract: Ready for takeoff, armed, takeoff 10 m, landing, disarmed). Full logs `px4_sitl_*.log`, `*.gzsim.log` are git-ignored.
+
+**Known issues:**
+- Gazebo prints `GstCameraSystem: Failed to link GStreamer elements` (PX4's UDP video plugin). It does not affect the gz-transport topic.
+- Quality thresholds are heuristics tuned on simulator images.
+- The "incorrect format" and "low quality" cases are injected (synthetic) messages; the simulator never produced a bad frame by itself.
+- `scripts/run_phase1_test.sh` (Mustafa's file, not changed) uses unanchored `pkill -f "gz sim"` / `"sleep infinity"`. These can also kill a shell whose command text contains those words. `scripts/sim_stop.sh` uses anchored patterns.
+
+**Next phase:** Phase 3, YOLO hazard detection on these frames.
