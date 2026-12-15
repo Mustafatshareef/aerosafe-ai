@@ -3,7 +3,8 @@
 
 Drone starts at (0,0) facing +x. Scene (Gazebo world coordinates, metres):
   - green football pitch x 5..35, y -12..12 with white lines and a goal at the far end
-  - players and spectators (4 different Fuel people models)
+  - players and spectators (3 Fuel people models; "Male visitor" is not used:
+    its mesh origin is at the hips, so it spawns half under the ground)
   - a ball, a bench and trees (objects YOLO does NOT know -> found by depth)
   - the player at (12,-1) is in the drone's path: the drone stops ~5 m before him
   - ONE free patch is left around (16, 1.5): every person/object is >= 3.8 m away
@@ -65,11 +66,11 @@ box("goal_bar", 35, 0, 0.12, 7.3, 0.12, WHITE, z=2.4)
 
 # 3) players on the pitch (free patch around (16, 1.5) is left empty)
 fuel("person_2", "Standing person", 16, -3.5, yaw=180)
-fuel("person_3", "Male visitor", 16, 6.5, yaw=-90)
+fuel("person_3", "Walking person", 16, 6.5, yaw=-90)
 fuel("person_4", "Casual female", 20.5, 1.5, yaw=200)
 fuel("person_5", "Walking person", 20, -3, yaw=150)
 fuel("person_6", "Standing person", 19.5, 5.5, yaw=220)
-fuel("person_7", "Male visitor", 25, -6, yaw=120)
+fuel("person_7", "Standing person", 25, -6, yaw=120)
 fuel("person_8", "Casual female", 26, 4, yaw=180)
 
 # 4) things YOLO does not know (found by the depth flatness check)
@@ -80,7 +81,7 @@ fuel("bench_1", "FoodCourtBenchLong", 18, -2.5, yaw=90)
 fuel("bench_2", "FoodCourtBenchLong", 15, 13.5)
 fuel("bench_3", "FoodCourtBenchLong", 24, 13.5)
 fuel("fan_1", "Casual female", 13, 13.5, yaw=-90)
-fuel("fan_2", "Male visitor", 22, 13.8, yaw=-90)
+fuel("fan_2", "Walking person", 22, 13.8, yaw=-90)
 fuel("tree_1", "Oak tree", 10, -15)
 fuel("tree_2", "Pine Tree", 22, -15)
 fuel("tree_3", "Oak tree", 32, 15)

@@ -23,7 +23,15 @@ RATE = 20               # Hz
 # ---- Emergency landing (v2) ----
 EMERG_ADDR = ("127.0.0.1", 15001)   # scripts/emergency.sh sends "emergency" here
 SELECT_TIME = 2.0       # s  hover while the AI picks a landing site
-SELECT_GIVEUP = 8.0     # s  no safe site found by then -> land in place
+SCAN_STEP_DEG = 60.0    # deg  no safe site in view -> turn this much and look again
+SCAN_MAX_STEPS = 5      #      6 directions = full 360 deg, then land in place
+SCAN_SETTLE = 1.0       # s    wait after the turn before trusting the camera
+YAW_TOL = 5.0           # deg
+
+# ---- Forced landing (v2): the drone MUST keep descending, it may only steer ----
+F_RATE = 0.2            # m/s  descent never stops (simulated loss of hover capability)
+F_VH = 2.0              # m/s  assumed horizontal speed while falling (reach estimate)
+F_SWEEP = 60.0          # deg/s  turn to look around while no site is chosen
 LANDING_RADIUS = 3.0    # m  an object this close to the target aborts the landing
 ARRIVE_TOL = 0.5        # m  horizontal error to start the descent
 DESCENT_RATE = 0.5      # m/s
@@ -208,10 +216,25 @@ async def main():
                 return True
         return False
 
+    scan = {"yaw": 0.0, "steps": 0, "settled": None}
+
     def start_select(now, reason):
         nonlocal mode, hold, cands, sel_start
         mode, hold, cands, sel_start = "EMERGENCY_SELECT", (tel["n"], tel["e"], tel["d"]), [], now
+        scan.update(yaw=tel["yaw"], steps=0, settled=None)
         print(f"[{now:.1f}] -> EMERGENCY_SELECT ({reason}): hovering, AI searching for a landing site...")
+
+    forced = {"yaw": 0.0, "hold": (0.0, 0.0), "down": 0.0}
+
+    def start_forced(now):
+        nonlocal mode, target
+        mode, target = "FORCED", None
+        forced.update(yaw=tel["yaw"], hold=(tel["n"], tel["e"]), down=tel["d"])
+        print(f"[{now:.1f}] -> FORCED LANDING: cannot hover any more, descending at {F_RATE} m/s "
+              f"and steering to a safe spot")
+
+    def yaw_err(a, b):
+        return (a - b + 180.0) % 360.0 - 180.0
 
     try:
         while True:
@@ -229,7 +252,9 @@ async def main():
                     pkt, _ = esock.recvfrom(256)
                 except BlockingIOError:
                     break
-                if b"emergency" in pkt and mode == "NORMAL":
+                if b"forced" in pkt and mode == "NORMAL":
+                    start_forced(time.time())
+                elif b"emergency" in pkt and mode == "NORMAL":
                     start_select(time.time(), "EMERGENCY signal: simulated critical fault")
 
             now = time.time()
@@ -249,11 +274,20 @@ async def main():
                 await drone.offboard.set_velocity_body(VelocityBodyYawspeed(v, 0.0, 0.0, 0.0))
 
             elif mode == "EMERGENCY_SELECT":
-                await drone.offboard.set_position_ned(PositionNedYaw(hold[0], hold[1], hold[2], yaw))
+                await drone.offboard.set_position_ned(
+                    PositionNedYaw(hold[0], hold[1], hold[2], scan["yaw"]))
+                # only trust the camera once the drone has finished turning
+                if abs(yaw_err(tel["yaw"], scan["yaw"])) < YAW_TOL:
+                    if scan["settled"] is None:
+                        scan["settled"] = now
+                else:
+                    scan["settled"] = None
+                ready = scan["settled"] is not None and now - scan["settled"] >= SCAN_SETTLE
                 site = last.get("landing", {}) if last else {}
-                if last and now - last.get("t", 0.0) < MAX_AGE and site.get("ok"):
+                if ready and last and now - last.get("t", 0.0) < MAX_AGE and site.get("ok"):
                     cands.append(body_to_ned(site["fwd"], site["right"]))
-                if now - sel_start >= SELECT_TIME and len(cands) >= 5:
+                looked = ready and now - scan["settled"] >= SCAN_SETTLE + SELECT_TIME
+                if looked and len(cands) >= 5:
                     recent = cands[-10:]
                     tn = sorted(c[0] for c in recent)[len(recent) // 2]
                     te = sorted(c[1] for c in recent)[len(recent) // 2]
@@ -264,8 +298,14 @@ async def main():
                     print(f"      to test abort, put the person on the site: "
                           f"./scripts/move_person.sh {te:.1f} {tn:.1f}")
                     mode = "EMERGENCY_GOTO"
-                elif now - sel_start > SELECT_GIVEUP:
-                    print(f"[{now:.1f}] no safe landing site in view -> LAND IN PLACE")
+                elif looked and scan["steps"] < SCAN_MAX_STEPS:
+                    scan["steps"] += 1
+                    scan["yaw"] = (scan["yaw"] + SCAN_STEP_DEG + 180.0) % 360.0 - 180.0
+                    scan["settled"], cands = None, []
+                    print(f"[{now:.1f}] no safe site this way -> turning to look elsewhere "
+                          f"(yaw {scan['yaw']:.0f} deg, {scan['steps']}/{SCAN_MAX_STEPS})")
+                elif looked:
+                    print(f"[{now:.1f}] no safe landing site in 360 deg -> LAND IN PLACE")
                     break
 
             elif mode == "EMERGENCY_GOTO":
@@ -296,6 +336,39 @@ async def main():
                     mode, hold = "ABORT", (tel["n"], tel["e"], -CRUISE_ALT)
                 elif -tel["d"] < 0.4:
                     print(f"[{now:.1f}] DESCENT -> LANDED on the selected site")
+                    break
+
+            elif mode == "FORCED":
+                alt = max(-tel["d"], 0.0)
+                forced["down"] = min(forced["down"] + F_RATE / RATE, 0.0)   # never climbs
+                reach = 0.8 * F_VH * alt / F_RATE                            # where we can still get to
+                fresh = last and now - last.get("t", 0.0) < MAX_AGE
+                if target is not None and site_blocked(now):
+                    print(f"[{now:.1f}] target blocked by a person -> re-targeting while descending")
+                    target = None
+                site = last.get("landing", {}) if fresh else {}
+                if target is None and site.get("ok"):
+                    tn, te = body_to_ned(site["fwd"], site["right"])
+                    d = math.hypot(tn - tel["n"], te - tel["e"])
+                    if d <= reach:
+                        target = (tn, te)
+                        print(f"[{now:.1f}] FORCED: steering to site N={tn:.1f} E={te:.1f} "
+                              f"({d:.1f} m away, reach {reach:.1f} m, alt {alt:.1f} m)")
+                if target is None:
+                    forced["yaw"] = (forced["yaw"] + F_SWEEP / RATE + 180.0) % 360.0 - 180.0
+                    sp_n, sp_e = forced["hold"]
+                else:
+                    sp_n, sp_e = target
+                    if math.hypot(sp_n - tel["n"], sp_e - tel["e"]) > 1.0:
+                        forced["yaw"] = math.degrees(math.atan2(sp_e - tel["e"], sp_n - tel["n"]))
+                await drone.offboard.set_position_ned(
+                    PositionNedYaw(sp_n, sp_e, forced["down"], forced["yaw"]))
+                if alt < 0.4:
+                    if target is not None:
+                        err = math.hypot(target[0] - tel["n"], target[1] - tel["e"])
+                        print(f"[{now:.1f}] FORCED -> LANDED {err:.2f} m from the selected safe site")
+                    else:
+                        print(f"[{now:.1f}] FORCED -> LANDED in place: no safe site was reachable")
                     break
 
             elif mode == "ABORT":
