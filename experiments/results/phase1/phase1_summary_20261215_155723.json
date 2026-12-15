@@ -1,0 +1,64 @@
+{
+  "result": "PASS",
+  "duration_s": 26.87,
+  "config": {
+    "connection": "udpin://0.0.0.0:14540",
+    "takeoff_altitude_m": 2.5,
+    "hover_duration_s": 10,
+    "altitude_tolerance_m": 0.5,
+    "timeouts_s": {
+      "connect": 30,
+      "health": 60,
+      "takeoff": 30,
+      "landing": 60
+    },
+    "log_dir": "experiments/results/phase1"
+  },
+  "steps": [
+    {
+      "step": "connect",
+      "ok": true,
+      "detail": "udpin://0.0.0.0:14540",
+      "t": 1.165
+    },
+    {
+      "step": "health_check",
+      "ok": true,
+      "detail": "global, local and home position OK",
+      "t": 1.873
+    },
+    {
+      "step": "arm",
+      "ok": true,
+      "detail": "",
+      "t": 2.873
+    },
+    {
+      "step": "takeoff",
+      "ok": true,
+      "detail": "reached 2.00 m in 6.3 s",
+      "t": 9.176
+    },
+    {
+      "step": "hover",
+      "ok": true,
+      "detail": "10 s, altitude range 2.00-2.48 m (target 2.5\u00b10.5)",
+      "t": 19.275,
+      "min_alt": 2.002000093460083,
+      "max_alt": 2.4750001430511475
+    },
+    {
+      "step": "landing",
+      "ok": true,
+      "detail": "touchdown after 5.6 s",
+      "t": 24.873
+    },
+    {
+      "step": "disarm",
+      "ok": true,
+      "detail": "vehicle disarmed",
+      "t": 26.873
+    }
+  ],
+  "log": "experiments/results/phase1/phase1_flight_20261215_155723.jsonl"
+}

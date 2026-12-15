@@ -1,0 +1,8 @@
+# AeroSafe AI - Python dependencies (project venv, Python 3.12)
+# Gazebo bindings (gz.transport13, gz.msgs10) come from Ubuntu packages
+# python3-gz-transport13 / python3-gz-msgs10, not from pip.
+mavsdk>=3.0,<4        # 4.x renames the package; pinned to avoid breaking changes
+ultralytics>=8.3      # YOLO11
+opencv-python
+numpy
+pyyaml

@@ -1,0 +1,1022 @@
+{"t": 0.0, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.002, "vx_cmd": 1.0}
+{"t": 0.051, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.011, "vx_cmd": 1.0}
+{"t": 0.102, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.03, "vx_cmd": 1.0}
+{"t": 0.153, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.014, "vx_cmd": 1.0}
+{"t": 0.204, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.032, "vx_cmd": 1.0}
+{"t": 0.255, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.017, "vx_cmd": 1.0}
+{"t": 0.306, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.005, "vx_cmd": 1.0}
+{"t": 0.357, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.02, "vx_cmd": 1.0}
+{"t": 0.408, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.004, "vx_cmd": 1.0}
+{"t": 0.459, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.022, "vx_cmd": 1.0}
+{"t": 0.51, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.008, "vx_cmd": 1.0}
+{"t": 0.56, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.027, "vx_cmd": 1.0}
+{"t": 0.611, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.009, "vx_cmd": 1.0}
+{"t": 0.662, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.023, "vx_cmd": 1.0}
+{"t": 0.713, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.013, "vx_cmd": 1.0}
+{"t": 0.764, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.025, "vx_cmd": 1.0}
+{"t": 0.815, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.012, "vx_cmd": 1.0}
+{"t": 0.866, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.0, "vx_cmd": 1.0}
+{"t": 0.917, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.02, "vx_cmd": 1.0}
+{"t": 0.967, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.029, "vx_cmd": 1.0}
+{"t": 1.018, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.016, "vx_cmd": 1.0}
+{"t": 1.069, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.03, "vx_cmd": 1.0}
+{"t": 1.12, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.02, "vx_cmd": 1.0}
+{"t": 1.171, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.0, "vx_cmd": 1.0}
+{"t": 1.222, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.02, "vx_cmd": 1.0}
+{"t": 1.273, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.009, "vx_cmd": 1.0}
+{"t": 1.324, "state": "CRUISE", "reason": "start", "nearest": null, "conf": 0.0, "n_dets": 1, "n_unknown": 1, "age": 0.023, "vx_cmd": 1.0}
+{"t": 1.375, "state": "CRUISE", "reason": "start", "nearest": 18.957265853881836, "conf": 0.46875, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 1.0}
+{"t": 1.426, "state": "CRUISE", "reason": "start", "nearest": 18.930892944335938, "conf": 0.5133928571428571, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 1.0}
+{"t": 1.477, "state": "CRUISE", "reason": "start", "nearest": 18.903303146362305, "conf": 0.6681034482758621, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 1.0}
+{"t": 1.527, "state": "CRUISE", "reason": "start", "nearest": 18.84157943725586, "conf": 0.6964285714285714, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 1.0}
+{"t": 1.578, "state": "CRUISE", "reason": "start", "nearest": 18.768007278442383, "conf": 0.7806122448979592, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 1.0}
+{"t": 1.629, "state": "CRUISE", "reason": "start", "nearest": 18.737411499023438, "conf": 0.7653061224489796, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 1.0}
+{"t": 1.68, "state": "CRUISE", "reason": "start", "nearest": 18.6624755859375, "conf": 0.7276785714285714, "n_dets": 1, "n_unknown": 0, "age": 0.015, "vx_cmd": 1.0}
+{"t": 1.731, "state": "CRUISE", "reason": "start", "nearest": 18.627830505371094, "conf": 0.7276785714285714, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 1.0}
+{"t": 1.782, "state": "CRUISE", "reason": "start", "nearest": 18.591381072998047, "conf": 0.7321428571428571, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 1.0}
+{"t": 1.832, "state": "CRUISE", "reason": "start", "nearest": 18.516983032226562, "conf": 0.6781609195402298, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 1.0}
+{"t": 1.883, "state": "CRUISE", "reason": "start", "nearest": 18.4467830657959, "conf": 0.7456896551724138, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 1.0}
+{"t": 1.934, "state": "CRUISE", "reason": "start", "nearest": 18.414583206176758, "conf": 0.75, "n_dets": 1, "n_unknown": 0, "age": 0.037, "vx_cmd": 1.0}
+{"t": 1.985, "state": "CRUISE", "reason": "start", "nearest": 18.341358184814453, "conf": 0.7586206896551724, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 1.0}
+{"t": 2.036, "state": "CRUISE", "reason": "start", "nearest": 18.271923065185547, "conf": 0.7543103448275862, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 1.0}
+{"t": 2.087, "state": "CRUISE", "reason": "start", "nearest": 18.232192993164062, "conf": 0.7583333333333333, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 1.0}
+{"t": 2.138, "state": "CRUISE", "reason": "start", "nearest": 18.160398483276367, "conf": 0.6934865900383141, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 1.0}
+{"t": 2.189, "state": "CRUISE", "reason": "start", "nearest": 18.135879516601562, "conf": 0.7011494252873564, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 1.0}
+{"t": 2.24, "state": "CRUISE", "reason": "start", "nearest": 18.05854034423828, "conf": 0.7126436781609196, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 1.0}
+{"t": 2.291, "state": "CRUISE", "reason": "start", "nearest": 18.02452278137207, "conf": 0.7164750957854407, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 1.0}
+{"t": 2.342, "state": "CRUISE", "reason": "start", "nearest": 17.95555305480957, "conf": 0.7148148148148148, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 1.0}
+{"t": 2.393, "state": "CRUISE", "reason": "start", "nearest": 17.92133140563965, "conf": 0.7625, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 1.0}
+{"t": 2.444, "state": "CRUISE", "reason": "start", "nearest": 17.84161949157715, "conf": 0.7625, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 1.0}
+{"t": 2.495, "state": "CRUISE", "reason": "start", "nearest": 17.802005767822266, "conf": 0.7240143369175627, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 1.0}
+{"t": 2.545, "state": "CRUISE", "reason": "start", "nearest": 17.74049186706543, "conf": 0.775, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 1.0}
+{"t": 2.596, "state": "CRUISE", "reason": "start", "nearest": 17.705020904541016, "conf": 0.7701612903225806, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 1.0}
+{"t": 2.647, "state": "CRUISE", "reason": "start", "nearest": 17.628089904785156, "conf": 0.7782258064516129, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 1.0}
+{"t": 2.698, "state": "CRUISE", "reason": "start", "nearest": 17.628089904785156, "conf": 0.7782258064516129, "n_dets": 1, "n_unknown": 0, "age": 0.033, "vx_cmd": 1.0}
+{"t": 2.749, "state": "CRUISE", "reason": "start", "nearest": 17.527639389038086, "conf": 0.7741935483870968, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 1.0}
+{"t": 2.8, "state": "CRUISE", "reason": "start", "nearest": 17.493221282958984, "conf": 0.7741935483870968, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 1.0}
+{"t": 2.85, "state": "CRUISE", "reason": "start", "nearest": 17.420379638671875, "conf": 0.7741935483870968, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 1.0}
+{"t": 2.901, "state": "CRUISE", "reason": "start", "nearest": 17.349510192871094, "conf": 0.7903225806451613, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 1.0}
+{"t": 2.952, "state": "CRUISE", "reason": "start", "nearest": 17.32219886779785, "conf": 0.7903225806451613, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 1.0}
+{"t": 3.003, "state": "CRUISE", "reason": "start", "nearest": 17.250951766967773, "conf": 0.7833333333333333, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 1.0}
+{"t": 3.054, "state": "CRUISE", "reason": "start", "nearest": 17.205528259277344, "conf": 0.7903225806451613, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 1.0}
+{"t": 3.106, "state": "CRUISE", "reason": "start", "nearest": 17.137126922607422, "conf": 0.7491039426523297, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 1.0}
+{"t": 3.156, "state": "CRUISE", "reason": "start", "nearest": 17.113277435302734, "conf": 0.7555555555555555, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 1.0}
+{"t": 3.207, "state": "CRUISE", "reason": "start", "nearest": 17.045509338378906, "conf": 0.7916666666666666, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 1.0}
+{"t": 3.258, "state": "CRUISE", "reason": "start", "nearest": 17.0069522857666, "conf": 0.7916666666666666, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 1.0}
+{"t": 3.309, "state": "CRUISE", "reason": "start", "nearest": 16.927051544189453, "conf": 0.7943548387096774, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 1.0}
+{"t": 3.36, "state": "CRUISE", "reason": "start", "nearest": 16.927051544189453, "conf": 0.7943548387096774, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 1.0}
+{"t": 3.411, "state": "CRUISE", "reason": "start", "nearest": 16.819543838500977, "conf": 0.80078125, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 1.0}
+{"t": 3.461, "state": "CRUISE", "reason": "start", "nearest": 16.786550521850586, "conf": 0.80078125, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 1.0}
+{"t": 3.513, "state": "CRUISE", "reason": "start", "nearest": 16.735746383666992, "conf": 0.8046875, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 1.0}
+{"t": 3.563, "state": "CRUISE", "reason": "start", "nearest": 16.707597732543945, "conf": 0.82421875, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 1.0}
+{"t": 3.614, "state": "CRUISE", "reason": "start", "nearest": 16.64105224609375, "conf": 0.81640625, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 1.0}
+{"t": 3.665, "state": "CRUISE", "reason": "start", "nearest": 16.568864822387695, "conf": 0.8203125, "n_dets": 1, "n_unknown": 0, "age": 0.0, "vx_cmd": 1.0}
+{"t": 3.716, "state": "CRUISE", "reason": "start", "nearest": 16.534589767456055, "conf": 0.8203125, "n_dets": 1, "n_unknown": 0, "age": 0.01, "vx_cmd": 1.0}
+{"t": 3.767, "state": "CRUISE", "reason": "start", "nearest": 16.475799560546875, "conf": 0.7878787878787878, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 1.0}
+{"t": 3.818, "state": "CRUISE", "reason": "start", "nearest": 16.432889938354492, "conf": 0.7951388888888888, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 1.0}
+{"t": 3.868, "state": "CRUISE", "reason": "start", "nearest": 16.354591369628906, "conf": 0.8333333333333334, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 1.0}
+{"t": 3.919, "state": "CRUISE", "reason": "start", "nearest": 16.33102035522461, "conf": 0.828125, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 1.0}
+{"t": 3.97, "state": "CRUISE", "reason": "start", "nearest": 16.254915237426758, "conf": 0.82421875, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 1.0}
+{"t": 4.021, "state": "CRUISE", "reason": "start", "nearest": 16.254915237426758, "conf": 0.82421875, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 1.0}
+{"t": 4.072, "state": "CRUISE", "reason": "start", "nearest": 16.155780792236328, "conf": 0.8181818181818182, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 1.0}
+{"t": 4.123, "state": "CRUISE", "reason": "start", "nearest": 16.096126556396484, "conf": 0.8417508417508418, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 1.0}
+{"t": 4.174, "state": "CRUISE", "reason": "start", "nearest": 16.04994010925293, "conf": 0.821969696969697, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 1.0}
+{"t": 4.225, "state": "CRUISE", "reason": "start", "nearest": 15.993391990661621, "conf": 0.8825757575757576, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 1.0}
+{"t": 4.276, "state": "CRUISE", "reason": "start", "nearest": 15.929403305053711, "conf": 0.8552188552188552, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 1.0}
+{"t": 4.327, "state": "CRUISE", "reason": "start", "nearest": 15.893257141113281, "conf": 0.8939393939393939, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 1.0}
+{"t": 4.378, "state": "CRUISE", "reason": "start", "nearest": 15.823758125305176, "conf": 0.8518518518518519, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 1.0}
+{"t": 4.429, "state": "CRUISE", "reason": "start", "nearest": 15.783865928649902, "conf": 0.8451178451178452, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 1.0}
+{"t": 4.48, "state": "CRUISE", "reason": "start", "nearest": 15.719499588012695, "conf": 0.8977272727272727, "n_dets": 1, "n_unknown": 0, "age": 0.01, "vx_cmd": 1.0}
+{"t": 4.53, "state": "CRUISE", "reason": "start", "nearest": 15.696510314941406, "conf": 0.8619528619528619, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 1.0}
+{"t": 4.581, "state": "CRUISE", "reason": "start", "nearest": 15.617600440979004, "conf": 0.8790849673202614, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 1.0}
+{"t": 4.632, "state": "CRUISE", "reason": "start", "nearest": 15.585428237915039, "conf": 0.8790849673202614, "n_dets": 1, "n_unknown": 0, "age": 0.034, "vx_cmd": 1.0}
+{"t": 4.683, "state": "CRUISE", "reason": "start", "nearest": 15.517251014709473, "conf": 0.8790849673202614, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 1.0}
+{"t": 4.734, "state": "CRUISE", "reason": "start", "nearest": 15.479007720947266, "conf": 0.9117647058823529, "n_dets": 1, "n_unknown": 0, "age": 0.032, "vx_cmd": 1.0}
+{"t": 4.785, "state": "CRUISE", "reason": "start", "nearest": 15.409173965454102, "conf": 0.9117647058823529, "n_dets": 1, "n_unknown": 0, "age": 0.015, "vx_cmd": 1.0}
+{"t": 4.836, "state": "CRUISE", "reason": "start", "nearest": 15.385137557983398, "conf": 0.9117647058823529, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 1.0}
+{"t": 4.887, "state": "CRUISE", "reason": "start", "nearest": 15.357110023498535, "conf": 0.9117647058823529, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 1.0}
+{"t": 4.938, "state": "CRUISE", "reason": "start", "nearest": 15.293495178222656, "conf": 0.8725490196078431, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 1.0}
+{"t": 4.989, "state": "CRUISE", "reason": "start", "nearest": 15.217803955078125, "conf": 0.8856209150326797, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 1.0}
+{"t": 5.04, "state": "CRUISE", "reason": "start", "nearest": 15.145509719848633, "conf": 0.8790849673202614, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 1.0}
+{"t": 5.091, "state": "CRUISE", "reason": "start", "nearest": 15.121797561645508, "conf": 0.8888888888888888, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 1.0}
+{"t": 5.142, "state": "CRUISE", "reason": "start", "nearest": 15.047775268554688, "conf": 0.9178571428571428, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 1.0}
+{"t": 5.193, "state": "CRUISE", "reason": "start", "nearest": 15.013895034790039, "conf": 0.9142857142857143, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 1.0}
+{"t": 5.243, "state": "CRUISE", "reason": "start", "nearest": 14.920751571655273, "conf": 0.904320987654321, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 1.0}
+{"t": 5.294, "state": "CRUISE", "reason": "start", "nearest": 14.908525466918945, "conf": 0.8857142857142857, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 1.0}
+{"t": 5.345, "state": "CRUISE", "reason": "start", "nearest": 14.844654083251953, "conf": 0.8765432098765432, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 1.0}
+{"t": 5.396, "state": "CRUISE", "reason": "start", "nearest": 14.788267135620117, "conf": 0.8918918918918919, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 1.0}
+{"t": 5.447, "state": "CRUISE", "reason": "start", "nearest": 14.774192810058594, "conf": 0.9131944444444444, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 1.0}
+{"t": 5.498, "state": "CRUISE", "reason": "start", "nearest": 14.743889808654785, "conf": 0.8858024691358025, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 1.0}
+{"t": 5.549, "state": "CRUISE", "reason": "start", "nearest": 14.634000778198242, "conf": 0.8768768768768769, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 1.0}
+{"t": 5.599, "state": "CRUISE", "reason": "start", "nearest": 14.591571807861328, "conf": 0.9, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 1.0}
+{"t": 5.65, "state": "CRUISE", "reason": "start", "nearest": 14.531045913696289, "conf": 0.8972222222222223, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 1.0}
+{"t": 5.701, "state": "CRUISE", "reason": "start", "nearest": 14.457880973815918, "conf": 0.8972972972972973, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 1.0}
+{"t": 5.752, "state": "CRUISE", "reason": "start", "nearest": 14.415273666381836, "conf": 0.9259259259259259, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 1.0}
+{"t": 5.803, "state": "CRUISE", "reason": "start", "nearest": 14.36359977722168, "conf": 0.9055555555555556, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 1.0}
+{"t": 5.854, "state": "CRUISE", "reason": "start", "nearest": 14.323637962341309, "conf": 0.9081081081081082, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 1.0}
+{"t": 5.905, "state": "CRUISE", "reason": "start", "nearest": 14.249350547790527, "conf": 0.9078947368421053, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 1.0}
+{"t": 5.956, "state": "CRUISE", "reason": "start", "nearest": 14.212281227111816, "conf": 0.9135135135135135, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 1.0}
+{"t": 6.007, "state": "CRUISE", "reason": "start", "nearest": 14.156363487243652, "conf": 0.9026315789473685, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 1.0}
+{"t": 6.057, "state": "CRUISE", "reason": "start", "nearest": 14.156743049621582, "conf": 0.9108108108108108, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 1.0}
+{"t": 6.108, "state": "CRUISE", "reason": "start", "nearest": 14.049484252929688, "conf": 0.9157894736842105, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 1.0}
+{"t": 6.159, "state": "CRUISE", "reason": "start", "nearest": 14.013646125793457, "conf": 0.9216216216216216, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 1.0}
+{"t": 6.21, "state": "CRUISE", "reason": "start", "nearest": 13.935503005981445, "conf": 0.9258373205741627, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 1.0}
+{"t": 6.261, "state": "CRUISE", "reason": "start", "nearest": 13.935503005981445, "conf": 0.9258373205741627, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 1.0}
+{"t": 6.311, "state": "CRUISE", "reason": "start", "nearest": 13.847128868103027, "conf": 0.9385964912280702, "n_dets": 1, "n_unknown": 0, "age": 0.01, "vx_cmd": 1.0}
+{"t": 6.362, "state": "CRUISE", "reason": "start", "nearest": 13.847128868103027, "conf": 0.9385964912280702, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 1.0}
+{"t": 6.413, "state": "CRUISE", "reason": "start", "nearest": 13.740937232971191, "conf": 0.9447368421052632, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 1.0}
+{"t": 6.463, "state": "CRUISE", "reason": "start", "nearest": 13.70042610168457, "conf": 0.9461538461538461, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 1.0}
+{"t": 6.514, "state": "CRUISE", "reason": "start", "nearest": 13.639638900756836, "conf": 0.9417249417249417, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 1.0}
+{"t": 6.565, "state": "CRUISE", "reason": "start", "nearest": 13.602985382080078, "conf": 0.9417249417249417, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 1.0}
+{"t": 6.616, "state": "CRUISE", "reason": "start", "nearest": 13.542067527770996, "conf": 0.9393939393939394, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 1.0}
+{"t": 6.667, "state": "CRUISE", "reason": "start", "nearest": 13.471060752868652, "conf": 0.955, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 1.0}
+{"t": 6.718, "state": "CRUISE", "reason": "start", "nearest": 13.436423301696777, "conf": 0.9525, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 1.0}
+{"t": 6.768, "state": "CRUISE", "reason": "start", "nearest": 13.362380027770996, "conf": 0.9575, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 1.0}
+{"t": 6.819, "state": "CRUISE", "reason": "start", "nearest": 13.337717056274414, "conf": 0.9512195121951219, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 1.0}
+{"t": 6.87, "state": "CRUISE", "reason": "start", "nearest": 13.295032501220703, "conf": 0.9585365853658536, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 1.0}
+{"t": 6.921, "state": "CRUISE", "reason": "start", "nearest": 13.234570503234863, "conf": 0.9512195121951219, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 1.0}
+{"t": 6.972, "state": "CRUISE", "reason": "start", "nearest": 13.198466300964355, "conf": 0.9512195121951219, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 1.0}
+{"t": 7.023, "state": "CRUISE", "reason": "start", "nearest": 13.142681121826172, "conf": 0.9625, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 1.0}
+{"t": 7.074, "state": "CRUISE", "reason": "start", "nearest": 13.06712532043457, "conf": 0.9585365853658536, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 1.0}
+{"t": 7.125, "state": "CRUISE", "reason": "start", "nearest": 13.041709899902344, "conf": 0.9490022172949002, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 1.0}
+{"t": 7.176, "state": "CRUISE", "reason": "start", "nearest": 12.97070598602295, "conf": 0.9467849223946785, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 1.0}
+{"t": 7.226, "state": "CRUISE", "reason": "start", "nearest": 12.94759750366211, "conf": 0.9502164502164502, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 1.0}
+{"t": 7.277, "state": "CRUISE", "reason": "start", "nearest": 12.884492874145508, "conf": 0.9502164502164502, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 1.0}
+{"t": 7.328, "state": "CRUISE", "reason": "start", "nearest": 12.835979461669922, "conf": 0.9619047619047619, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 1.0}
+{"t": 7.379, "state": "CRUISE", "reason": "start", "nearest": 12.76671314239502, "conf": 0.961038961038961, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 1.0}
+{"t": 7.43, "state": "CRUISE", "reason": "start", "nearest": 12.757381439208984, "conf": 0.961038961038961, "n_dets": 1, "n_unknown": 0, "age": 0.033, "vx_cmd": 1.0}
+{"t": 7.481, "state": "CRUISE", "reason": "start", "nearest": 12.704736709594727, "conf": 0.961038961038961, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 1.0}
+{"t": 7.532, "state": "CRUISE", "reason": "start", "nearest": 12.640237808227539, "conf": 0.959830866807611, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 1.0}
+{"t": 7.583, "state": "CRUISE", "reason": "start", "nearest": 12.557887077331543, "conf": 0.9805194805194806, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 1.0}
+{"t": 7.633, "state": "CRUISE", "reason": "start", "nearest": 12.586471557617188, "conf": 0.9718614718614719, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 1.0}
+{"t": 7.684, "state": "CRUISE", "reason": "start", "nearest": 12.455103874206543, "conf": 0.9783549783549783, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 1.0}
+{"t": 7.736, "state": "CRUISE", "reason": "start", "nearest": 12.449286460876465, "conf": 0.9661733615221987, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 1.0}
+{"t": 7.787, "state": "CRUISE", "reason": "start", "nearest": 12.400296211242676, "conf": 0.9689922480620154, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 1.0}
+{"t": 7.838, "state": "CRUISE", "reason": "start", "nearest": 12.287918090820312, "conf": 0.9806201550387597, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 1.0}
+{"t": 7.889, "state": "CRUISE", "reason": "start", "nearest": 12.263833999633789, "conf": 0.9786821705426356, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 1.0}
+{"t": 7.94, "state": "CRUISE", "reason": "start", "nearest": 12.263833999633789, "conf": 0.9786821705426356, "n_dets": 1, "n_unknown": 0, "age": 0.043, "vx_cmd": 1.0}
+{"t": 7.991, "state": "CRUISE", "reason": "start", "nearest": 12.15941047668457, "conf": 0.9791666666666666, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 1.0}
+{"t": 8.041, "state": "CRUISE", "reason": "start", "nearest": 12.119406700134277, "conf": 0.9867424242424242, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 1.0}
+{"t": 8.092, "state": "CRUISE", "reason": "start", "nearest": 12.066640853881836, "conf": 0.9848484848484849, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 1.0}
+{"t": 8.143, "state": "CRUISE", "reason": "start", "nearest": 12.019662857055664, "conf": 0.9851851851851852, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 1.0}
+{"t": 8.194, "state": "CRUISE", "reason": "start", "nearest": 11.990798950195312, "conf": 0.9912587412587412, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 1.0}
+{"t": 8.245, "state": "CRUISE", "reason": "start", "nearest": 11.90873908996582, "conf": 0.9924242424242424, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 1.0}
+{"t": 8.296, "state": "CRUISE", "reason": "start", "nearest": 11.861686706542969, "conf": 0.9925925925925926, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 1.0}
+{"t": 8.347, "state": "CRUISE", "reason": "start", "nearest": 11.833337783813477, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 1.0}
+{"t": 8.398, "state": "CRUISE", "reason": "start", "nearest": 11.799602508544922, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 1.0}
+{"t": 8.449, "state": "CRUISE", "reason": "start", "nearest": 11.705029487609863, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 1.0}
+{"t": 8.499, "state": "CRUISE", "reason": "start", "nearest": 11.60474967956543, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 1.0}
+{"t": 8.55, "state": "CRUISE", "reason": "start", "nearest": 11.564506530761719, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 1.0}
+{"t": 8.601, "state": "CRUISE", "reason": "start", "nearest": 11.502766609191895, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 1.0}
+{"t": 8.652, "state": "CRUISE", "reason": "start", "nearest": 11.464425086975098, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 1.0}
+{"t": 8.703, "state": "CRUISE", "reason": "start", "nearest": 11.458417892456055, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 1.0}
+{"t": 8.754, "state": "CRUISE", "reason": "start", "nearest": 11.36743450164795, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 1.0}
+{"t": 8.805, "state": "CRUISE", "reason": "start", "nearest": 11.299429893493652, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 1.0}
+{"t": 8.856, "state": "CRUISE", "reason": "start", "nearest": 11.255362510681152, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 1.0}
+{"t": 8.907, "state": "CRUISE", "reason": "start", "nearest": 11.240151405334473, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.0, "vx_cmd": 1.0}
+{"t": 8.957, "state": "CRUISE", "reason": "start", "nearest": 11.170108795166016, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 1.0}
+{"t": 9.009, "state": "CRUISE", "reason": "start", "nearest": 11.09684944152832, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 1.0}
+{"t": 9.059, "state": "CRUISE", "reason": "start", "nearest": 11.051673889160156, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 1.0}
+{"t": 9.11, "state": "CRUISE", "reason": "start", "nearest": 10.98178482055664, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 1.0}
+{"t": 9.161, "state": "CRUISE", "reason": "start", "nearest": 10.98178482055664, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 1.0}
+{"t": 9.212, "state": "CRUISE", "reason": "start", "nearest": 10.877898216247559, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.01, "vx_cmd": 1.0}
+{"t": 9.262, "state": "CRUISE", "reason": "start", "nearest": 10.845474243164062, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 1.0}
+{"t": 9.313, "state": "CRUISE", "reason": "start", "nearest": 10.782624244689941, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 1.0}
+{"t": 9.364, "state": "CRUISE", "reason": "start", "nearest": 10.798250198364258, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 1.0}
+{"t": 9.415, "state": "CRUISE", "reason": "start", "nearest": 10.680675506591797, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 1.0}
+{"t": 9.465, "state": "CRUISE", "reason": "start", "nearest": 10.609046936035156, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 1.0}
+{"t": 9.516, "state": "CRUISE", "reason": "start", "nearest": 10.576498031616211, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 1.0}
+{"t": 9.567, "state": "CRUISE", "reason": "start", "nearest": 10.505300521850586, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 1.0}
+{"t": 9.618, "state": "CRUISE", "reason": "start", "nearest": 10.475946426391602, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 1.0}
+{"t": 9.669, "state": "CRUISE", "reason": "start", "nearest": 10.475946426391602, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.036, "vx_cmd": 1.0}
+{"t": 9.719, "state": "CRUISE", "reason": "start", "nearest": 10.40250301361084, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 1.0}
+{"t": 9.77, "state": "CRUISE", "reason": "start", "nearest": 10.326953887939453, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 1.0}
+{"t": 9.821, "state": "CRUISE", "reason": "start", "nearest": 10.301353454589844, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 1.0}
+{"t": 9.872, "state": "CRUISE", "reason": "start", "nearest": 10.244943618774414, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 1.0}
+{"t": 9.923, "state": "CRUISE", "reason": "start", "nearest": 10.205897331237793, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 1.0}
+{"t": 9.974, "state": "CRUISE", "reason": "start", "nearest": 10.115968704223633, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 1.0}
+{"t": 10.025, "state": "CRUISE", "reason": "start", "nearest": 10.102219581604004, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 1.0}
+{"t": 10.076, "state": "CRUISE", "reason": "start", "nearest": 10.034313201904297, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.01, "vx_cmd": 1.0}
+{"t": 10.126, "state": "CRUISE", "reason": "start", "nearest": 10.009756088256836, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 1.0}
+{"t": 10.177, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 9.951930046081543, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.4}
+{"t": 10.228, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 9.946081161499023, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 0.4}
+{"t": 10.279, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 9.823001861572266, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.4}
+{"t": 10.33, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 9.721148490905762, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.4}
+{"t": 10.381, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 9.588293075561523, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.4}
+{"t": 10.432, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 9.523411750793457, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.4}
+{"t": 10.482, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 9.055498123168945, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 0.4}
+{"t": 10.533, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 9.235090255737305, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.036, "vx_cmd": 0.4}
+{"t": 10.584, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.983658790588379, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.4}
+{"t": 10.635, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.904006958007812, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.038, "vx_cmd": 0.4}
+{"t": 10.686, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 9.001420974731445, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.4}
+{"t": 10.737, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.927434921264648, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 0.4}
+{"t": 10.788, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.9675931930542, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.4}
+{"t": 10.838, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 9.004444122314453, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 0.4}
+{"t": 10.889, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 9.059606552124023, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 0.4}
+{"t": 10.94, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 9.059447288513184, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 0.4}
+{"t": 10.991, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 9.039571762084961, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.4}
+{"t": 11.042, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 9.023872375488281, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.4}
+{"t": 11.092, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 9.013839721679688, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.4}
+{"t": 11.143, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.991257667541504, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 0.4}
+{"t": 11.194, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.9802827835083, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.4}
+{"t": 11.245, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.965310096740723, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.4}
+{"t": 11.296, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.958709716796875, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.4}
+{"t": 11.346, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.936970710754395, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 0.4}
+{"t": 11.397, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.921844482421875, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.4}
+{"t": 11.448, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.902898788452148, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.015, "vx_cmd": 0.4}
+{"t": 11.499, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.910065650939941, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.4}
+{"t": 11.55, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.880329132080078, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.4}
+{"t": 11.6, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.864971160888672, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.4}
+{"t": 11.651, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.844125747680664, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 0.4}
+{"t": 11.702, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.834962844848633, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.4}
+{"t": 11.753, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.814009666442871, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.4}
+{"t": 11.804, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.789945602416992, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 0.4}
+{"t": 11.855, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.783294677734375, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.4}
+{"t": 11.906, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.76191520690918, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 0.4}
+{"t": 11.957, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.709242820739746, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 0.4}
+{"t": 12.008, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.686352729797363, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 0.4}
+{"t": 12.059, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.68384838104248, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 0.4}
+{"t": 12.11, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.702378273010254, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.4}
+{"t": 12.16, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.648313522338867, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.4}
+{"t": 12.211, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.616327285766602, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.4}
+{"t": 12.262, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.602303504943848, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.4}
+{"t": 12.313, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.578688621520996, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 0.4}
+{"t": 12.364, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.565706253051758, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.4}
+{"t": 12.414, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.555547714233398, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.4}
+{"t": 12.465, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.531004905700684, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.4}
+{"t": 12.516, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.507320404052734, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.4}
+{"t": 12.567, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.492263793945312, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.032, "vx_cmd": 0.4}
+{"t": 12.618, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.470428466796875, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.4}
+{"t": 12.669, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.459890365600586, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 0.4}
+{"t": 12.72, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.436559677124023, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.4}
+{"t": 12.77, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.410255432128906, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.4}
+{"t": 12.821, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.435407638549805, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.4}
+{"t": 12.872, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.411328315734863, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.4}
+{"t": 12.923, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.398811340332031, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 0.4}
+{"t": 12.974, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.374238967895508, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.01, "vx_cmd": 0.4}
+{"t": 13.025, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.36284065246582, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 0.4}
+{"t": 13.076, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.340091705322266, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.4}
+{"t": 13.127, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.342580795288086, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 0.4}
+{"t": 13.177, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.322600364685059, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 0.4}
+{"t": 13.228, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.328084945678711, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.4}
+{"t": 13.279, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.297769546508789, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.4}
+{"t": 13.33, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.256428718566895, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.033, "vx_cmd": 0.4}
+{"t": 13.38, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.2550687789917, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.015, "vx_cmd": 0.4}
+{"t": 13.431, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.2550687789917, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.4}
+{"t": 13.482, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.226743698120117, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 0.4}
+{"t": 13.532, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.223516464233398, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.4}
+{"t": 13.584, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.18069839477539, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.4}
+{"t": 13.635, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.18069839477539, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.037, "vx_cmd": 0.4}
+{"t": 13.686, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.143653869628906, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.015, "vx_cmd": 0.4}
+{"t": 13.737, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.138526916503906, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.034, "vx_cmd": 0.4}
+{"t": 13.787, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.116495132446289, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.4}
+{"t": 13.839, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.098467826843262, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.4}
+{"t": 13.889, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.072592735290527, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.4}
+{"t": 13.94, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.045588493347168, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 0.4}
+{"t": 13.991, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.031545639038086, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.4}
+{"t": 14.042, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.008283615112305, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 0.4}
+{"t": 14.093, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.024938583374023, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 0.4}
+{"t": 14.144, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 8.003355026245117, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 0.4}
+{"t": 14.195, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.9864277839660645, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.4}
+{"t": 14.245, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.951409339904785, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.4}
+{"t": 14.296, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.95084285736084, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.4}
+{"t": 14.347, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.908146381378174, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.4}
+{"t": 14.398, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.891227722167969, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.4}
+{"t": 14.449, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.883091926574707, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.01, "vx_cmd": 0.4}
+{"t": 14.499, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.8694000244140625, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.4}
+{"t": 14.55, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.847709655761719, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.4}
+{"t": 14.601, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.826920032501221, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 0.4}
+{"t": 14.652, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.811837196350098, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 0.4}
+{"t": 14.703, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.747870922088623, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.4}
+{"t": 14.754, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.747870922088623, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 0.4}
+{"t": 14.805, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.760903835296631, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 0.4}
+{"t": 14.856, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.748471260070801, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.4}
+{"t": 14.907, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.7244038581848145, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.4}
+{"t": 14.958, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.675327777862549, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.4}
+{"t": 15.009, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.640695571899414, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 0.4}
+{"t": 15.06, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.62808895111084, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 0.4}
+{"t": 15.111, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.624414920806885, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.4}
+{"t": 15.162, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.614137649536133, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.4}
+{"t": 15.213, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.591105937957764, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.4}
+{"t": 15.263, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.578224182128906, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.4}
+{"t": 15.314, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.558324813842773, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.4}
+{"t": 15.365, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.553352355957031, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.4}
+{"t": 15.416, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.5279130935668945, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 0.4}
+{"t": 15.467, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.50941276550293, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.033, "vx_cmd": 0.4}
+{"t": 15.518, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.490008354187012, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 0.4}
+{"t": 15.568, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.485515117645264, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.036, "vx_cmd": 0.4}
+{"t": 15.619, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.451450347900391, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 0.4}
+{"t": 15.67, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.425924301147461, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 0.4}
+{"t": 15.721, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.407051086425781, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.4}
+{"t": 15.772, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.384720802307129, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.4}
+{"t": 15.823, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.369150161743164, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.4}
+{"t": 15.874, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.339521408081055, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.4}
+{"t": 15.925, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.3289031982421875, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.4}
+{"t": 15.976, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.3121795654296875, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.4}
+{"t": 16.027, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.286438941955566, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.4}
+{"t": 16.078, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.263756275177002, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 0.4}
+{"t": 16.128, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.246121406555176, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.4}
+{"t": 16.179, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.221343994140625, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.4}
+{"t": 16.23, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.208459854125977, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.4}
+{"t": 16.281, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.199065685272217, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 0.4}
+{"t": 16.332, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.1833391189575195, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.034, "vx_cmd": 0.4}
+{"t": 16.383, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.148375034332275, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.4}
+{"t": 16.433, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.136075496673584, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.4}
+{"t": 16.484, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.08674430847168, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.4}
+{"t": 16.536, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.076834678649902, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.4}
+{"t": 16.587, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.038694381713867, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.4}
+{"t": 16.637, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.0042009353637695, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.4}
+{"t": 16.688, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 7.002249240875244, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.4}
+{"t": 16.74, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.978740215301514, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 0.4}
+{"t": 16.791, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.984992027282715, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 0.4}
+{"t": 16.841, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.943841457366943, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 0.4}
+{"t": 16.892, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.937728404998779, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.4}
+{"t": 16.943, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.9144487380981445, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.4}
+{"t": 16.994, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.904114246368408, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.4}
+{"t": 17.045, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.881450653076172, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 0.4}
+{"t": 17.096, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.879210472106934, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.4}
+{"t": 17.147, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.856224060058594, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 0.4}
+{"t": 17.197, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.828644275665283, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 0.4}
+{"t": 17.248, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.811332702636719, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 0.4}
+{"t": 17.299, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.802459716796875, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.034, "vx_cmd": 0.4}
+{"t": 17.35, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.778209686279297, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 0.4}
+{"t": 17.4, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.755292892456055, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.4}
+{"t": 17.451, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.742372035980225, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 0.4}
+{"t": 17.502, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.730931282043457, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 0.4}
+{"t": 17.553, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.704644203186035, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.4}
+{"t": 17.604, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.680308818817139, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.0, "vx_cmd": 0.4}
+{"t": 17.655, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.666623592376709, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.4}
+{"t": 17.706, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.64243745803833, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.4}
+{"t": 17.757, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.6277337074279785, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 0.4}
+{"t": 17.808, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.604629039764404, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.4}
+{"t": 17.859, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.5908918380737305, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 0.4}
+{"t": 17.91, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.552401065826416, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.4}
+{"t": 17.961, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.551708221435547, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.4}
+{"t": 18.011, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.516924858093262, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.4}
+{"t": 18.062, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.504269123077393, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 0.4}
+{"t": 18.113, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.481132507324219, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.4}
+{"t": 18.164, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.465818405151367, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 0.4}
+{"t": 18.215, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.443447113037109, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.4}
+{"t": 18.265, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.425607681274414, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.4}
+{"t": 18.316, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.37630558013916, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 0.4}
+{"t": 18.367, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.350964546203613, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.4}
+{"t": 18.418, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.337682723999023, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.015, "vx_cmd": 0.4}
+{"t": 18.469, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.33516263961792, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 0.4}
+{"t": 18.52, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.301239967346191, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.4}
+{"t": 18.571, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.28266716003418, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.4}
+{"t": 18.622, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.2686448097229, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.4}
+{"t": 18.673, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.241573333740234, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.4}
+{"t": 18.724, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.23423957824707, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 0.4}
+{"t": 18.775, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.211775779724121, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 0.4}
+{"t": 18.826, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.20229434967041, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 0.4}
+{"t": 18.877, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.1783952713012695, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.01, "vx_cmd": 0.4}
+{"t": 18.927, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.166252136230469, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.4}
+{"t": 18.978, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.140045166015625, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.4}
+{"t": 19.029, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.13924503326416, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.4}
+{"t": 19.08, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.105373382568359, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.01, "vx_cmd": 0.4}
+{"t": 19.131, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.093329429626465, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.4}
+{"t": 19.182, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.030049800872803, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 0.4}
+{"t": 19.232, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 6.029656410217285, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.034, "vx_cmd": 0.4}
+{"t": 19.283, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.99568510055542, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.4}
+{"t": 19.334, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.991313457489014, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.4}
+{"t": 19.385, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.96333122253418, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.4}
+{"t": 19.436, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.959662437438965, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.038, "vx_cmd": 0.4}
+{"t": 19.487, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.943274021148682, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 0.4}
+{"t": 19.538, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.919085502624512, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.4}
+{"t": 19.589, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.902293682098389, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.4}
+{"t": 19.64, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.866240978240967, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.4}
+{"t": 19.691, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.861515998840332, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 0.4}
+{"t": 19.741, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.835271835327148, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 0.4}
+{"t": 19.792, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.819599151611328, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 0.4}
+{"t": 19.843, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.758760452270508, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 0.4}
+{"t": 19.894, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.7584428787231445, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 0.4}
+{"t": 19.945, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.727536678314209, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 0.4}
+{"t": 19.995, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.749881267547607, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.4}
+{"t": 20.046, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.718114852905273, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.01, "vx_cmd": 0.4}
+{"t": 20.097, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.698396682739258, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.4}
+{"t": 20.148, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.692533493041992, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.01, "vx_cmd": 0.4}
+{"t": 20.199, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.668670654296875, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.4}
+{"t": 20.25, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.644792079925537, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.4}
+{"t": 20.3, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.632786750793457, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.4}
+{"t": 20.351, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.607483386993408, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.4}
+{"t": 20.402, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.584165573120117, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.4}
+{"t": 20.453, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.570035934448242, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.015, "vx_cmd": 0.4}
+{"t": 20.504, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.546391487121582, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.0, "vx_cmd": 0.4}
+{"t": 20.555, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.534299850463867, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.4}
+{"t": 20.606, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.506430625915527, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 0.4}
+{"t": 20.657, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.497147560119629, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.4}
+{"t": 20.708, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.474160194396973, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 0.4}
+{"t": 20.758, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.456503391265869, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 0.4}
+{"t": 20.809, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.437921047210693, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.4}
+{"t": 20.86, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.424326419830322, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.4}
+{"t": 20.911, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.403764724731445, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.4}
+{"t": 20.961, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.3805060386657715, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.4}
+{"t": 21.012, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.35557222366333, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.4}
+{"t": 21.063, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.343414306640625, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.4}
+{"t": 21.114, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.3216471672058105, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.4}
+{"t": 21.164, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.324461460113525, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.4}
+{"t": 21.215, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.299103736877441, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 0.4}
+{"t": 21.266, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.288524150848389, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.033, "vx_cmd": 0.4}
+{"t": 21.316, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.2515435218811035, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 0.4}
+{"t": 21.367, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.226834774017334, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.4}
+{"t": 21.418, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.204872131347656, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.4}
+{"t": 21.468, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.199462413787842, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.032, "vx_cmd": 0.4}
+{"t": 21.519, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.173187255859375, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 0.4}
+{"t": 21.57, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.155986309051514, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 0.4}
+{"t": 21.621, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.135810852050781, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 0.4}
+{"t": 21.672, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.110299110412598, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 0.4}
+{"t": 21.723, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.097901344299316, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 0.4}
+{"t": 21.774, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.083758354187012, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.4}
+{"t": 21.825, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.062246322631836, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.4}
+{"t": 21.876, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.051663398742676, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 0.4}
+{"t": 21.927, "state": "AVOID", "reason": "obstacle 10.0 m < 10.0", "nearest": 5.024945259094238, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.4}
+{"t": 21.978, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.999503135681152, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 0.0}
+{"t": 22.028, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.991690158843994, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.0}
+{"t": 22.079, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.963602066040039, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.0}
+{"t": 22.13, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.962933540344238, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.034, "vx_cmd": 0.0}
+{"t": 22.181, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.916932106018066, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.0}
+{"t": 22.232, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.893243312835693, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.0}
+{"t": 22.282, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.820407867431641, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.0}
+{"t": 22.333, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.801169395446777, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 0.0}
+{"t": 22.384, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.7727251052856445, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.0}
+{"t": 22.435, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.774275779724121, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.0}
+{"t": 22.486, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.752779006958008, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.0}
+{"t": 22.537, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.735648155212402, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.037, "vx_cmd": 0.0}
+{"t": 22.588, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.723942756652832, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 0.0}
+{"t": 22.639, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.72673225402832, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 0.0}
+{"t": 22.69, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.718561172485352, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.0}
+{"t": 22.74, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.711797714233398, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.0}
+{"t": 22.791, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.711637496948242, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 0.0}
+{"t": 22.842, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.72841739654541, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.0}
+{"t": 22.893, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.727995872497559, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.0}
+{"t": 22.944, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.730403900146484, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 22.995, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.719644546508789, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.0}
+{"t": 23.045, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.725675582885742, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.0}
+{"t": 23.096, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.725419998168945, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.0}
+{"t": 23.147, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.741670608520508, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.01, "vx_cmd": 0.0}
+{"t": 23.198, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.747039794921875, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.0}
+{"t": 23.249, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.728995323181152, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 0.0}
+{"t": 23.299, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.737768173217773, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.0}
+{"t": 23.35, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.734108924865723, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 0.0}
+{"t": 23.401, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.736849784851074, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.035, "vx_cmd": 0.0}
+{"t": 23.452, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.7437944412231445, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.0}
+{"t": 23.502, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.746679306030273, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.0}
+{"t": 23.553, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.738591194152832, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.015, "vx_cmd": 0.0}
+{"t": 23.604, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.7354583740234375, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.034, "vx_cmd": 0.0}
+{"t": 23.655, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.737234115600586, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 0.0}
+{"t": 23.706, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.741860389709473, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 23.757, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.744017124176025, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.0}
+{"t": 23.808, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.743631362915039, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 0.0}
+{"t": 23.859, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.7519612312316895, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 0.0}
+{"t": 23.909, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.75084114074707, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.0}
+{"t": 23.96, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.752566337585449, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.0}
+{"t": 24.011, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.761432647705078, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.0}
+{"t": 24.061, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.7529401779174805, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.0}
+{"t": 24.112, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.759204387664795, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 0.0}
+{"t": 24.163, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.76041841506958, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.0}
+{"t": 24.214, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.760603904724121, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 0.0}
+{"t": 24.264, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.76176643371582, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.0}
+{"t": 24.315, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.763828277587891, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 0.0}
+{"t": 24.366, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.76469087600708, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.032, "vx_cmd": 0.0}
+{"t": 24.417, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.766288757324219, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.01, "vx_cmd": 0.0}
+{"t": 24.467, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.767073154449463, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.0}
+{"t": 24.518, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.7687482833862305, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 0.0}
+{"t": 24.569, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.769696235656738, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.036, "vx_cmd": 0.0}
+{"t": 24.62, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.771603584289551, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.0}
+{"t": 24.671, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.772383689880371, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.0}
+{"t": 24.722, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.773781776428223, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.0}
+{"t": 24.773, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.77593994140625, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 24.824, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.776630401611328, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 0.0}
+{"t": 24.875, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.785464286804199, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 0.0}
+{"t": 24.926, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.785475730895996, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 0.0}
+{"t": 24.977, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.780368804931641, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 25.027, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.788416385650635, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.0}
+{"t": 25.078, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.79044771194458, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 0.0}
+{"t": 25.129, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.791097164154053, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.0}
+{"t": 25.18, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.804153919219971, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.01, "vx_cmd": 0.0}
+{"t": 25.231, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.794416427612305, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.0}
+{"t": 25.282, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.791053771972656, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 0.0}
+{"t": 25.332, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.808774471282959, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.0}
+{"t": 25.383, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.794796943664551, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.0}
+{"t": 25.434, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.796063423156738, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.032, "vx_cmd": 0.0}
+{"t": 25.485, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.798583030700684, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 0.0}
+{"t": 25.536, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.800375938415527, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.0}
+{"t": 25.587, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.801337242126465, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 0.0}
+{"t": 25.638, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.802454948425293, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.04, "vx_cmd": 0.0}
+{"t": 25.689, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.804912567138672, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.0}
+{"t": 25.74, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.807024955749512, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.0}
+{"t": 25.791, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.813107013702393, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.0}
+{"t": 25.841, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.814999103546143, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 0.0}
+{"t": 25.892, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.8258466720581055, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 0.0}
+{"t": 25.943, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.813676834106445, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 25.994, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.814877510070801, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 0.0}
+{"t": 26.045, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.815898895263672, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 0.0}
+{"t": 26.095, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.818951606750488, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 0.0}
+{"t": 26.146, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.821709156036377, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.0}
+{"t": 26.197, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.8203816413879395, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.0}
+{"t": 26.247, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.820403575897217, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.0}
+{"t": 26.298, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.821262359619141, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.0}
+{"t": 26.349, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.823675632476807, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.0}
+{"t": 26.4, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.824517726898193, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.0}
+{"t": 26.45, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.825472354888916, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.0}
+{"t": 26.501, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.82786750793457, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 0.0}
+{"t": 26.552, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.828719615936279, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.0}
+{"t": 26.603, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.830903053283691, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 0.0}
+{"t": 26.654, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.83192777633667, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 0.0}
+{"t": 26.705, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.833316802978516, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 0.0}
+{"t": 26.756, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.834010601043701, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 0.0}
+{"t": 26.807, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.835304260253906, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 0.0}
+{"t": 26.858, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.835304260253906, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 0.0}
+{"t": 26.908, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.8377156257629395, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.0}
+{"t": 26.959, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.838681221008301, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.0}
+{"t": 27.01, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.839977741241455, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 27.061, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.839977741241455, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.0}
+{"t": 27.111, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.842759132385254, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 0.0}
+{"t": 27.162, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.844093322753906, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.0}
+{"t": 27.213, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.845279216766357, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 0.0}
+{"t": 27.264, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.8463521003723145, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.0}
+{"t": 27.315, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.847476482391357, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 0.0}
+{"t": 27.365, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.848572731018066, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 0.0}
+{"t": 27.416, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.850119590759277, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 0.0}
+{"t": 27.467, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.8508620262146, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.0}
+{"t": 27.518, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.851758003234863, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.0}
+{"t": 27.568, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.855170249938965, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 0.0}
+{"t": 27.619, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.856335163116455, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.0}
+{"t": 27.67, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.857224464416504, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 0.0}
+{"t": 27.721, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.853910446166992, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.0}
+{"t": 27.772, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.856398582458496, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.0}
+{"t": 27.823, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.853456020355225, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 0.0}
+{"t": 27.874, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.853456020355225, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.04, "vx_cmd": 0.0}
+{"t": 27.925, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.856751918792725, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 0.0}
+{"t": 27.976, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.859993934631348, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.0}
+{"t": 28.027, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.860971450805664, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.0}
+{"t": 28.078, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.861562252044678, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.0}
+{"t": 28.128, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.86323356628418, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.0}
+{"t": 28.179, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.864945888519287, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.0}
+{"t": 28.23, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.864397048950195, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.032, "vx_cmd": 0.0}
+{"t": 28.281, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.867415428161621, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.0}
+{"t": 28.332, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.868258476257324, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 0.0}
+{"t": 28.383, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.869409084320068, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.0}
+{"t": 28.434, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.870482444763184, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.0}
+{"t": 28.485, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.872157096862793, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.0}
+{"t": 28.536, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.8727850914001465, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 0.0}
+{"t": 28.586, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.873660087585449, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.0}
+{"t": 28.637, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.873985767364502, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.035, "vx_cmd": 0.0}
+{"t": 28.688, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.874944686889648, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.0}
+{"t": 28.739, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.875312805175781, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.0}
+{"t": 28.79, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.877627849578857, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.0}
+{"t": 28.841, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.877832889556885, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 28.891, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.877854347229004, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 0.0}
+{"t": 28.942, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.877180099487305, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 28.993, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.877378463745117, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.0}
+{"t": 29.043, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.87604284286499, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.0}
+{"t": 29.094, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.875930309295654, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 0.0}
+{"t": 29.145, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.8748650550842285, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.0}
+{"t": 29.196, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.875628471374512, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.0}
+{"t": 29.247, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.87533712387085, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 29.297, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.8753767013549805, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.0}
+{"t": 29.348, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.875452518463135, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 0.0}
+{"t": 29.398, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.875464916229248, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.0}
+{"t": 29.449, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.874827861785889, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.015, "vx_cmd": 0.0}
+{"t": 29.5, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.8748698234558105, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 0.0}
+{"t": 29.551, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.874899387359619, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.0}
+{"t": 29.602, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.875105381011963, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.032, "vx_cmd": 0.0}
+{"t": 29.653, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.875205039978027, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.0}
+{"t": 29.704, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.875072479248047, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.0}
+{"t": 29.754, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.875072479248047, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.0}
+{"t": 29.805, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.8758544921875, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 0.0}
+{"t": 29.856, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.876046657562256, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 0.0}
+{"t": 29.907, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.876162528991699, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.0}
+{"t": 29.958, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.876162528991699, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.0}
+{"t": 30.008, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.87587833404541, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.0}
+{"t": 30.059, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.875420093536377, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.0}
+{"t": 30.11, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.874631881713867, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 30.161, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.874202251434326, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.0}
+{"t": 30.212, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.873655796051025, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.015, "vx_cmd": 0.0}
+{"t": 30.262, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.873224258422852, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.0}
+{"t": 30.313, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.871821403503418, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.0}
+{"t": 30.364, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.871578216552734, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.0}
+{"t": 30.415, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.870352268218994, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.0}
+{"t": 30.466, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.869328022003174, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.0}
+{"t": 30.517, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.868159294128418, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.015, "vx_cmd": 0.0}
+{"t": 30.567, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.868159294128418, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.0}
+{"t": 30.618, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.867365837097168, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 0.0}
+{"t": 30.669, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.86668062210083, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 0.0}
+{"t": 30.72, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.86668062210083, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 0.0}
+{"t": 30.771, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.865409851074219, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.0}
+{"t": 30.822, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.8642425537109375, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.0}
+{"t": 30.873, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.864173889160156, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.0}
+{"t": 30.923, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.863384246826172, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.0}
+{"t": 30.975, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.862739562988281, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 0.0}
+{"t": 31.025, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.862819671630859, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.0}
+{"t": 31.077, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.862930774688721, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 0.0}
+{"t": 31.127, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.862823963165283, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.0}
+{"t": 31.178, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.862914085388184, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.0}
+{"t": 31.229, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.862914085388184, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.033, "vx_cmd": 0.0}
+{"t": 31.28, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.863122940063477, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.0}
+{"t": 31.331, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.863369941711426, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.033, "vx_cmd": 0.0}
+{"t": 31.381, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.8637518882751465, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 0.0}
+{"t": 31.432, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.864213943481445, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.035, "vx_cmd": 0.0}
+{"t": 31.483, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.864676475524902, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.0}
+{"t": 31.534, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.864889621734619, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.036, "vx_cmd": 0.0}
+{"t": 31.585, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.8667683601379395, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.0}
+{"t": 31.636, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.867321491241455, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.037, "vx_cmd": 0.0}
+{"t": 31.687, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.868808746337891, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.0}
+{"t": 31.738, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.8714375495910645, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 0.0}
+{"t": 31.789, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.8714375495910645, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 0.0}
+{"t": 31.84, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.874432563781738, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 0.0}
+{"t": 31.891, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.875401496887207, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.0}
+{"t": 31.942, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.8772969245910645, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.0}
+{"t": 31.993, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.878091335296631, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.0}
+{"t": 32.044, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.880435943603516, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 0.0}
+{"t": 32.094, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.88060188293457, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.0}
+{"t": 32.145, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.882314682006836, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.01, "vx_cmd": 0.0}
+{"t": 32.196, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.883927822113037, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 0.0}
+{"t": 32.247, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.885658264160156, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.0}
+{"t": 32.297, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.8866190910339355, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.0}
+{"t": 32.348, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.887887477874756, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.0}
+{"t": 32.399, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.888595104217529, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 0.0}
+{"t": 32.45, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.890455722808838, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.0}
+{"t": 32.501, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.891541004180908, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.0}
+{"t": 32.552, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.891499996185303, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 0.0}
+{"t": 32.603, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.892554759979248, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.0}
+{"t": 32.654, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.892554759979248, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.015, "vx_cmd": 0.0}
+{"t": 32.705, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.893744468688965, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 0.0}
+{"t": 32.755, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.89418363571167, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 0.0}
+{"t": 32.806, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.894503593444824, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.0}
+{"t": 32.857, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.8951544761657715, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.0}
+{"t": 32.908, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.895697593688965, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.0}
+{"t": 32.959, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.895697593688965, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.0}
+{"t": 33.01, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.895826816558838, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 0.0}
+{"t": 33.061, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.896100044250488, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.0}
+{"t": 33.112, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.895473957061768, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.0}
+{"t": 33.162, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.895059585571289, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.0}
+{"t": 33.213, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.895079135894775, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 0.0}
+{"t": 33.264, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.895816802978516, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.0}
+{"t": 33.315, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.89613676071167, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.0}
+{"t": 33.366, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.896461486816406, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.0, "vx_cmd": 0.0}
+{"t": 33.417, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.896546363830566, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 0.0}
+{"t": 33.468, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.896902561187744, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.0}
+{"t": 33.518, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.899192810058594, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 0.0}
+{"t": 33.569, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.899364471435547, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.0}
+{"t": 33.62, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.899530410766602, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 0.0}
+{"t": 33.671, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.899328708648682, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 0.0}
+{"t": 33.722, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.899466514587402, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 0.0}
+{"t": 33.773, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.900232315063477, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.0}
+{"t": 33.824, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.900730133056641, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.0}
+{"t": 33.875, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.900964736938477, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 0.0}
+{"t": 33.926, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.900738716125488, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 0.0}
+{"t": 33.977, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.901074409484863, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.01, "vx_cmd": 0.0}
+{"t": 34.027, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.901283264160156, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.0}
+{"t": 34.078, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.912605285644531, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.0}
+{"t": 34.129, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.912563323974609, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.0}
+{"t": 34.18, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.91044807434082, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.0}
+{"t": 34.231, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.910066604614258, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 0.0}
+{"t": 34.282, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.909951210021973, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 0.0}
+{"t": 34.333, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9096574783325195, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.0}
+{"t": 34.384, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.911144733428955, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 0.0}
+{"t": 34.435, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.910520553588867, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.0}
+{"t": 34.486, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.910261631011963, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.0}
+{"t": 34.537, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.910201072692871, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.0}
+{"t": 34.588, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.916218280792236, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 0.0}
+{"t": 34.639, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9156599044799805, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 0.0}
+{"t": 34.69, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.91603946685791, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 0.0}
+{"t": 34.74, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.916347026824951, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 0.0}
+{"t": 34.791, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9162068367004395, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.0}
+{"t": 34.842, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.92378568649292, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 0.0}
+{"t": 34.892, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.92378568649292, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 0.0}
+{"t": 34.943, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.924750328063965, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 0.0}
+{"t": 34.994, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.924750328063965, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.0}
+{"t": 35.045, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.924374580383301, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 0.0}
+{"t": 35.095, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.924667835235596, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.0}
+{"t": 35.146, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.924863815307617, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 35.197, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.933311462402344, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.0}
+{"t": 35.248, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.931571960449219, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 0.0}
+{"t": 35.298, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.931571960449219, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.034, "vx_cmd": 0.0}
+{"t": 35.349, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.931118011474609, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 0.0}
+{"t": 35.4, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.931118011474609, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.034, "vx_cmd": 0.0}
+{"t": 35.45, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9300994873046875, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.0}
+{"t": 35.501, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.929364204406738, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 0.0}
+{"t": 35.552, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.92867374420166, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 0.0}
+{"t": 35.603, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.929339408874512, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.0, "vx_cmd": 0.0}
+{"t": 35.654, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.928898811340332, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.0}
+{"t": 35.705, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.936288356781006, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 0.0}
+{"t": 35.756, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.935651779174805, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 0.0}
+{"t": 35.807, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.936326503753662, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 0.0}
+{"t": 35.858, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9366135597229, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.0}
+{"t": 35.909, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.937741756439209, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 0.0}
+{"t": 35.96, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.937199115753174, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.0}
+{"t": 36.011, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.936821460723877, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.0}
+{"t": 36.061, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9370036125183105, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 0.0}
+{"t": 36.112, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.945892333984375, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.0}
+{"t": 36.163, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.937878608703613, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.0}
+{"t": 36.214, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.947137832641602, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.0}
+{"t": 36.264, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.947506904602051, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.0}
+{"t": 36.315, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9463958740234375, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.0}
+{"t": 36.366, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9463958740234375, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.0}
+{"t": 36.417, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.956727027893066, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.0}
+{"t": 36.468, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.945414066314697, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.0}
+{"t": 36.519, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.954604148864746, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.0}
+{"t": 36.57, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.953780174255371, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.0}
+{"t": 36.621, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9547343254089355, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.0}
+{"t": 36.672, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.952271938323975, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 0.0}
+{"t": 36.723, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.95236349105835, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.0}
+{"t": 36.774, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.951437950134277, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 0.0}
+{"t": 36.825, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.95136022567749, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 0.0}
+{"t": 36.876, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.948422908782959, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 0.0}
+{"t": 36.926, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.948702812194824, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 0.0}
+{"t": 36.978, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9485907554626465, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 37.028, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.947208881378174, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.0}
+{"t": 37.079, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.946340560913086, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 0.0}
+{"t": 37.13, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.945962429046631, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.033, "vx_cmd": 0.0}
+{"t": 37.181, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.943390369415283, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.0}
+{"t": 37.232, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.951038360595703, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.0}
+{"t": 37.283, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.942447662353516, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.015, "vx_cmd": 0.0}
+{"t": 37.333, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.947915077209473, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.034, "vx_cmd": 0.0}
+{"t": 37.384, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.957329750061035, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.015, "vx_cmd": 0.0}
+{"t": 37.435, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.956470966339111, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.035, "vx_cmd": 0.0}
+{"t": 37.486, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9546098709106445, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.0}
+{"t": 37.537, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.950953006744385, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.036, "vx_cmd": 0.0}
+{"t": 37.588, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.949801921844482, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.0}
+{"t": 37.639, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.948585033416748, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 0.0}
+{"t": 37.69, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.94929313659668, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 0.0}
+{"t": 37.741, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.943837642669678, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.0}
+{"t": 37.792, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.94277811050415, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.0}
+{"t": 37.842, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9433794021606445, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.0}
+{"t": 37.893, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.941471576690674, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.0}
+{"t": 37.944, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.938257694244385, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.0}
+{"t": 37.995, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.937281608581543, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.0}
+{"t": 38.046, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.934505939483643, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.0}
+{"t": 38.096, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.934505939483643, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.0}
+{"t": 38.147, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9323930740356445, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 38.198, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.930959224700928, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.0}
+{"t": 38.249, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9389753341674805, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.0}
+{"t": 38.3, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.93677282333374, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.0}
+{"t": 38.351, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.935611724853516, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 0.0}
+{"t": 38.401, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.934274196624756, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.032, "vx_cmd": 0.0}
+{"t": 38.452, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.93107271194458, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.0}
+{"t": 38.503, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.943334579467773, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.0}
+{"t": 38.554, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.942007541656494, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 0.0}
+{"t": 38.605, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.939851760864258, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 0.0}
+{"t": 38.656, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.939165115356445, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 0.0}
+{"t": 38.707, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.938071250915527, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.0}
+{"t": 38.758, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.936985015869141, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 0.0}
+{"t": 38.809, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9354567527771, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 0.0}
+{"t": 38.86, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9336066246032715, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 0.0}
+{"t": 38.911, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.932058334350586, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 0.0}
+{"t": 38.961, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9312849044799805, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 0.0}
+{"t": 39.012, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.93023681640625, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 0.0}
+{"t": 39.063, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.929877281188965, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.0}
+{"t": 39.114, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9288787841796875, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.0}
+{"t": 39.165, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9288787841796875, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.033, "vx_cmd": 0.0}
+{"t": 39.216, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.927124500274658, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.0}
+{"t": 39.266, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.926125526428223, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.0}
+{"t": 39.317, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9248433113098145, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.0}
+{"t": 39.368, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.923900604248047, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 0.0}
+{"t": 39.419, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.922280311584473, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.0}
+{"t": 39.47, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.928045272827148, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.0, "vx_cmd": 0.0}
+{"t": 39.521, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.919718265533447, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.0}
+{"t": 39.572, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.920131683349609, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.0}
+{"t": 39.623, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.928152084350586, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 0.0}
+{"t": 39.674, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.925905227661133, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 0.0}
+{"t": 39.725, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.924797534942627, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 0.0}
+{"t": 39.776, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.924430847167969, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.01, "vx_cmd": 0.0}
+{"t": 39.827, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.923828601837158, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.0}
+{"t": 39.878, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.934754371643066, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 39.928, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.934459209442139, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.0}
+{"t": 39.979, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.933974742889404, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.015, "vx_cmd": 0.0}
+{"t": 40.03, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.930093765258789, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.0}
+{"t": 40.081, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.928688049316406, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 0.0}
+{"t": 40.132, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.926873207092285, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.033, "vx_cmd": 0.0}
+{"t": 40.183, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.925103187561035, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 0.0}
+{"t": 40.233, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.925930976867676, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.036, "vx_cmd": 0.0}
+{"t": 40.284, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9439520835876465, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.0}
+{"t": 40.335, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.940759658813477, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.0}
+{"t": 40.386, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.938815593719482, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 0.0}
+{"t": 40.437, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.933323860168457, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 0.0}
+{"t": 40.488, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.930059432983398, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 0.0}
+{"t": 40.539, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.927429676055908, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 0.0}
+{"t": 40.589, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.927429676055908, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 0.0}
+{"t": 40.64, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.948912143707275, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 0.0}
+{"t": 40.691, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.940574645996094, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 0.0}
+{"t": 40.742, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.933779239654541, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 40.793, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9334821701049805, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.0}
+{"t": 40.844, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.926057815551758, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 40.894, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.916451930999756, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.0}
+{"t": 40.945, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.921390533447266, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 40.996, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.935186386108398, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.0}
+{"t": 41.047, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.930341720581055, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 0.0}
+{"t": 41.098, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.929712772369385, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.0}
+{"t": 41.148, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.923394680023193, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 0.0}
+{"t": 41.199, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.920459747314453, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.0}
+{"t": 41.25, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.919673919677734, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.01, "vx_cmd": 0.0}
+{"t": 41.301, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.919108867645264, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.0}
+{"t": 41.352, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9347310066223145, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.0}
+{"t": 41.403, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.932879447937012, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.0}
+{"t": 41.453, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.930951118469238, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 0.0}
+{"t": 41.504, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.938262939453125, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.0}
+{"t": 41.555, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.925185203552246, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.0}
+{"t": 41.606, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9321818351745605, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 0.0}
+{"t": 41.657, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.94223165512085, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 0.0}
+{"t": 41.708, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.938103675842285, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.0}
+{"t": 41.759, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.936806678771973, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 0.0}
+{"t": 41.81, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.934969902038574, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 41.86, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.934969902038574, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.0}
+{"t": 41.911, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.932315349578857, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 0.0}
+{"t": 41.962, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.946501731872559, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.0}
+{"t": 42.013, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.950328350067139, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 0.0}
+{"t": 42.063, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.928604602813721, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 0.0}
+{"t": 42.114, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.946479797363281, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.0}
+{"t": 42.165, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.944951057434082, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.0}
+{"t": 42.216, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.943755149841309, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.0}
+{"t": 42.266, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.941707611083984, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.0}
+{"t": 42.317, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.941475868225098, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.0}
+{"t": 42.368, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.939000129699707, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.0}
+{"t": 42.418, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.938728332519531, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 0.0}
+{"t": 42.469, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.938510894775391, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.036, "vx_cmd": 0.0}
+{"t": 42.52, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.938290119171143, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.0}
+{"t": 42.571, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.93819522857666, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.0}
+{"t": 42.622, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.938706874847412, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 0.0}
+{"t": 42.674, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.937923908233643, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 0.0}
+{"t": 42.724, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.938206672668457, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 0.0}
+{"t": 42.775, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.938169002532959, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 42.826, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9385247230529785, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.0}
+{"t": 42.877, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.941370487213135, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 0.0}
+{"t": 42.928, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.941370487213135, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.0}
+{"t": 42.979, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.94240140914917, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.0}
+{"t": 43.029, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9438557624816895, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.032, "vx_cmd": 0.0}
+{"t": 43.08, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.964022159576416, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.0}
+{"t": 43.131, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9365129470825195, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.0}
+{"t": 43.182, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.93363094329834, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 0.0}
+{"t": 43.232, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.936341285705566, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.0}
+{"t": 43.283, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.937269687652588, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 0.0}
+{"t": 43.334, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.93764591217041, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.034, "vx_cmd": 0.0}
+{"t": 43.385, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.941449165344238, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.015, "vx_cmd": 0.0}
+{"t": 43.436, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.943197250366211, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.0}
+{"t": 43.487, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.944760799407959, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 0.0}
+{"t": 43.538, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.944243431091309, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.0}
+{"t": 43.589, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.950080871582031, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.0}
+{"t": 43.64, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.955822944641113, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 0.0}
+{"t": 43.691, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.956445693969727, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.0}
+{"t": 43.741, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.957423210144043, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 0.0}
+{"t": 43.792, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.947328567504883, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 0.0}
+{"t": 43.843, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.947189807891846, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 43.894, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.948009490966797, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.0}
+{"t": 43.945, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.956975936889648, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 0.0}
+{"t": 43.996, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.95463752746582, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.0}
+{"t": 44.047, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.953807830810547, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 44.097, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.944226264953613, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.0}
+{"t": 44.148, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.954970359802246, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 0.0}
+{"t": 44.199, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.956274509429932, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.0}
+{"t": 44.249, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.93792724609375, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.0}
+{"t": 44.3, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.938259124755859, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.0}
+{"t": 44.351, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.926000118255615, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 0.0}
+{"t": 44.402, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.939234256744385, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.0, "vx_cmd": 0.0}
+{"t": 44.453, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.925745487213135, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.0}
+{"t": 44.504, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.92671537399292, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.0}
+{"t": 44.555, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.92736291885376, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 0.0}
+{"t": 44.606, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9287214279174805, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 0.0}
+{"t": 44.657, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9278564453125, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.0}
+{"t": 44.708, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.929224967956543, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 0.0}
+{"t": 44.758, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.929107666015625, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.0}
+{"t": 44.809, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.929529190063477, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 44.86, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.930654525756836, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 0.0}
+{"t": 44.911, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.921554088592529, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.01, "vx_cmd": 0.0}
+{"t": 44.962, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.933728218078613, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 0.0}
+{"t": 45.013, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.935718536376953, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.01, "vx_cmd": 0.0}
+{"t": 45.063, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.939177513122559, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.0}
+{"t": 45.114, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.919289588928223, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.0}
+{"t": 45.165, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.919440746307373, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 0.0}
+{"t": 45.216, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.929502010345459, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 0.0}
+{"t": 45.266, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.919703960418701, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.0}
+{"t": 45.317, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.922182083129883, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.0}
+{"t": 45.368, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9234161376953125, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 0.0}
+{"t": 45.419, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.924683570861816, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.0}
+{"t": 45.47, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9267473220825195, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.0}
+{"t": 45.521, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9287824630737305, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.0}
+{"t": 45.572, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.929823875427246, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 0.0}
+{"t": 45.623, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.93012809753418, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 0.0}
+{"t": 45.674, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.935176849365234, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 0.0}
+{"t": 45.725, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9369797706604, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 0.0}
+{"t": 45.776, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.943836212158203, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 0.0}
+{"t": 45.827, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9452056884765625, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.0}
+{"t": 45.878, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.933123588562012, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 45.928, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.934930801391602, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.0}
+{"t": 45.979, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.925176620483398, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 46.03, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9266157150268555, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.0}
+{"t": 46.08, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.928942680358887, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.015, "vx_cmd": 0.0}
+{"t": 46.131, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.929959774017334, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.0}
+{"t": 46.182, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9322404861450195, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 0.0}
+{"t": 46.233, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.932455539703369, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 0.0}
+{"t": 46.283, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.931205749511719, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 0.0}
+{"t": 46.334, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9249773025512695, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 0.0}
+{"t": 46.385, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.928541660308838, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.0}
+{"t": 46.436, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.933080673217773, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.0}
+{"t": 46.487, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.933080673217773, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 0.0}
+{"t": 46.538, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.927438735961914, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.0}
+{"t": 46.589, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.922070026397705, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.0}
+{"t": 46.64, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9227190017700195, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.0}
+{"t": 46.691, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.922698974609375, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 0.0}
+{"t": 46.742, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.922900676727295, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.04, "vx_cmd": 0.0}
+{"t": 46.793, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9230875968933105, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 0.0}
+{"t": 46.844, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.923319339752197, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 0.0}
+{"t": 46.895, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.922995567321777, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.0}
+{"t": 46.945, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.923127174377441, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 0.0}
+{"t": 46.996, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.923340320587158, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.0}
+{"t": 47.047, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.923604965209961, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 0.0}
+{"t": 47.098, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9241814613342285, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.0}
+{"t": 47.149, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9257049560546875, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.015, "vx_cmd": 0.0}
+{"t": 47.2, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.926338195800781, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.035, "vx_cmd": 0.0}
+{"t": 47.25, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.926783561706543, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.0}
+{"t": 47.301, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.92852783203125, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.032, "vx_cmd": 0.0}
+{"t": 47.352, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.929543495178223, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.0}
+{"t": 47.403, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.92918586730957, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.0}
+{"t": 47.454, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.930105686187744, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.015, "vx_cmd": 0.0}
+{"t": 47.505, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.92340612411499, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.004, "vx_cmd": 0.0}
+{"t": 47.556, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.930097579956055, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 0.0}
+{"t": 47.607, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.927134037017822, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.005, "vx_cmd": 0.0}
+{"t": 47.658, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.92626428604126, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.0}
+{"t": 47.709, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9223198890686035, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 0.0}
+{"t": 47.759, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.923219680786133, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.0}
+{"t": 47.81, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.925043106079102, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 0.0}
+{"t": 47.861, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.919186592102051, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.023, "vx_cmd": 0.0}
+{"t": 47.912, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.920935153961182, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.01, "vx_cmd": 0.0}
+{"t": 47.963, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.921769618988037, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.0}
+{"t": 48.013, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.922271251678467, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.0}
+{"t": 48.064, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.923865795135498, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.0}
+{"t": 48.115, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.916823387145996, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 0.0}
+{"t": 48.165, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9122700691223145, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.0}
+{"t": 48.216, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.912230014801025, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.015, "vx_cmd": 0.0}
+{"t": 48.267, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.912358283996582, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.0}
+{"t": 48.318, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.912172794342041, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.016, "vx_cmd": 0.0}
+{"t": 48.368, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.912172794342041, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.035, "vx_cmd": 0.0}
+{"t": 48.419, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.913475036621094, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.0}
+{"t": 48.47, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.913776874542236, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.032, "vx_cmd": 0.0}
+{"t": 48.521, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.912937641143799, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.0}
+{"t": 48.572, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.913150310516357, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.0}
+{"t": 48.623, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.912773609161377, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.0}
+{"t": 48.674, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.912267208099365, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 48.725, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.911980628967285, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.0}
+{"t": 48.776, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9120097160339355, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.0}
+{"t": 48.827, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.91179895401001, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.0}
+{"t": 48.877, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.911284446716309, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 0.0}
+{"t": 48.928, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.911009788513184, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.025, "vx_cmd": 0.0}
+{"t": 48.979, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.910343647003174, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.0}
+{"t": 49.03, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.909914016723633, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.032, "vx_cmd": 0.0}
+{"t": 49.081, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.908814907073975, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.008, "vx_cmd": 0.0}
+{"t": 49.132, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.908418655395508, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 0.0}
+{"t": 49.183, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.907018661499023, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.0}
+{"t": 49.233, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.906113624572754, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 0.0}
+{"t": 49.284, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.904207706451416, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.015, "vx_cmd": 0.0}
+{"t": 49.335, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.903021812438965, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.0}
+{"t": 49.386, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.901144027709961, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.0}
+{"t": 49.438, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.901823997497559, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.04, "vx_cmd": 0.0}
+{"t": 49.488, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.901209831237793, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.0}
+{"t": 49.539, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.899427890777588, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.038, "vx_cmd": 0.0}
+{"t": 49.59, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.898040771484375, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.0}
+{"t": 49.641, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.90316104888916, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 0.0}
+{"t": 49.691, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9087653160095215, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.0}
+{"t": 49.742, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9055304527282715, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 0.0}
+{"t": 49.793, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.90708589553833, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.0}
+{"t": 49.844, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9097394943237305, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.003, "vx_cmd": 0.0}
+{"t": 49.895, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.909392356872559, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.0}
+{"t": 49.946, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.907950401306152, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 0.0}
+{"t": 49.996, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9079484939575195, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.0}
+{"t": 50.047, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.905900955200195, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 0.0}
+{"t": 50.098, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9120049476623535, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.0}
+{"t": 50.149, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9055986404418945, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.0}
+{"t": 50.199, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.913824558258057, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.0}
+{"t": 50.25, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9131035804748535, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.0}
+{"t": 50.301, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.913578033447266, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.0}
+{"t": 50.352, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.913264274597168, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.013, "vx_cmd": 0.0}
+{"t": 50.403, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.915684700012207, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.0, "vx_cmd": 0.0}
+{"t": 50.454, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.915684700012207, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.0}
+{"t": 50.505, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.916313171386719, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.033, "vx_cmd": 0.0}
+{"t": 50.556, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.921364784240723, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.018, "vx_cmd": 0.0}
+{"t": 50.607, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.92230224609375, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.006, "vx_cmd": 0.0}
+{"t": 50.657, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.92208194732666, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.02, "vx_cmd": 0.0}
+{"t": 50.709, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.922240257263184, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.007, "vx_cmd": 0.0}
+{"t": 50.759, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.922240257263184, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.027, "vx_cmd": 0.0}
+{"t": 50.81, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.921939373016357, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 0.0}
+{"t": 50.861, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9221110343933105, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.024, "vx_cmd": 0.0}
+{"t": 50.912, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9156599044799805, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.01, "vx_cmd": 0.0}
+{"t": 50.963, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.924376010894775, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.0}
+{"t": 51.013, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9241790771484375, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.0}
+{"t": 51.064, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.924448013305664, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.026, "vx_cmd": 0.0}
+{"t": 51.115, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.924127578735352, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.014, "vx_cmd": 0.0}
+{"t": 51.165, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.923445701599121, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.0}
+{"t": 51.216, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.922601699829102, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.015, "vx_cmd": 0.0}
+{"t": 51.267, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.922579765319824, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.028, "vx_cmd": 0.0}
+{"t": 51.318, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.922301292419434, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.017, "vx_cmd": 0.0}
+{"t": 51.368, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.922101020812988, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.001, "vx_cmd": 0.0}
+{"t": 51.419, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9221296310424805, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.022, "vx_cmd": 0.0}
+{"t": 51.47, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.922177314758301, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.03, "vx_cmd": 0.0}
+{"t": 51.521, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.922178268432617, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.019, "vx_cmd": 0.0}
+{"t": 51.572, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.922097206115723, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.002, "vx_cmd": 0.0}
+{"t": 51.623, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.9221577644348145, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.021, "vx_cmd": 0.0}
+{"t": 51.674, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.922327995300293, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.009, "vx_cmd": 0.0}
+{"t": 51.725, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.922327995300293, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.0}
+{"t": 51.776, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.921929359436035, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.011, "vx_cmd": 0.0}
+{"t": 51.827, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.921929359436035, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.029, "vx_cmd": 0.0}
+{"t": 51.878, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.92144775390625, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.012, "vx_cmd": 0.0}
+{"t": 51.929, "state": "HOVER", "reason": "obstacle 5.0 m < 5.0", "nearest": 4.921360969543457, "conf": 1.0, "n_dets": 1, "n_unknown": 0, "age": 0.031, "vx_cmd": 0.0}

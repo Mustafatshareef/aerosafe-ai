@@ -1,0 +1,11 @@
+# Phase 1 - scripted flight parameters (simulation only)
+connection: "udpin://0.0.0.0:14540"   # PX4 SITL offboard MAVLink port
+takeoff_altitude_m: 2.5
+hover_duration_s: 10
+altitude_tolerance_m: 0.5             # hover check: |alt - target| must stay below this
+timeouts_s:
+  connect: 30
+  health: 60
+  takeoff: 30
+  landing: 60
+log_dir: "experiments/results/phase1"

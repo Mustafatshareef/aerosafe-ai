@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# AeroSafe AI
+*.pt
+runs/
+bus.jpg
+
+# AeroSafe AI
+*.pt
+runs/
+bus.jpg
