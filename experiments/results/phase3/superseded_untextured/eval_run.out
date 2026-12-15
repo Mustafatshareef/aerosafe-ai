@@ -1,0 +1,120 @@
+/home/mustafa/aerosafe-ai/control/mavsdk_client.py:15: FutureWarning: The 'mavsdk' package has been renamed to 'mavsdk-grpc'. This is the last release of the gRPC wrapper under the 'mavsdk' name: that name now refers to the native MAVSDK binding, which has a different API.
+  To carry on with this API, install 'mavsdk-grpc' and use 'import mavsdk_grpc as mavsdk'. The code is identical, development continues there (including releases for MAVSDK v4), and it installs under a separate import name so it cannot collide with the native binding.
+  To freeze instead, pin 'mavsdk<4' (no further updates).
+  To migrate, see https://mavsdk.mavlink.io/main/en/python/migration.html
+  from mavsdk import System
+model yolo11n.pt on cuda:0; unsupported plan classes: ['tree', 'building']
+PX4 booted (gz_x500_mono_cam_down, world=as_s02_person) after 14s
+{'world': 'as_s02_person', 'ok': True, 'frames': 10}
+PX4 booted (gz_x500_mono_cam_down, world=as_s03_vehicle) after 13s
+{'world': 'as_s03_vehicle', 'ok': True, 'frames': 10}
+PX4 booted (gz_x500_mono_cam_down, world=as_s04_trees) after 14s
+{'world': 'as_s04_trees', 'ok': True, 'frames': 10}
+PX4 booted (gz_x500_mono_cam_down, world=as_s05_buildings) after 12s
+{'world': 'as_s05_buildings', 'ok': True, 'frames': 10}
+PX4 booted (gz_x500_mono_cam_down, world=as_s06_multi) after 14s
+{'world': 'as_s06_multi', 'ok': False, 'error': 'camera: no frame or camera_info'}
+PX4 booted (gz_x500_mono_cam_down, world=as_s07_multi_region) after 13s
+{'world': 'as_s07_multi_region', 'ok': False, 'error': 'camera: no frame or camera_info'}
+{
+ "runs": [
+  {
+   "world": "as_s02_person",
+   "ok": true,
+   "frames": 10
+  },
+  {
+   "world": "as_s03_vehicle",
+   "ok": true,
+   "frames": 10
+  },
+  {
+   "world": "as_s04_trees",
+   "ok": true,
+   "frames": 10
+  },
+  {
+   "world": "as_s05_buildings",
+   "ok": true,
+   "frames": 10
+  },
+  {
+   "world": "as_s06_multi",
+   "ok": false,
+   "error": "camera: no frame or camera_info"
+  },
+  {
+   "world": "as_s07_multi_region",
+   "ok": false,
+   "error": "camera: no frame or camera_info"
+  }
+ ],
+ "frames": 40,
+ "inference_ms": {
+  "mean": 11.46,
+  "p95": 29.24,
+  "max": 41.1
+ },
+ "per_class_all": {
+  "person": {
+   "gt": 20,
+   "tp": 0,
+   "detected_any": 17,
+   "recall": 0.0,
+   "precision": null
+  },
+  "other:bird": {
+   "gt": 0,
+   "tp": 0,
+   "detected_any": 0,
+   "det": 7,
+   "det_tp": 0,
+   "det_fp": 6,
+   "recall": null,
+   "precision": 0.0
+  },
+  "other:airplane": {
+   "gt": 0,
+   "tp": 0,
+   "detected_any": 0,
+   "det": 18,
+   "det_tp": 0,
+   "det_fp": 2,
+   "recall": null,
+   "precision": 0.0
+  },
+  "car": {
+   "gt": 30,
+   "tp": 0,
+   "detected_any": 1,
+   "recall": 0.0,
+   "precision": null
+  },
+  "other:cell phone": {
+   "gt": 0,
+   "tp": 0,
+   "detected_any": 0,
+   "det": 1,
+   "det_tp": 0,
+   "det_fp": 0,
+   "recall": null,
+   "precision": 0.0
+  },
+  "tree": {
+   "gt": 30,
+   "tp": 0,
+   "detected_any": 0,
+   "recall": 0.0,
+   "precision": null
+  },
+  "building": {
+   "gt": 20,
+   "tp": 0,
+   "detected_any": 0,
+   "recall": 0.0,
+   "precision": null
+  }
+ }
+}
+-> /home/mustafa/aerosafe-ai/experiments/results/phase3/phase3_summary_20261215_163413.json
+exit=1

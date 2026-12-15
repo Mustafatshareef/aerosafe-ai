@@ -1,0 +1,34 @@
+{
+ "scenario": "S04_trees",
+ "world": "as_s04_trees",
+ "survey_point_enu": [
+  12.0,
+  0.0
+ ],
+ "objects": [
+  {
+   "id": "tree_oak_0",
+   "type": "tree_oak",
+   "hazard_class": "tree",
+   "radius_m": 3.0,
+   "x_enu": 12.0,
+   "y_enu": 1.0
+  },
+  {
+   "id": "tree_pine_1",
+   "type": "tree_pine",
+   "hazard_class": "tree",
+   "radius_m": 2.5,
+   "x_enu": 7.0,
+   "y_enu": -4.0
+  },
+  {
+   "id": "tree_pine_2",
+   "type": "tree_pine",
+   "hazard_class": "tree",
+   "radius_m": 2.5,
+   "x_enu": 18.0,
+   "y_enu": 5.0
+  }
+ ]
+}

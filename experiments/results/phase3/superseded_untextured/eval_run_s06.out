@@ -1,0 +1,101 @@
+/home/mustafa/aerosafe-ai/control/mavsdk_client.py:15: FutureWarning: The 'mavsdk' package has been renamed to 'mavsdk-grpc'. This is the last release of the gRPC wrapper under the 'mavsdk' name: that name now refers to the native MAVSDK binding, which has a different API.
+  To carry on with this API, install 'mavsdk-grpc' and use 'import mavsdk_grpc as mavsdk'. The code is identical, development continues there (including releases for MAVSDK v4), and it installs under a separate import name so it cannot collide with the native binding.
+  To freeze instead, pin 'mavsdk<4' (no further updates).
+  To migrate, see https://mavsdk.mavlink.io/main/en/python/migration.html
+  from mavsdk import System
+model yolo11n.pt on cuda:0; unsupported plan classes: ['tree', 'building']
+PX4 booted (gz_x500_mono_cam_down, world=as_s06_multi) after 14s
+{'world': 'as_s06_multi', 'ok': True, 'frames': 10}
+{
+ "runs": [
+  {
+   "world": "as_s06_multi",
+   "ok": true,
+   "frames": 10
+  }
+ ],
+ "frames": 10,
+ "inference_ms": {
+  "mean": 12.95,
+  "p95": 29.55,
+  "max": 45.17
+ },
+ "per_class_all": {
+  "person": {
+   "gt": 30,
+   "tp": 0,
+   "detected_any": 13,
+   "det": 1,
+   "det_tp": 0,
+   "det_fp": 1,
+   "recall": 0.0,
+   "precision": 0.0
+  },
+  "car": {
+   "gt": 20,
+   "tp": 0,
+   "detected_any": 4,
+   "recall": 0.0,
+   "precision": null
+  },
+  "tree": {
+   "gt": 10,
+   "tp": 0,
+   "detected_any": 0,
+   "recall": 0.0,
+   "precision": null
+  },
+  "other:bird": {
+   "gt": 0,
+   "tp": 0,
+   "detected_any": 0,
+   "det": 16,
+   "det_tp": 0,
+   "det_fp": 8,
+   "recall": null,
+   "precision": 0.0
+  },
+  "other:airplane": {
+   "gt": 0,
+   "tp": 0,
+   "detected_any": 0,
+   "det": 7,
+   "det_tp": 0,
+   "det_fp": 2,
+   "recall": null,
+   "precision": 0.0
+  },
+  "other:umbrella": {
+   "gt": 0,
+   "tp": 0,
+   "detected_any": 0,
+   "det": 1,
+   "det_tp": 0,
+   "det_fp": 0,
+   "recall": null,
+   "precision": 0.0
+  },
+  "other:kite": {
+   "gt": 0,
+   "tp": 0,
+   "detected_any": 0,
+   "det": 1,
+   "det_tp": 0,
+   "det_fp": 0,
+   "recall": null,
+   "precision": 0.0
+  },
+  "other:boat": {
+   "gt": 0,
+   "tp": 0,
+   "detected_any": 0,
+   "det": 2,
+   "det_tp": 0,
+   "det_fp": 0,
+   "recall": null,
+   "precision": 0.0
+  }
+ }
+}
+-> /home/mustafa/aerosafe-ai/experiments/results/phase3/phase3_summary_20261215_164111.json
+exit=0

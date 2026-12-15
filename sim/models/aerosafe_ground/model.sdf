@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<!-- Textured grass, visual only: 100 x 100 m plane 1 cm above the collision ground plane.
+     Texture: 2048 px over 100 m = ~5 cm per texel. Simulation only. -->
+<sdf version="1.9">
+  <model name="aerosafe_ground">
+    <static>true</static>
+    <link name="link">
+      <visual name="grass">
+        <pose>12 0 0.002 0 0 0</pose>
+        <geometry><plane><normal>0 0 1</normal><size>100 100</size></plane></geometry>
+        <material>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.05 0.05 0.05 1</specular>
+          <pbr><metal>
+            <albedo_map>model://aerosafe_ground/materials/textures/grass.jpg</albedo_map>
+            <roughness>0.95</roughness><metalness>0.0</metalness>
+          </metal></pbr>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

@@ -1,0 +1,346 @@
+{
+ "scenario": "S08_no_valid",
+ "world": "as_s08_no_valid",
+ "survey_point_enu": [
+  12.0,
+  0.0
+ ],
+ "objects": [
+  {
+   "id": "person_standing_0",
+   "type": "person_standing",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 2.0,
+   "y_enu": -8.0
+  },
+  {
+   "id": "person_walking_1",
+   "type": "person_walking",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 5.0,
+   "y_enu": -8.0
+  },
+  {
+   "id": "person_visitor_2",
+   "type": "person_visitor",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 8.0,
+   "y_enu": -8.0
+  },
+  {
+   "id": "person_female_3",
+   "type": "person_female",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 11.0,
+   "y_enu": -8.0
+  },
+  {
+   "id": "person_standing_4",
+   "type": "person_standing",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 14.0,
+   "y_enu": -8.0
+  },
+  {
+   "id": "person_walking_5",
+   "type": "person_walking",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 17.0,
+   "y_enu": -8.0
+  },
+  {
+   "id": "person_visitor_6",
+   "type": "person_visitor",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 20.0,
+   "y_enu": -8.0
+  },
+  {
+   "id": "person_female_7",
+   "type": "person_female",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 2.0,
+   "y_enu": -5.0
+  },
+  {
+   "id": "person_standing_8",
+   "type": "person_standing",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 5.0,
+   "y_enu": -5.0
+  },
+  {
+   "id": "person_walking_9",
+   "type": "person_walking",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 8.0,
+   "y_enu": -5.0
+  },
+  {
+   "id": "person_visitor_10",
+   "type": "person_visitor",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 11.0,
+   "y_enu": -5.0
+  },
+  {
+   "id": "person_female_11",
+   "type": "person_female",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 14.0,
+   "y_enu": -5.0
+  },
+  {
+   "id": "person_standing_12",
+   "type": "person_standing",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 17.0,
+   "y_enu": -5.0
+  },
+  {
+   "id": "person_walking_13",
+   "type": "person_walking",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 20.0,
+   "y_enu": -5.0
+  },
+  {
+   "id": "person_visitor_14",
+   "type": "person_visitor",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 2.0,
+   "y_enu": -2.0
+  },
+  {
+   "id": "person_female_15",
+   "type": "person_female",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 5.0,
+   "y_enu": -2.0
+  },
+  {
+   "id": "person_standing_16",
+   "type": "person_standing",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 8.0,
+   "y_enu": -2.0
+  },
+  {
+   "id": "person_walking_17",
+   "type": "person_walking",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 11.0,
+   "y_enu": -2.0
+  },
+  {
+   "id": "person_visitor_18",
+   "type": "person_visitor",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 14.0,
+   "y_enu": -2.0
+  },
+  {
+   "id": "person_female_19",
+   "type": "person_female",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 17.0,
+   "y_enu": -2.0
+  },
+  {
+   "id": "person_standing_20",
+   "type": "person_standing",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 20.0,
+   "y_enu": -2.0
+  },
+  {
+   "id": "person_walking_21",
+   "type": "person_walking",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 2.0,
+   "y_enu": 1.0
+  },
+  {
+   "id": "person_visitor_22",
+   "type": "person_visitor",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 5.0,
+   "y_enu": 1.0
+  },
+  {
+   "id": "person_female_23",
+   "type": "person_female",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 8.0,
+   "y_enu": 1.0
+  },
+  {
+   "id": "person_standing_24",
+   "type": "person_standing",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 11.0,
+   "y_enu": 1.0
+  },
+  {
+   "id": "person_walking_25",
+   "type": "person_walking",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 14.0,
+   "y_enu": 1.0
+  },
+  {
+   "id": "person_visitor_26",
+   "type": "person_visitor",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 17.0,
+   "y_enu": 1.0
+  },
+  {
+   "id": "person_female_27",
+   "type": "person_female",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 20.0,
+   "y_enu": 1.0
+  },
+  {
+   "id": "person_standing_28",
+   "type": "person_standing",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 2.0,
+   "y_enu": 4.0
+  },
+  {
+   "id": "person_walking_29",
+   "type": "person_walking",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 5.0,
+   "y_enu": 4.0
+  },
+  {
+   "id": "person_visitor_30",
+   "type": "person_visitor",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 8.0,
+   "y_enu": 4.0
+  },
+  {
+   "id": "person_female_31",
+   "type": "person_female",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 11.0,
+   "y_enu": 4.0
+  },
+  {
+   "id": "person_standing_32",
+   "type": "person_standing",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 14.0,
+   "y_enu": 4.0
+  },
+  {
+   "id": "person_walking_33",
+   "type": "person_walking",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 17.0,
+   "y_enu": 4.0
+  },
+  {
+   "id": "person_visitor_34",
+   "type": "person_visitor",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 20.0,
+   "y_enu": 4.0
+  },
+  {
+   "id": "person_female_35",
+   "type": "person_female",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 2.0,
+   "y_enu": 7.0
+  },
+  {
+   "id": "person_standing_36",
+   "type": "person_standing",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 5.0,
+   "y_enu": 7.0
+  },
+  {
+   "id": "person_walking_37",
+   "type": "person_walking",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 8.0,
+   "y_enu": 7.0
+  },
+  {
+   "id": "person_visitor_38",
+   "type": "person_visitor",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 11.0,
+   "y_enu": 7.0
+  },
+  {
+   "id": "person_female_39",
+   "type": "person_female",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 14.0,
+   "y_enu": 7.0
+  },
+  {
+   "id": "person_standing_40",
+   "type": "person_standing",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 17.0,
+   "y_enu": 7.0
+  },
+  {
+   "id": "person_walking_41",
+   "type": "person_walking",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 20.0,
+   "y_enu": 7.0
+  }
+ ]
+}

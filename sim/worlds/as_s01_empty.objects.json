@@ -1,0 +1,9 @@
+{
+ "scenario": "S01_empty",
+ "world": "as_s01_empty",
+ "survey_point_enu": [
+  12.0,
+  0.0
+ ],
+ "objects": []
+}

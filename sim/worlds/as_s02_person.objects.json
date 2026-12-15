@@ -1,0 +1,26 @@
+{
+ "scenario": "S02_person",
+ "world": "as_s02_person",
+ "survey_point_enu": [
+  12.0,
+  0.0
+ ],
+ "objects": [
+  {
+   "id": "person_standing_0",
+   "type": "person_standing",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 12.5,
+   "y_enu": 0.5
+  },
+  {
+   "id": "person_walking_1",
+   "type": "person_walking",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 16.0,
+   "y_enu": -2.0
+  }
+ ]
+}

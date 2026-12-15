@@ -1,0 +1,24 @@
+# AeroSafe AI - YOLO hazard detection (Phase 3). Simulation only.
+model_path: yolo11n.pt        # pretrained COCO (80 classes), Ultralytics YOLO11n
+device: auto                  # auto -> cuda:0 if available, else cpu
+imgsz: 1280                   # inference size (camera is 1280x960); small objects from 10-20 m need it
+conf_threshold: 0.25          # detections below this are dropped
+iou_threshold: 0.5            # NMS
+
+# Plan hazard classes -> COCO class names. Verified against model.names on 2026-12-15:
+# person, bicycle, motorcycle, car, bus, truck exist in COCO; tree and building do NOT.
+hazard_classes:
+  person: [person]
+  bicycle: [bicycle]
+  motorcycle: [motorcycle]
+  car: [car]
+  bus: [bus]
+  truck: [truck]
+  tree: []        # no COCO class -> not detectable with this model (documented gap)
+  building: []    # no COCO class -> not detectable with this model (documented gap)
+
+# Any other COCO detection is kept as a generic obstacle ("other:<coco name>").
+# Conservative choice: an unknown object in the landing area is treated as a hazard,
+# never ignored. It is NOT a tree/building detector.
+keep_other_classes: true
+other_conf_threshold: 0.25

@@ -1,0 +1,95 @@
+# AeroSafe AI - experiment scenarios (master plan §8.1). Simulation only.
+# World scenarios are turned into sim/worlds/<world>.sdf by scripts/make_world.py.
+# Object positions are metres RELATIVE TO THE SURVEY POINT (Gazebo world ENU, x = east,
+# y = north). The survey point is world (12, 0): the vehicle spawns at (0, 0) facing +x,
+# takes off clear of all objects and flies to the survey point before the emergency.
+# Object types are defined in scripts/make_world.py (CATALOG).
+survey_point_enu: [12.0, 0.0]
+# Runtime-failure scenarios (S09-S14) reuse a world and inject a failure (see 'inject').
+
+scenarios:
+  S01_empty:
+    description: Empty landing area (grass only)
+    world: as_s01_empty
+    objects: []
+
+  S02_person:
+    description: Landing area containing people (one directly below the vehicle)
+    world: as_s02_person
+    objects:
+      - {type: person_standing, x: 0.5, y: 0.5, yaw: 1.0}
+      - {type: person_walking, x: 4, y: -2, yaw: 0.3}
+
+  S03_vehicle:
+    description: Landing area containing vehicles
+    world: as_s03_vehicle
+    objects:
+      - {type: car_suv, x: 1, y: 0, yaw: 0.2}
+      - {type: car_prius, x: -4, y: 4, yaw: 1.57}
+      - {type: car_pickup, x: 6, y: -4, yaw: 0}
+
+  S04_trees:
+    description: Landing area containing trees
+    world: as_s04_trees
+    objects:
+      - {type: tree_oak, x: 0, y: 1, yaw: 0}
+      - {type: tree_pine, x: -5, y: -4, yaw: 0}
+      - {type: tree_pine, x: 6, y: 5, yaw: 0}
+
+  S05_buildings:
+    description: Landing area containing buildings
+    world: as_s05_buildings
+    objects:
+      - {type: building, x: 1, y: 0, yaw: 0}
+      - {type: building, x: -8, y: 6, yaw: 0.4}
+
+  S06_multi_hazard:
+    description: Multiple hazards in one image (people, vehicles, tree)
+    world: as_s06_multi
+    objects:
+      - {type: person_standing, x: 0, y: 0.5, yaw: 0}
+      - {type: person_walking, x: 3, y: 3, yaw: 1}
+      - {type: person_visitor, x: -3, y: -2, yaw: 2}
+      - {type: car_suv, x: 5, y: -3, yaw: 0.5}
+      - {type: car_hatchback, x: -6, y: 4, yaw: 0}
+      - {type: tree_oak, x: 7, y: 6, yaw: 0}
+
+  S07_multi_region:
+    description: Multiple possible landing regions (hazards along a line, free areas on both sides)
+    world: as_s07_multi_region
+    objects:
+      - {type: person_standing, x: 0, y: 0, yaw: 0}
+      - {type: person_walking, x: 0, y: 3, yaw: 0}
+      - {type: person_visitor, x: 0, y: -3, yaw: 0}
+      - {type: car_prius, x: 1, y: 6, yaw: 1.57}
+
+  S08_no_valid:
+    description: No valid landing region (crowd and cars spread over the whole view)
+    world: as_s08_no_valid
+    grid_crowd: {x_min: -10, x_max: 10, y_min: -8, y_max: 8, step: 3.0}
+
+  # ---- runtime failure scenarios (Phase 5/6) ------------------------------------
+  S09_camera_failure:
+    description: Camera stream stops after the emergency (image topic unsubscribed)
+    world: as_s06_multi
+    inject: camera_failure
+  S10_yolo_failure:
+    description: YOLO inference raises an error
+    world: as_s06_multi
+    inject: yolo_failure
+  S11_planner_failure:
+    description: Planner exceeds its time budget
+    world: as_s06_multi
+    inject: planner_timeout
+  S12_comm_interruption:
+    description: Telemetry from PX4 stops during navigation
+    world: as_s01_empty
+    inject: telemetry_loss
+  S13_emergency_in_flight:
+    description: Simulated critical battery during normal flight, full pipeline
+    world: as_s06_multi
+    inject: none
+  S14_target_invalid:
+    description: A person appears at the selected target before descent
+    world: as_s07_multi_region
+    inject: target_becomes_invalid

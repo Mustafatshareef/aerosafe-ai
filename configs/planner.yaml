@@ -1,0 +1,38 @@
+# AeroSafe AI - safe landing point selection (Phase 4). Simulation only.
+# All distances are GROUND metres, computed with altitude + camera intrinsics
+# (planning/ground_projection.py). Pixel distances are never used as metres.
+
+grid_step_m: 1.0               # candidate spacing on the ground
+landing_footprint_radius_m: 0.6  # x500: ~0.5 m arm radius + props
+position_uncertainty_m: 0.5    # navigation + projection error at the image centre
+uncertainty_per_m: 0.04        # extra uncertainty per metre from the image centre (tilt, lens)
+image_border_px: 20            # region must stay this far inside the image (observability)
+min_altitude_m: 3.0            # below this the ground mapping is not trusted
+max_altitude_m: 60.0
+max_tilt_deg: 8.0              # roll/pitch above this -> nadir assumption broken -> reject frame
+
+# Extra safety margin (m) between the landing region and each hazard class.
+hazard_margin_m:
+  person: 3.0
+  bicycle: 2.0
+  motorcycle: 2.0
+  car: 2.0
+  truck: 2.5
+  bus: 2.5
+  tree: 3.0
+  building: 3.0
+  default: 1.5                 # any other ("other:<coco>") detection
+
+# Landing Score = w_clear*clearance + w_vis*visibility + w_valid*validity
+#                 - w_unc*uncertainty - w_bound*boundary - w_dist*distance
+weights:
+  clearance: 1.0     # min(clearance_m, clearance_cap_m) / clearance_cap_m
+  visibility: 0.3    # region well inside the image (1 = far from the border)
+  validity: 0.2      # 1 for every valid candidate (kept for the plan's formula)
+  uncertainty: 0.3   # uncertainty_m / max_uncertainty_m
+  boundary: 0.2      # 1 at the border, 0 at >= 2 region radii from it
+  distance: 0.2      # distance from the vehicle / half image width on the ground
+clearance_cap_m: 8.0
+max_uncertainty_m: 2.0
+min_score: 0.2        # best candidate below this -> "no suitable site"
+time_budget_s: 1.0    # planner must finish within this, else PLANNING_FAILURE

@@ -96,3 +96,86 @@ All 7 steps (connect, health_check, arm, takeoff, hover, landing, disarm) passed
 - `scripts/run_phase1_test.sh` (Mustafa's file, not changed) uses unanchored `pkill -f "gz sim"` / `"sleep infinity"`. These can also kill a shell whose command text contains those words. `scripts/sim_stop.sh` uses anchored patterns.
 
 **Next phase:** Phase 3, YOLO hazard detection on these frames.
+
+---
+
+## Phase 3 — YOLO hazard detection
+**Status:** IN PROGRESS. The pipeline works, but the completion criterion is **not met**: the pretrained model does not detect the plan's hazard classes reliably from the downward view, and it cannot detect tree or building at all.
+
+**Implemented:**
+- `perception/detection/hazard_detector.py`: `HazardDetector` (Ultralytics YOLO11n, CUDA). It maps COCO classes to plan classes, applies a configurable confidence threshold, and returns the plan's structured output (`timestamp` = image sim time, `image_width/height`, `detections[{class_name, confidence, bbox}]`, `inference_ms`, `ok`). An inference error returns `ok: false` + `error`, never an empty "safe" result. Any other COCO class is kept as `other:<name>` (treated as an obstacle). `draw_detections()` handles visualisation.
+- `configs/perception.yaml`: model, device, imgsz 1280, conf 0.25, class mapping.
+- **Class check (verified on `model.names`):** person, bicycle, motorcycle, car, bus, truck are in COCO. **tree and building are not.**
+- `perception/detection/evaluation.py`: ground-truth matching (projected object position inside the box enlarged by max(25 %, 0.5 m)), per-class recall and precision.
+- `perception/camera/gz_pose.py`: Gazebo truth pose, used **for evaluation only**.
+- `experiments/scenarios/scenarios.yaml` + `scripts/make_world.py`: 14 scenarios. World scenarios S01-S08 are generated as `sim/worlds/as_*.sdf` with a ground-truth `*.objects.json`. Hazards are placed around a survey point at world (12, 0) so the take-off area stays clear. Car models were downloaded from Gazebo Fuel (Hatchback blue, SUV, Pickup, Prius Hybrid; < 6 MB into `~/.gz/fuel`).
+- `sim/models/aerosafe_ground`: textured grass (procedural noise texture, 1.1 MB). **Why:** the plain ground had std = 0.00 grey levels, so an empty field could not be told apart from a blank or frozen frame. The first S13 run failed on exactly this (see Phase 5).
+- `scripts/phase3_detection_eval.py`: flies over each world at 12 m and 18 m (offboard), 5 frames per altitude, detection + GT matching, annotated images, raw frames, JSONL, summary.
+
+**Tests executed:**
+- `scripts/phase3_detection_eval.py` on 6 worlds (S02-S07), real PX4 SITL + Gazebo, 16:47-16:55: **60 frames, 6/6 flights OK**.
+- `pytest tests/test_perception.py` → 4 passed (real Phase 2 frame + model; injected inference error; matching logic).
+
+**Test results** (`experiments/results/phase3/phase3_summary_20261215_164716.json`; textured worlds; GT projected with the Gazebo truth pose):
+
+| GT class | GT instances (frames × objects) | detected as correct class | recall | detected as some other class |
+|---|---|---|---|---|
+| person | 80 | 3 | **0.037** | 20 more (mostly `bird`) |
+| car | 60 | 0 | **0.0** | 38 (`cell phone`) |
+| tree | 40 | 0 | **0.0** | 0 |
+| building | 20 | 0 | **0.0** | 0 |
+
+- Person precision 0.75 (3 of 4 `person` boxes on a real person). `other:*` boxes: 62, of which 4 were on no object.
+- Altitude: person seen as any object 16/40 at 12 m vs 7/40 at 18 m.
+- Inference (RTX 4050, imgsz 1280): mean 12.06 ms, p95 32.96 ms, max 41.1 ms (≈ 83 FPS model only).
+- **mAP is not computed:** we have object positions, not annotated boxes.
+
+**Interpretation (measured, not assumed):** COCO YOLO11n was trained on mostly side/oblique photos. From a nadir camera at 12-18 m, people are 15-30 px "blobs" that it calls bird or airplane, and cars become `cell phone`. Treating every class as an obstacle saves part of this (cars found as an obstacle 63 %), but trees, buildings and most people are missed. **A missed hazard is invisible to the planner.**
+
+**Evidence:** `experiments/results/phase3/` (`phase3_summary_20261215_164716.json`, `phase3_detections_20261215_164716.jsonl`, `images/` with boxes + GT crosses, `raw/` frames). The earlier run on untextured worlds with EKF-based GT is kept in `superseded_untextured/` and is **not** used for the numbers above.
+
+**Known issues / blocker:** detecting the plan classes from a downward view needs fine-tuning. This was not done in this session (time). Exact next step:
+1. Generate random scenario worlds with `make_world.py`.
+2. Fly a capture grid at 8-20 m.
+3. Auto-label boxes by projecting each object's 3D box with the Gazebo truth pose. This needs measured object sizes per Fuel model.
+4. Train `yolo11n` on person/car/tree/building (≤ 30 min, small epochs).
+5. Evaluate on held-out worlds with `yolo val` (gives real mAP).
+
+**Next phase:** Phase 4 (does not depend on detector quality for its own logic).
+
+---
+
+## Phase 4 — Safe landing point selection
+**Status:** COMPLETED for the plan's criterion: it selects a valid region in controlled test images, rejects unsafe candidates, and reports when no site exists. **Real-world safety is limited by Phase 3 recall** (see results).
+
+**Implemented:**
+- `planning/ground_projection.py`: pixel ↔ ground (NED) using camera_info intrinsics + altitude + heading. Assumptions are documented in `planning/README.md`: flat ground, nadir camera, tilt gate 8°, no distortion. Pixel distances are never used as metres.
+- `planning/candidate_generator.py`: 1 m ground grid over the camera footprint.
+- `planning/hazard_evaluator.py`: detection boxes → ground rectangles; per-class margins (person 3 m, car 2 m, …, other 1.5 m); landing region = 0.6 m footprint + uncertainty (0.5 m + 0.04 m/m off-centre); rejects `not_observable`, `overlaps_*`, `too_close_*`.
+- `planning/landing_scorer.py`: configurable score (clearance, visibility, validity, uncertainty, boundary, distance; weights in `configs/planner.yaml`).
+- `planning/landing_selector.py`: `plan()` with preconditions (perception ok, image quality ok, intrinsics, altitude range, tilt, time budget). On failure it returns a reason and no target. Strategies `scored` / `nearest_valid` / `random_any`. `draw_plan()` shows hazards, margins, rejected (red), valid (green) and selected (blue) candidates, and the score.
+- `scripts/run_planner.py` (one image), `scripts/phase4_planner_eval.py` (real frames vs GT).
+
+**Tests executed:**
+- `pytest tests/test_planning.py` → **19 passed**. Controlled cases: empty scene; hazard below the vehicle; every valid candidate respects every margin; unknown object treated as a hazard; full coverage → `no_valid_landing_site`; perception failure, bad image, low/NaN altitude, tilt → failure; planner timeout; observability; NED target with yaw; all strategies.
+- `pytest tests/test_integration.py` → 2 passed (real Gazebo frame → detector → planner).
+- `scripts/phase4_planner_eval.py` on the 12 real Phase 3 frames (geometry from the Gazebo truth pose).
+
+**Test results** (`experiments/results/phase4/phase4_summary_20261215_165603.json`):
+- Controlled cases on real frames: full-coverage hazard → `no_valid_landing_site` (PASS); perception failure → `perception_failed` (PASS).
+- Planning time: mean 3.4 ms (scored).
+- **Ground-truth safety of the selected target** (landing region does not touch any real object):
+
+| strategy | frames | truly safe | rate |
+|---|---|---|---|
+| scored (proposed) | 12 | 6 | 0.50 |
+| nearest_valid | 12 | 1 | 0.08 |
+| random_any (baseline, ignores hazards) | 12 | 12 | 1.00 |
+
+  All 6 unsafe `scored` picks were on objects the detector **missed** (oak tree ×2, building ×2, hatchback ×1, person ×1 at 18 m). **This comparison is not evidence that random is better.** In these scenarios all objects are clustered around the image centre, and `scored` prefers the centre (distance term), so with a weak detector it lands next to undetected objects. 12 frames is also a very small sample. A fair comparison needs layouts where free space is not mostly at the image edges, and a detector that sees the hazards.
+
+**Evidence:** `experiments/results/phase4/` (summary JSON, 12 plan visualisations, `controlled_full_coverage.jpg`).
+
+**Known issues:** flat-ground and nadir assumptions; projected box areas of tall objects are conservative; safety bounded by detector recall (Phase 3).
+
+**Next phase:** Phase 5.

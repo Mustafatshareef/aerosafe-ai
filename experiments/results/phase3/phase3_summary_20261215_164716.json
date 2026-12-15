@@ -1,0 +1,382 @@
+{
+  "phase": 3,
+  "model": "yolo11n.pt",
+  "device": "cuda:0",
+  "imgsz": 1280,
+  "conf_threshold": 0.25,
+  "unsupported_classes": [
+    "tree",
+    "building"
+  ],
+  "matching": "point-in-box: GT ground point (projected with the Gazebo truth pose) inside the box enlarged by max(25%, 0.5 m); mAP not computed (no annotated boxes)",
+  "runs": [
+    {
+      "world": "as_s02_person",
+      "ok": true,
+      "frames": 10
+    },
+    {
+      "world": "as_s03_vehicle",
+      "ok": true,
+      "frames": 10
+    },
+    {
+      "world": "as_s04_trees",
+      "ok": true,
+      "frames": 10
+    },
+    {
+      "world": "as_s05_buildings",
+      "ok": true,
+      "frames": 10
+    },
+    {
+      "world": "as_s06_multi",
+      "ok": true,
+      "frames": 10
+    },
+    {
+      "world": "as_s07_multi_region",
+      "ok": true,
+      "frames": 10
+    }
+  ],
+  "frames": 60,
+  "inference_ms": {
+    "mean": 12.06,
+    "p95": 32.96,
+    "max": 41.09
+  },
+  "fps_model_only": 83.0,
+  "per_class_all": {
+    "person": {
+      "gt": 80,
+      "tp": 3,
+      "detected_any": 23,
+      "det": 4,
+      "det_tp": 3,
+      "det_fp": 1,
+      "recall": 0.037,
+      "precision": 0.75
+    },
+    "other:bird": {
+      "gt": 0,
+      "tp": 0,
+      "detected_any": 0,
+      "det": 22,
+      "det_tp": 0,
+      "det_fp": 4,
+      "recall": null,
+      "precision": 0.0
+    },
+    "other:kite": {
+      "gt": 0,
+      "tp": 0,
+      "detected_any": 0,
+      "det": 2,
+      "det_tp": 0,
+      "det_fp": 0,
+      "recall": null,
+      "precision": 0.0
+    },
+    "car": {
+      "gt": 60,
+      "tp": 0,
+      "detected_any": 38,
+      "recall": 0.0,
+      "precision": null
+    },
+    "other:cell phone": {
+      "gt": 0,
+      "tp": 0,
+      "detected_any": 0,
+      "det": 38,
+      "det_tp": 0,
+      "det_fp": 0,
+      "recall": null,
+      "precision": 0.0
+    },
+    "tree": {
+      "gt": 40,
+      "tp": 0,
+      "detected_any": 0,
+      "recall": 0.0,
+      "precision": null
+    },
+    "building": {
+      "gt": 20,
+      "tp": 0,
+      "detected_any": 0,
+      "recall": 0.0,
+      "precision": null
+    }
+  },
+  "per_world": {
+    "as_s02_person": {
+      "person": {
+        "gt": 20,
+        "tp": 0,
+        "detected_any": 12,
+        "recall": 0.0,
+        "precision": null
+      },
+      "other:bird": {
+        "gt": 0,
+        "tp": 0,
+        "detected_any": 0,
+        "det": 11,
+        "det_tp": 0,
+        "det_fp": 1,
+        "recall": null,
+        "precision": 0.0
+      },
+      "other:kite": {
+        "gt": 0,
+        "tp": 0,
+        "detected_any": 0,
+        "det": 2,
+        "det_tp": 0,
+        "det_fp": 0,
+        "recall": null,
+        "precision": 0.0
+      }
+    },
+    "as_s03_vehicle": {
+      "car": {
+        "gt": 30,
+        "tp": 0,
+        "detected_any": 20,
+        "recall": 0.0,
+        "precision": null
+      },
+      "other:cell phone": {
+        "gt": 0,
+        "tp": 0,
+        "detected_any": 0,
+        "det": 20,
+        "det_tp": 0,
+        "det_fp": 0,
+        "recall": null,
+        "precision": 0.0
+      }
+    },
+    "as_s04_trees": {
+      "tree": {
+        "gt": 30,
+        "tp": 0,
+        "detected_any": 0,
+        "recall": 0.0,
+        "precision": null
+      }
+    },
+    "as_s05_buildings": {
+      "building": {
+        "gt": 20,
+        "tp": 0,
+        "detected_any": 0,
+        "recall": 0.0,
+        "precision": null
+      }
+    },
+    "as_s06_multi": {
+      "person": {
+        "gt": 30,
+        "tp": 3,
+        "detected_any": 10,
+        "det": 4,
+        "det_tp": 3,
+        "det_fp": 1,
+        "recall": 0.1,
+        "precision": 0.75
+      },
+      "car": {
+        "gt": 20,
+        "tp": 0,
+        "detected_any": 9,
+        "recall": 0.0,
+        "precision": null
+      },
+      "tree": {
+        "gt": 10,
+        "tp": 0,
+        "detected_any": 0,
+        "recall": 0.0,
+        "precision": null
+      },
+      "other:cell phone": {
+        "gt": 0,
+        "tp": 0,
+        "detected_any": 0,
+        "det": 9,
+        "det_tp": 0,
+        "det_fp": 0,
+        "recall": null,
+        "precision": 0.0
+      },
+      "other:bird": {
+        "gt": 0,
+        "tp": 0,
+        "detected_any": 0,
+        "det": 10,
+        "det_tp": 0,
+        "det_fp": 3,
+        "recall": null,
+        "precision": 0.0
+      }
+    },
+    "as_s07_multi_region": {
+      "person": {
+        "gt": 30,
+        "tp": 0,
+        "detected_any": 1,
+        "recall": 0.0,
+        "precision": null
+      },
+      "car": {
+        "gt": 10,
+        "tp": 0,
+        "detected_any": 9,
+        "recall": 0.0,
+        "precision": null
+      },
+      "other:cell phone": {
+        "gt": 0,
+        "tp": 0,
+        "detected_any": 0,
+        "det": 9,
+        "det_tp": 0,
+        "det_fp": 0,
+        "recall": null,
+        "precision": 0.0
+      },
+      "other:bird": {
+        "gt": 0,
+        "tp": 0,
+        "detected_any": 0,
+        "det": 1,
+        "det_tp": 0,
+        "det_fp": 0,
+        "recall": null,
+        "precision": 0.0
+      }
+    }
+  },
+  "per_altitude": {
+    "12.0": {
+      "person": {
+        "gt": 40,
+        "tp": 2,
+        "detected_any": 16,
+        "det": 3,
+        "det_tp": 2,
+        "det_fp": 1,
+        "recall": 0.05,
+        "precision": 0.667
+      },
+      "other:bird": {
+        "gt": 0,
+        "tp": 0,
+        "detected_any": 0,
+        "det": 18,
+        "det_tp": 0,
+        "det_fp": 4,
+        "recall": null,
+        "precision": 0.0
+      },
+      "car": {
+        "gt": 30,
+        "tp": 0,
+        "detected_any": 23,
+        "recall": 0.0,
+        "precision": null
+      },
+      "other:cell phone": {
+        "gt": 0,
+        "tp": 0,
+        "detected_any": 0,
+        "det": 23,
+        "det_tp": 0,
+        "det_fp": 0,
+        "recall": null,
+        "precision": 0.0
+      },
+      "tree": {
+        "gt": 20,
+        "tp": 0,
+        "detected_any": 0,
+        "recall": 0.0,
+        "precision": null
+      },
+      "building": {
+        "gt": 10,
+        "tp": 0,
+        "detected_any": 0,
+        "recall": 0.0,
+        "precision": null
+      }
+    },
+    "18.0": {
+      "person": {
+        "gt": 40,
+        "tp": 1,
+        "detected_any": 7,
+        "det": 1,
+        "det_tp": 1,
+        "det_fp": 0,
+        "recall": 0.025,
+        "precision": 1.0
+      },
+      "other:bird": {
+        "gt": 0,
+        "tp": 0,
+        "detected_any": 0,
+        "det": 4,
+        "det_tp": 0,
+        "det_fp": 0,
+        "recall": null,
+        "precision": 0.0
+      },
+      "other:kite": {
+        "gt": 0,
+        "tp": 0,
+        "detected_any": 0,
+        "det": 2,
+        "det_tp": 0,
+        "det_fp": 0,
+        "recall": null,
+        "precision": 0.0
+      },
+      "car": {
+        "gt": 30,
+        "tp": 0,
+        "detected_any": 15,
+        "recall": 0.0,
+        "precision": null
+      },
+      "other:cell phone": {
+        "gt": 0,
+        "tp": 0,
+        "detected_any": 0,
+        "det": 15,
+        "det_tp": 0,
+        "det_fp": 0,
+        "recall": null,
+        "precision": 0.0
+      },
+      "tree": {
+        "gt": 20,
+        "tp": 0,
+        "detected_any": 0,
+        "recall": 0.0,
+        "precision": null
+      },
+      "building": {
+        "gt": 10,
+        "tp": 0,
+        "detected_any": 0,
+        "recall": 0.0,
+        "precision": null
+      }
+    }
+  }
+}

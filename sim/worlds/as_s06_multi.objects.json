@@ -1,0 +1,58 @@
+{
+ "scenario": "S06_multi_hazard",
+ "world": "as_s06_multi",
+ "survey_point_enu": [
+  12.0,
+  0.0
+ ],
+ "objects": [
+  {
+   "id": "person_standing_0",
+   "type": "person_standing",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 12.0,
+   "y_enu": 0.5
+  },
+  {
+   "id": "person_walking_1",
+   "type": "person_walking",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 15.0,
+   "y_enu": 3.0
+  },
+  {
+   "id": "person_visitor_2",
+   "type": "person_visitor",
+   "hazard_class": "person",
+   "radius_m": 0.4,
+   "x_enu": 9.0,
+   "y_enu": -2.0
+  },
+  {
+   "id": "car_suv_3",
+   "type": "car_suv",
+   "hazard_class": "car",
+   "radius_m": 2.5,
+   "x_enu": 17.0,
+   "y_enu": -3.0
+  },
+  {
+   "id": "car_hatchback_4",
+   "type": "car_hatchback",
+   "hazard_class": "car",
+   "radius_m": 2.2,
+   "x_enu": 6.0,
+   "y_enu": 4.0
+  },
+  {
+   "id": "tree_oak_5",
+   "type": "tree_oak",
+   "hazard_class": "tree",
+   "radius_m": 3.0,
+   "x_enu": 19.0,
+   "y_enu": 6.0
+  }
+ ]
+}
