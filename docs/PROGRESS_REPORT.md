@@ -179,3 +179,26 @@ All 7 steps (connect, health_check, arm, takeoff, hover, landing, disarm) passed
 **Known issues:** flat-ground and nadir assumptions; projected box areas of tall objects are conservative; safety bounded by detector recall (Phase 3).
 
 **Next phase:** Phase 5.
+
+---
+
+## Phase 5 — Complete emergency landing pipeline
+**Status:** COMPLETED as integration. The criterion is met: a simulated emergency triggers the full pipeline, and the UAV selects a valid site (per its planner), navigates there, re-verifies and lands. **The pipeline is NOT safe yet.** It landed on an undetected tree (S04), a building roof (S05) and next to an undetected person (S14) (see Phase 6). Its safety is limited by Phase 3 detection.
+
+**Implemented:**
+- `control/emergency_manager.py`: reproducible simulated triggers: battery (linear 60 % − 2 %/s, critical < 40 % → fires 10 s into normal flight), timer, manual flag file. Latched.
+- `control/landing_controller.py`: explicit state machine IDLE → NORMAL_FLIGHT → EMERGENCY_DETECTED → IMAGE_ACQUISITION → HAZARD_DETECTION → LANDING_SITE_PLANNING → TARGET_VALIDATION → NAVIGATION_TO_TARGET → (re-verify at 8 m) → LANDING → LANDED, plus PERCEPTION_, PLANNING_, NAVIGATION_, COMMUNICATION_, LANDING_FAILURE. Every failure → PX4 Hold + reason; no target is invented and there is no descent without re-verification. Entry/exit/timeout table in `docs/emergency_pipeline.md`. JSONL event log for every transition.
+- `control/mavsdk_client.py`: offboard `goto_ned` with telemetry-age check, hold, tilt from attitude, telemetry-freeze injection (for S12).
+- `scripts/run_full_pipeline.py`: scenario runner (simulator start/stop, camera, detector, pipeline, CPU/RAM/GPU sampling, Gazebo truth at the end for evaluation).
+- `configs/emergency.yaml`.
+
+**Tests executed:**
+- `pytest tests/test_emergency.py` → 5 passed (trigger timing, latch, timer, manual, state table).
+- S13 run 1 (16:42, **untextured ground**): **PERCEPTION_FAILURE `low_quality:low_contrast`** at the 8 m re-check, because the plain ground had zero contrast. The quality gate worked as designed. This led to the textured ground (Phase 3).
+- S13 run 2 (16:45, textured): **LANDED**. Emergency → target selected 2.22 s, navigation 6.56 s, landing 15.7 s, emergency → landed 26.65 s, landing error 0.16 m (EKF). Simulator truth: touchdown 2.78 m from the nearest object (a hatchback that the detector **missed**).
+
+**Evidence:** `experiments/results/phase5/S13_emergency_in_flight_20261215_164242_*` (failure run) and `..._164524_*` (events JSONL, det/plan images, summary JSON). Phase 6 adds 14+ more runs.
+
+**Known issues:** see Phase 6. In addition, the communication-loss test is injected at the client level (the link is not actually cut), and the PX4 EKF differs from the simulator truth by about 1 m.
+
+**Next phase:** Phase 6.

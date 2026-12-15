@@ -6,3 +6,7 @@ ultralytics>=8.3      # YOLO11
 opencv-python
 numpy
 pyyaml
+psutil                # resource sampling in run_full_pipeline.py (already installed, no new install)
+pytest                # offline tests (already installed, no new install)
+# Versions measured on the laptop 2026-12-15: mavsdk 3.17.4, ultralytics 8.4.239,
+# torch 2.15.0 (CUDA), numpy 2.5.5, PyYAML 6.0.1, psutil 7.2.2, pytest 9.2.0

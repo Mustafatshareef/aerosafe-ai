@@ -1,0 +1,91 @@
+{
+ "run_id": "S13_emergency_in_flight_20261215_164242",
+ "world": "as_s06_multi",
+ "inject": "none",
+ "ok": false,
+ "final_state": "PERCEPTION_FAILURE",
+ "reason": "low_quality:low_contrast",
+ "metrics": {
+  "emergency_detection_delay_s": 0.0,
+  "t_first_frame_s": 28.02,
+  "emergency_to_selection_s": 2.22,
+  "planning_ms": 2.66,
+  "navigation_s": 6.66,
+  "total_s": 47.95
+ },
+ "target": {
+  "north_m": -8.89,
+  "east_m": 5.57,
+  "score": 1.208,
+  "clearance_m": 8.03,
+  "distance_m": 10.81
+ },
+ "replans": 0,
+ "states": [
+  "IDLE",
+  "NORMAL_FLIGHT",
+  "EMERGENCY_DETECTED",
+  "IMAGE_ACQUISITION",
+  "HAZARD_DETECTION",
+  "LANDING_SITE_PLANNING",
+  "TARGET_VALIDATION",
+  "NAVIGATION_TO_TARGET",
+  "IMAGE_ACQUISITION",
+  "PERCEPTION_FAILURE"
+ ],
+ "resources": {
+  "cpu_pct_system": {
+   "mean": 7.8,
+   "max": 9.5
+  },
+  "ram_used_gb": {
+   "mean": 6.9,
+   "max": 6.93
+  },
+  "proc_rss_mb": {
+   "mean": 1487.3,
+   "max": 1506.0
+  },
+  "gpu_mem_alloc_mb": {
+   "mean": 10.7,
+   "max": 10.8
+  },
+  "gpu_mem_reserved_mb": {
+   "mean": 112.4,
+   "max": 167.8
+  }
+ },
+ "truth_at_end": {
+  "available": true,
+  "true_ned": [
+   -8.85,
+   5.69
+  ],
+  "true_alt": 8.07,
+  "nearest_object": "person_visitor_2",
+  "gap_to_nearest_object_m": 7.21
+ },
+ "camera_stats": {
+  "frames": 1445,
+  "decode_errors": 0,
+  "last_error": "",
+  "max_gap_s": 0.128,
+  "status": "OK",
+  "fps": 29.92,
+  "last_seq": 1690,
+  "last_sim_time": 64.836,
+  "resolution": "1280x960"
+ },
+ "scenario": "S13_emergency_in_flight",
+ "description": "Simulated critical battery during normal flight, full pipeline",
+ "started": "2026-12-15T16:42:42.044817",
+ "ended": "2026-12-15T16:43:55.792818",
+ "trigger": "battery",
+ "model": "yolo11n.pt",
+ "versions": {
+  "px4": "v1.18.0-beta1 (SITL)",
+  "gazebo": "Harmonic 8.16",
+  "mavsdk": "3.17.4",
+  "ultralytics": "8.4.239"
+ }
+}

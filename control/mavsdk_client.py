@@ -30,7 +30,14 @@ class VehicleState:
     in_air: Optional[bool] = None
     armed: Optional[bool] = None
     battery_pct: float = float("nan")
+    roll_deg: float = float("nan")
+    pitch_deg: float = float("nan")
     t_update: float = 0.0       # host time of last position update
+
+    @property
+    def tilt_deg(self) -> float:
+        return math.degrees(math.acos(max(-1.0, min(1.0, math.cos(math.radians(self.roll_deg))
+                                                     * math.cos(math.radians(self.pitch_deg))))))
 
 
 async def _first(gen, predicate, timeout: float):
@@ -49,6 +56,10 @@ class MavsdkClient:
         self.drone = System(port=port)
         self.state = VehicleState()
         self._tasks: list[asyncio.Task] = []
+        # Failure injection (Phase 5/6 tests): when True, position updates are ignored,
+        # which looks like a telemetry stop to every consumer. The MAVLink link itself
+        # stays up, so commands (hold) still reach PX4.
+        self.inject_telemetry_freeze = False
 
     # ---- connection & telemetry ------------------------------------------------
     async def connect(self, timeout: float = 30.0) -> None:
@@ -59,7 +70,7 @@ class MavsdkClient:
             raise FlightError(f"connect: no heartbeat within {timeout}s") from exc
         self._tasks = [asyncio.create_task(c) for c in (
             self._watch_position(), self._watch_in_air(), self._watch_armed(),
-            self._watch_heading(), self._watch_battery())]
+            self._watch_heading(), self._watch_battery(), self._watch_attitude())]
 
     async def close(self) -> None:
         for t in self._tasks:
@@ -68,6 +79,8 @@ class MavsdkClient:
 
     async def _watch_position(self):
         async for p in self.drone.telemetry.position_velocity_ned():
+            if self.inject_telemetry_freeze:
+                continue
             s = self.state
             s.north, s.east, s.down = p.position.north_m, p.position.east_m, p.position.down_m
             s.rel_alt = -p.position.down_m
@@ -84,6 +97,10 @@ class MavsdkClient:
     async def _watch_heading(self):
         async for h in self.drone.telemetry.heading():
             self.state.yaw_deg = h.heading_deg
+
+    async def _watch_attitude(self):
+        async for a in self.drone.telemetry.attitude_euler():
+            self.state.roll_deg, self.state.pitch_deg = a.roll_deg, a.pitch_deg
 
     async def _watch_battery(self):
         async for b in self.drone.telemetry.battery():
